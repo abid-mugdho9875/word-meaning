@@ -1,4 +1,4 @@
-"""Merge data/*.txt into site/words.json. Word order is the study order: bank-exam words first."""
+"""Merge data/*.txt into docs/words.json. Word order is the study order: bank-exam words first."""
 import json, re, glob, collections, sys
 BANK = re.compile(r"bank|ব্যাংক|combined so|jrt|\b(bb|sbl|rbl|jbl|abl|pbl|dbbl|dbl|db|pb|ebl|ucb|ucbl|nbl|mbl|mtbl|ibbl|sebl|seb|sbi|bkb|ksb|pkb|nrb|nrbc|ific|ubl|jb|icb|exim|export-import|dhaka bank)\b(?! (batch|bcs))", re.I)
 def split(s): return [x.strip() for x in s.split(",") if x.strip()]
@@ -33,7 +33,7 @@ for w in L:
     both = {x.lstrip("~").lower() for x in w["syn"]} & {x.lstrip("~").lower() for x in w["ant"]}
     if both: problems.append(("syn=ant", w["w"], both))
 L.sort(key=lambda w: (-min(w["bank"], 1), 0))  # stable: book order inside each group
-with open("site/words.json", "w", encoding="utf-8") as out:
+with open("docs/words.json", "w", encoding="utf-8") as out:
     out.write("[\n" + ",\n".join(json.dumps(w, ensure_ascii=False, separators=(",", ":")) for w in L) + "\n]\n")
 print(len(L), "words;", sum(1 for w in L if w["bank"]), "with bank tags;", sum(1 for w in L if w["note"]), "notes")
 print(collections.Counter(w["u"] for w in L))

@@ -138,7 +138,7 @@ async function pump(){
   while(busy<3){
     const it=[...pend].find(([,v])=>!v.on);if(!it)return;
     const[p,v]=it;v.on=true;busy++;
-    base.ref(p).set(v.data).then(()=>{fails=0;if(pend.get(p)===v)pend.delete(p);note()},err=>{
+    base.ref(p).set(v.data).then(()=>{fails=0;if(pend.get(p)===v)pend.delete(p);if($('#msg').textContent.startsWith('Not saved'))note()},err=>{
       const code=err&&err.code;
       if(code==='unavailable'||code==='resource_exhausted'){fails++;setTimeout(()=>{v.on=false;pump()},Math.min(30000,1500*2**Math.min(fails,4)));note('Not saved yet. Trying again, so keep this page open.')}
       else{if(pend.get(p)===v)pend.delete(p);S.mode='nosave';note()}
@@ -150,7 +150,7 @@ function note(t){
   const m=t||(S.mode==='slow'?'Your saved progress has not loaded yet. Check your internet connection.':S.mode==='nosave'?'Progress cannot be saved here. Open this page while signed in to your Claude account.':'');
   $('#msg').innerHTML=m?'<p>'+h(m)+'</p>':'';
 }
-const saveWord=(k,r)=>{r.e=S.main.epoch;S.w[k]=r;put('words/'+k.replace(/[^a-z0-9]/g,'-'),{...r,k})};
+const saveWord=(k,r)=>{r.e=S.main.epoch;r.t=Date.now();S.w[k]=r;put('words/'+k.replace(/[^a-z0-9]/g,'-'),{...r,k})};
 let dayT;function bump(f){
   const t=today(),d={...day(t),e:S.main.epoch};for(const x in f)d[x]+=f[x];
   if(!d.done&&d.q>=QUIZ_GOAL&&!quota().left&&!due().length)d.done=true;
@@ -159,7 +159,39 @@ let dayT;function bump(f){
 function flushDay(t=today()){clearTimeout(dayT);dayT=0;if(S.d[t])put('days/'+t,S.d[t])}
 addEventListener('visibilitychange',()=>{if(document.hidden&&dayT)flushDay()});
 
+/* ---------- outside Claude (GitHub Pages): progress lives in this browser, and a file moves it between devices ---------- */
+const LS='word-sheet:',local=!window.claude?.use;
+function connectLocal(){
+  try{
+    localStorage.setItem(LS+'test','1');localStorage.removeItem(LS+'test');
+    for(let i=0;i<localStorage.length;i++){
+      const n=localStorage.key(i);if(!n.startsWith(LS))continue;
+      const p=n.slice(LS.length),v=JSON.parse(localStorage.getItem(n));
+      if(p==='main')S.main=v;else if(p.startsWith('words/'))S.w[v.k]=v;else if(p.startsWith('days/'))S.d[p.slice(5)]=v;
+    }
+    base={ref:p=>({set:async v=>localStorage.setItem(LS+p,JSON.stringify(v))})};S.mode='local';
+  }catch(e){base=null;S.mode='nosave'}
+  S.ready=true;note();refresh();
+}
+function exportFile(){
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'word-sheet',main:S.main,w:S.w,d:S.d})],{type:'application/json'}));
+  a.download='word-progress-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+}
+function merge(x){ // newest answer wins for each word; nothing already here is lost
+  const date=/^\d{4}-\d\d-\d\d$/,num=v=>Number.isFinite(+v)?+v:0;
+  if(x?.app!=='word-sheet'||!date.test(x.main?.start)||!(num(x.main.epoch)>0))throw 0;
+  const e=num(x.main.epoch),mine=S.main?.epoch||0;if(e<mine)return'That file is from before you started again, so nothing was changed.';
+  if(e>mine){S.main={start:x.main.start,epoch:e}}else if(x.main.start<S.main.start)S.main={...S.main,start:x.main.start};
+  put('main',S.main);let n=0;
+  for(const k in x.w||{}){const v=x.w[k];if(!Object.hasOwn(by,k)||![v?.d,v?.f].every(z=>date.test(z)))continue;
+    const r={e:num(v.e),t:num(v.t),b:Math.max(0,Math.min(5,num(v.b)|0)),m:num(v.m),c:num(v.c),d:v.d,f:v.f,l:date.test(v.l)?v.l:v.f},o=S.w[k];if(date.test(v.lf))r.lf=v.lf;
+    if(r.e!==e&&r.e!==0||o&&o.e===e&&(o.t||0)>=r.t||r.e===0&&!o)continue;
+    S.w[k]=r;put('words/'+k.replace(/[^a-z0-9]/g,'-'),{...r,k});n++}
+  for(const t in x.d||{}){const v=x.d[t];if(!date.test(t)||num(v?.e)!==e)continue;const o=day(t),m={e,done:!!(o.done||v.done)};for(const f of['n','r','q','ok'])m[f]=Math.max(o[f],num(v[f]));S.d[t]=m;put('days/'+t,m)}
+  return n?n+' word'+(n===1?'':'s')+' updated from the file.':'This device was already up to date.';
+}
 async function connect(){
+  if(local)return connectLocal();
   const slow=setTimeout(()=>{if(!S.ready){S.mode='slow';note()}},10000);
   const got={main:0,words:0,days:0};
   const ok=n=>{got[n]=1;if(got.main&&got.words&&got.days&&!S.ready){S.ready=true;S.mode='ok';clearTimeout(slow);note()}refresh()};
@@ -225,7 +257,7 @@ function undo(){
   if(u.again)study.q.splice(study.q.indexOf(u.k),1);else study.done--;
   study.q.unshift(u.k);study.back=true;study.undo=null;
   // an un-rated new word goes back to "not started": epoch 0 never matches the plan
-  if(u.old)saveWord(u.k,{...u.old});else{const r={...S.w[u.k],e:0};S.w[u.k]=r;put('words/'+u.k.replace(/[^a-z0-9]/g,'-'),{...r,k:u.k})}
+  if(u.old)saveWord(u.k,{...u.old});else{const r={...S.w[u.k],e:0,t:Date.now()};S.w[u.k]=r;put('words/'+u.k.replace(/[^a-z0-9]/g,'-'),{...r,k:u.k})}
   S.d[today()]={...u.d0,e:S.main.epoch};flushDay();draw();
 }
 function vStudy(){
@@ -347,6 +379,7 @@ function vProgress(){
   return`<div class="stackv"><div class="sheet stackv"><h1>${c.m} of ${W.length} words mastered</h1><p>A word is mastered when you recall it easily on two different days.</p><dl class="facts"><div><dt>Days left</dt><dd>${S.main?Math.max(0,PLAN_DAYS-planDay()):PLAN_DAYS}</dd></div><div><dt>Days in a row</dt><dd>${streak()}</dd></div><div><dt>Quiz answers right</dt><dd>${q?Math.round(100*ok/q)+'%':'None yet'}</dd></div></dl></div>
   <div class="sheet stackv"><h2>Every word, by unit</h2><div class="key"><span><i class="dot"></i>Not started ${c['']}</span><span><i class="dot l"></i>Learning ${c.l}</span><span><i class="dot m"></i>Mastered ${c.m}</span><span><i class="dot w"></i>Weak ${c.w}</span></div>
   <div class="units">${us.map(u=>{const l=W.filter(w=>w.u===u);return`<button data-unit="${u}"><b>${unitName(u)}</b><span class="soft">${l.filter(w=>status(key(w))==='m').length} of ${l.length}</span><span class="dots">${l.map(w=>`<i class="dot ${status(key(w))}" title="${h(w.w)}"></i>`).join('')}</span></button>`}).join('')}</div></div>
+  ${local?`<div class="sheet stackv"><h2>Use your phone and laptop together</h2><p>On this site your progress is saved only in this browser. To carry it over, save the file here, send it to your other device, and open it there. The newest answer for each word is kept.</p><div class="row"><button class="go" data-do="export" ${S.main?'':'disabled'}>Save progress file</button><button data-do="import">Open progress file</button><input type="file" id="pfile" accept=".json,application/json" hidden></div></div>`:''}
   ${S.main?`<div class="row" id="reset"><button class="txt" data-do="reset">Start the 30 days again</button></div>`:''}</div>`}
 
 /* ---------- drawing and events ---------- */
@@ -373,6 +406,7 @@ const act={
   'quiz-end'(){quiz=null;if(tab()==='today')draw();else location.hash='today'},
   next(){quiz.i++;draw();scrollTo(0,0)},prev(){quiz.i--;draw()},finish,
   more(){shown+=60;words()},
+  export:exportFile,import(){$('#pfile').click()},
   reset(){const r=$('#reset');r.dataset.ask=1;r.innerHTML='<b>This clears all your progress. Start again from day 1?</b><button data-do="reset-yes">Yes, start again</button><button data-do="reset-no">Keep my progress</button>'},
   'reset-yes'(){delete $('#reset').dataset.ask;act.start();location.hash='today'},'reset-no'(){delete $('#reset').dataset.ask;draw()}
 };
@@ -393,6 +427,11 @@ document.addEventListener('keydown',e=>{
 addEventListener('hashchange',()=>{study=null;if(tab()!=='quiz'&&quiz?.over)quiz=null;draw();scrollTo(0,0)});
 document.querySelector('#nav').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&study&&a.hash===(location.hash||'#today')){study=null;draw()}});
 addEventListener('claude:export',e=>{if($('#list'))e.detail.setRows('#list',found().map(w=>({Word:w.w,Bangla:w.bn,English:w.en,Synonyms:w.syn.map(bare).join(', '),Antonyms:w.ant.map(bare).join(', '),Example:w.eg,Exams:w.ex.join('; '),Unit:unitName(w.u),Progress:{'':'Not started',l:'Learning',m:'Mastered',w:'Weak'}[status(key(w))]})))});
+document.addEventListener('change',async e=>{
+  if(e.target.id!=='pfile'||!e.target.files[0])return;let m;
+  try{m=merge(JSON.parse(await e.target.files[0].text()))}catch(x){m='That is not a progress file from this site.'}
+  draw();note(m);
+});
 let last=today();setInterval(()=>{if(today()!==last){last=today();refresh()}},30000);
 
 async function boot(kept){
