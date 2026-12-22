@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>30-day word sheet</title>
+<meta name="claude:search" content="A 30-day vocabulary trainer for bank recruitment exams: 589 English words with Bangla meanings, synonyms, antonyms and past-exam tags. A person studies daily flashcards, reviews, multiple-choice quizzes and timed mock tests, and tracks weak words and progress. It looks like a pink exam answer sheet with bubbles that fill in. Also called a flashcard app or spaced repetition deck.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@500;700;800&family=Hind+Siliguri:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbd3df,#2a0f1b);--paper:light-dark(#fff,#3a1828);--ink:light-dark(#231a1f,#fdeaf1);--soft:light-dark(#6d4c5a,#dcaebf);
+--line:light-dark(#ec8fae,#8d4562);--rose:light-dark(#c81e5b,#ff8db3);--wash:light-dark(#fdecf1,#4a2134);
+--pen:light-dark(#1b3fc4,#9db4ff);--onpen:light-dark(#fff,#10194a);--lead:light-dark(#2b2529,#fdeaf1);--ok:light-dark(#1b3fc4,#9db4ff);--bad:light-dark(#b3182f,#ff9a9a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3,.big{font-family:"Anek Bangla","Hind Siliguri",system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,50px);font-weight:800}h2{font-size:25px;font-weight:700}h3{font-size:19px;font-weight:700}
+p{margin:0;max-width:66ch}.soft{color:var(--soft)}
+header,main{max-width:1120px;margin:auto;padding-inline:max(16px,3vw)}
+header{display:flex;align-items:center;gap:20px;padding-block:14px}
+header b{font:800 20px "Anek Bangla",sans-serif;margin-right:auto}
+nav{display:flex;gap:2px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:10px 15px;border-radius:99px;min-height:44px}
+nav a[aria-current]{background:var(--lead);color:var(--bg)}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);padding:8px 18px;font-weight:600}
+button.go{background:var(--pen);border-color:var(--pen);color:var(--onpen)}
+button:disabled{opacity:.5;cursor:default}
+button.txt{border:0;background:none;color:var(--pen);padding-inline:6px;text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+input[type=search],select{background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;min-height:46px;font-size:16px;width:100%}
+.sheet{background:var(--paper);border:1.5px solid var(--line);border-radius:6px;padding:clamp(18px,3vw,34px)}
+.stackv{display:grid;gap:18px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#msg{max-width:1120px;margin:0 auto 12px;padding-inline:max(16px,3vw)}#msg p{background:var(--lead);color:var(--bg);padding:10px 16px;border-radius:6px;max-width:none}
+/* today */
+.today{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0;padding:0;overflow:hidden}
+.today>div{padding:clamp(18px,3vw,34px)}.today .grid{background:var(--wash);border-left:1.5px solid var(--line)}
+.steps{list-style:none;margin:22px 0 0;padding:0}
+.steps li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;border-top:1.5px solid var(--line)}
+.bub{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;border:2px solid var(--rose);color:var(--rose);font-weight:600;font-size:14px;line-height:1;flex:none}
+.bub.full{background:var(--lead);border-color:var(--lead);color:var(--paper)}
+.days{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.4vw,14px);margin-top:18px}
+.days .bub{width:100%;height:auto;aspect-ratio:1;max-width:58px;font-size:17px;justify-self:center}
+.days .some{background:linear-gradient(0deg,color-mix(in srgb,var(--lead) 45%,transparent) 50%,transparent 50%)}
+.days .now{outline:3px solid var(--pen);outline-offset:3px}
+.days .mock{border-style:dashed}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0}
+.facts dt{font-size:14px;color:var(--soft)}.facts dd{margin:0;font:700 30px/1.1 "Anek Bangla",sans-serif}
+/* card */
+.card{max-width:760px;margin-inline:auto}
+.head{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.head .big{font-size:clamp(36px,9vw,58px);font-weight:800;overflow-wrap:anywhere}
+.front{min-height:300px;display:grid;place-content:center;justify-items:center;text-align:center;gap:14px}
+.bn{font-size:22px;line-height:1.45;font-weight:600}
+.eg{border-top:1.5px solid var(--line);padding-top:12px}
+.sa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:16px}
+.sa h3{font-size:15px;color:var(--rose);margin-bottom:4px}
+.loose{color:var(--soft);font-style:italic}
+.tags span{font-size:13px;border:1px solid var(--line);border-radius:4px;padding:1px 7px}.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags .bank{background:var(--wash);border-color:var(--rose);font-weight:600}
+.note{font-size:14px;background:var(--wash);padding:10px 14px;border-radius:6px}
+.rate{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;position:sticky;bottom:84px;margin-top:14px}
+.rate button{box-shadow:0 0 0 5px var(--bg);padding:10px 6px;line-height:1.25;border-radius:12px;background:var(--paper)}.rate small{display:block;font-weight:400;font-size:13px}
+.bar{height:8px;border-radius:9px;background:color-mix(in srgb,var(--rose) 25%,transparent);overflow:hidden}.bar i{display:block;height:100%;background:var(--lead)}
+/* quiz */
+.opts{display:grid;gap:10px;margin-top:18px}
+.opts button{display:flex;align-items:center;gap:14px;text-align:left;border-radius:12px;padding:11px 14px;font-weight:500;font-size:17px;line-height:1.4}
+.opts .pick .bub{background:var(--lead);color:var(--paper);border-color:var(--lead)}
+.opts .right{border-color:var(--ok);box-shadow:inset 0 0 0 1.5px var(--ok)}.opts .wrong{border-color:var(--bad);box-shadow:inset 0 0 0 1.5px var(--bad)}
+.opts em{margin-left:auto;font-style:normal;font-size:14px;font-weight:600}
+.opts button:disabled{opacity:1}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:14px;align-items:end}label{font-weight:600;font-size:14px;display:grid;gap:4px}
+.next{justify-content:space-between;position:sticky;bottom:84px}
+/* list */
+.list{list-style:none;margin:0;padding:0}
+.list>li{border-top:1.5px solid var(--line)}
+.list>li>button{display:grid;grid-template-columns:18px minmax(110px,190px) minmax(0,1fr);gap:12px;align-items:center;width:100%;border:0;border-radius:0;background:none;text-align:left;padding:10px 4px;font-weight:400}
+.list b{overflow-wrap:anywhere;font-size:17px}.list .detail{padding:4px 4px 20px}
+.dot{width:14px;height:14px;border-radius:50%;border:2px solid var(--rose);display:inline-block;flex:none}
+.dot.l{background:linear-gradient(0deg,var(--rose) 50%,transparent 50%)}.dot.m{background:var(--lead);border-color:var(--lead)}.dot.w{background:var(--bad);border-color:var(--bad)}
+.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:0 34px}
+.units button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;text-align:left;border:0;border-top:1.5px solid var(--line);border-radius:0;background:none;padding:12px 2px}
+.units .dots{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px}.key span{display:inline-flex;gap:8px;align-items:center}
+@media(max-width:760px){.today{grid-template-columns:minmax(0,1fr)}.today .grid{border-left:0;border-top:1.5px solid var(--line)}
+header{padding-bottom:10px}nav{position:fixed;z-index:5;left:0;right:0;bottom:0;background:var(--paper);border-top:1.5px solid var(--line);padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px));justify-content:space-around}nav a{padding:10px 11px;font-size:15px}
+.list>li>button{grid-template-columns:18px minmax(0,1fr)}.list .m{grid-column:2}}
+@media(min-width:761px){body{padding-bottom:40px}.rate,.next{bottom:14px}}
+</style>
+</head>
+<body>
+<header><b>30-day word sheet</b><nav id="nav"><a href="#today">Today</a><a href="#quiz">Quiz</a><a href="#weak">Weak</a><a href="#words">Words</a><a href="#progress">Progress</a></nav></header>
+<div id="msg" role="status"></div>
+<main id="view"><div class="sheet"><h1>Loading your words</h1></div></main>
+<script>
+{
+/* ---------- helpers ---------- */
+const $=(s,r=document)=>r.querySelector(s), view=$('#view');
+const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>iso(new Date());
+const parse=s=>{const[a,b,c]=s.split('-');return new Date(+a,b-1,+c)};
+const plus=(s,n)=>{const d=parse(s);d.setDate(d.getDate()+n);return iso(d)};
+const gap=(a,b)=>Math.round((parse(b)-parse(a))/864e5);
+const shuffle=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const LEARN_DAYS=25,PLAN_DAYS=30,QUIZ_GOAL=20,STEP=[0,1,3,6,10,16];
+const unitName=u=>u[0]=='U'?'Unit '+u.slice(1):'Level 2, lesson '+u.slice(1);
+
+/* ---------- state ---------- */
+let W=[],by={};               // words from words.json, in study order (bank-exam words first)
+const S={ready:false,mode:'loading',main:null,w:{},d:{}}; // progress, mirrored from the database
+let study=null,quiz=null,shown=60,open='',filt={q:'',unit:'',exam:'',state:''};
+const key=w=>w.w.toLowerCase();
+const rec=k=>{const r=S.w[k];return r&&r.e===(S.main?.epoch||1)?r:null};
+const recs=()=>W.map(w=>[w,rec(key(w))]).filter(x=>x[1]);
+const day=(t=today())=>{const d=S.d[t];return d&&d.e===(S.main?.epoch||1)?d:{n:0,r:0,q:0,ok:0,done:false}};
+const isWeak=r=>r&&r.m>0&&r.c<2;
+const status=k=>{const r=rec(k);return !r?'':isWeak(r)?'w':r.b>=3?'m':'l'};
+const planDay=()=>S.main?gap(S.main.start,today())+1:0;
+const due=()=>recs().filter(([,r])=>r.d<=today()).sort((a,b)=>a[1].d<b[1].d?-1:1).map(x=>key(x[0]));
+const weak=()=>recs().filter(([,r])=>isWeak(r)).sort((a,b)=>b[1].m-a[1].m).map(x=>key(x[0]));
+function quota(){ // spreads whatever is left over the learning days left, so a missed day is made up gradually
+  const t=today(),before=recs().filter(([,r])=>r.f<t).length,left=W.length-before,p=planDay();
+  const days=p<=LEARN_DAYS?LEARN_DAYS-p+1:Math.max(1,PLAN_DAYS-p+1);
+  const goal=Math.ceil(left/days),done=recs().filter(([,r])=>r.f===t).length;
+  return{goal,done:Math.min(done,goal),left:Math.max(0,goal-done)};
+}
+const fresh=n=>W.map(key).filter(k=>!rec(k)).slice(0,n);
+function streak(){let n=0,t=today();const on=x=>{const d=day(x);return d.n+d.r+d.q>0};if(!on(t))t=plus(t,-1);while(on(t)){n++;t=plus(t,-1)}return n}
+
+/* ---------- saving: one document per word, so phone and laptop never overwrite each other ---------- */
+let base=null;const pend=new Map();let busy=0,fails=0;
+function put(path,data){pend.set(path,{data,at:Date.now()});pump()}
+async function pump(){
+  if(!base)return;
+  while(busy<3){
+    const it=[...pend].find(([,v])=>!v.on);if(!it)return;
+    const[p,v]=it;v.on=true;busy++;
+    base.ref(p).set(v.data).then(()=>{fails=0;if(pend.get(p)===v)pend.delete(p);note()},err=>{
+      const code=err&&err.code;
+      if(code==='unavailable'||code==='resource_exhausted'){fails++;setTimeout(()=>{v.on=false;pump()},Math.min(30000,1500*2**Math.min(fails,4)));note('Not saved yet. Trying again, so keep this page open.')}
+      else{if(pend.get(p)===v)pend.delete(p);S.mode='nosave';note()}
+    }).finally(()=>{busy--;pump()});
+    if([...pend.values()].every(x=>x.on))return;
+  }
+}
+function note(t){
+  const m=t||(S.mode==='slow'?'Your saved progress has not loaded yet. Check your internet connection.':S.mode==='nosave'?'Progress cannot be saved here. Open this page while signed in to your Claude account.':'');
+  $('#msg').innerHTML=m?'<p>'+h(m)+'</p>':'';
+}
+const saveWord=(k,r)=>{r.e=S.main.epoch;S.w[k]=r;put('words/'+k.replace(/[^a-z0-9]/g,'-'),{...r,k})};
+let dayT;function bump(f){
+  const t=today(),d={...day(t),e:S.main.epoch};for(const x in f)d[x]+=f[x];
+  if(!d.done&&d.q>=QUIZ_GOAL&&!quota().left&&!due().length)d.done=true;
+  S.d[t]=d;clearTimeout(dayT);dayT=setTimeout(()=>flushDay(t),900);
+}
+function flushDay(t=today()){clearTimeout(dayT);dayT=0;if(S.d[t])put('days/'+t,S.d[t])}
+addEventListener('visibilitychange',()=>{if(document.hidden&&dayT)flushDay()});
+
+async function connect(){
+  const slow=setTimeout(()=>{if(!S.ready){S.mode='slow';note()}},10000);
+  const got={main:0,words:0,days:0};
+  const ok=n=>{got[n]=1;if(got.main&&got.words&&got.days&&!S.ready){S.ready=true;S.mode='ok';clearTimeout(slow);note()}refresh()};
+  const offline=()=>{clearTimeout(slow);S.mode='nosave';S.ready=true;base=null;note();refresh()};
+  try{
+    const[db,user]=await Promise.all([window.claude?.use?.('db'),window.claude?.use?.('user')]);
+    const id=db&&user&&await user.id();if(!id)return offline();
+    const root=db.doc('data/users/'+id+'/main');
+    base={ref:p=>{if(p==='main')return root;const[c,d]=p.split('/');return root.collection(c).doc(d)}};
+    root.onSnapshot(s=>{if(s.metadata.fromCache&&!s.exists)return;if(!pend.has('main'))S.main=s.exists?{...s.data()}:null;if(!s.metadata.fromCache||S.ready)ok('main')},offline);
+    const listen=(c,into,k)=>root.collection(c).limit(1000).onSnapshot(s=>{
+      s.docs.forEach(d=>{const v=d.data(),i=k(d,v);if(!pend.has(c+'/'+d.id)&&!(c==='days'&&dayT&&i===today()))into[i]={...v}});
+      if(!s.metadata.fromCache||S.ready)ok(c)},offline);
+    listen('words',S.w,(d,v)=>v.k||d.id);listen('days',S.d,d=>d.id);
+  }catch(e){offline()}
+}
+
+/* ---------- pronunciation ---------- */
+let voice=null;const tts=window.claude?.use?.('tts');
+const pickVoice=()=>{const v=window.speechSynthesis?.getVoices?.().filter(x=>/^en/i.test(x.lang))||[];voice=v.find(x=>/GB/i.test(x.lang))||v[0]||null};
+pickVoice();window.speechSynthesis?.addEventListener?.('voiceschanged',pickVoice);
+async function say(t){
+  if(voice){const u=new SpeechSynthesisUtterance(t);u.voice=voice;u.lang=voice.lang;u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u);return}
+  try{const c=await tts;if(!c)throw 0;await c.speak(t,{language:'en',rate:.9})}catch(e){if(e===0)note('This browser has no English voice, so the word cannot be spoken here.')}
+}
+const sayBtn=w=>`<button data-say="${h(w.w)}" aria-label="Hear ${h(w.w)}">Listen</button>`;
+
+/* ---------- word card ---------- */
+const terms=a=>a.map(x=>x[0]==='~'?`<span class="loose">${h(x.slice(1))}</span>`:h(x)).join(', ');
+const isBank=/bank|ব্যাংক|combined so|jrt|\b(bb|sbl|rbl|jbl|abl|pbl|dbbl|dbl|db|pb|ebl|ucb|ucbl|nbl|mbl|mtbl|ibbl|sebl|seb|sbi|bkb|ksb|pkb|nrb|nrbc|ific|ubl|jb|icb|exim|export-import)\b/i;
+function body(w){
+  const loose=[...w.syn,...w.ant].some(x=>x[0]==='~');
+  return`<p class="bn" lang="bn">${h(w.bn)}</p><p>${h(w.en)}</p>
+  ${w.syn.length||w.ant.length?`<div class="sa">${w.syn.length?`<div><h3>Synonyms</h3><p>${terms(w.syn)}</p></div>`:''}${w.ant.length?`<div><h3>Antonyms</h3><p>${terms(w.ant)}</p></div>`:''}</div>`:''}
+  ${loose?'<p class="soft" style="font-size:14px">Slanted words are in the book but are not close matches, so the quiz skips them.</p>':''}
+  <p class="eg">${h(w.eg)}</p>
+  ${w.ex.length?`<div class="tags">${w.ex.map(x=>`<span class="${isBank.test(x)?'bank':''}">${h(x)}</span>`).join('')}</div>`:''}
+  ${w.note?`<p class="note">${h(w.note)}</p>`:''}
+  <p class="soft" style="font-size:14px">${h(unitName(w.u)+(w.also?' and '+unitName(w.also):''))}</p>`;
+}
+
+/* ---------- flashcards ---------- */
+function startStudy(kind){
+  const list=kind==='new'?fresh(quota().left||10):kind==='weak'?weak():due();
+  if(!list.length)return;
+  study={kind,q:list,total:list.length,done:0,back:false,undo:null};quiz=null;draw();scrollTo(0,0);
+}
+function rate(g){ // 0 forgot, 1 hard, 2 easy
+  const k=study.q.shift(),t=today(),old=rec(k),r=old?{...old}:{b:0,f:t,m:0,c:0,l:''},d0={...day()};
+  const sameDay=r.l===t,lapsed=r.lf===t;
+  if(g===0){r.b=0;r.m+=old||study.kind!=='new'?1:0;r.c=0;r.lf=t;r.d=t}
+  else{
+    if(g===2){r.b=!old?2:lapsed?1:sameDay?Math.max(1,r.b):Math.min(5,r.b+1);if(!sameDay||!old)r.c++}
+    else r.b=Math.max(1,old&&!lapsed?Math.min(r.b,2):1);
+    r.d=plus(t,STEP[r.b]);
+  }
+  r.l=t;study.undo={k,old,d0,again:g===0};
+  if(g===0)study.q.splice(Math.min(5,study.q.length),0,k);else study.done++;
+  study.back=false;saveWord(k,r);bump(old?{r:1}:{n:1});draw();
+}
+function undo(){
+  const u=study.undo;if(!u)return;
+  if(u.again)study.q.splice(study.q.indexOf(u.k),1);else study.done--;
+  study.q.unshift(u.k);study.back=true;study.undo=null;
+  // an un-rated new word goes back to "not started": epoch 0 never matches the plan
+  if(u.old)saveWord(u.k,{...u.old});else{const r={...S.w[u.k],e:0};S.w[u.k]=r;put('words/'+u.k.replace(/[^a-z0-9]/g,'-'),{...r,k:u.k})}
+  S.d[today()]={...u.d0,e:S.main.epoch};flushDay();draw();
+}
+function vStudy(){
+  const s=study,name={new:'New words',due:'Reviews',weak:'Weak words'}[s.kind];
+  if(!s.q.length)return`<div class="sheet card stackv"><h1>${name} done</h1><p>You went through ${s.total} word${s.total>1?'s':''}. ${s.kind==='new'?'Take the quiz now, while they are fresh.':'The ones you found hard will come back sooner.'}</p><div class="row"><button class="go" data-do="${s.kind==='new'?'quiz-today':'end'}">${s.kind==='new'?'Take today’s quiz':'Back to today'}</button>${s.undo?'<button data-do="undo">Undo last answer</button>':''}${s.kind==='new'?'<button data-do="end">Back to today</button>':''}</div></div>`;
+  const w=by[s.q[0]],nw=!rec(s.q[0]),L=nw?['Didn’t know','Not sure','Knew it']:['Forgot','Hard','Easy'];
+  return`<div class="card stackv"><div class="row"><b>${name}: ${s.done} of ${s.total}</b><span style="flex:1"></span>${s.undo?'<button class="txt" data-do="undo">Undo</button>':''}<button class="txt" data-do="end">Stop here</button></div>
+  <div class="bar"><i style="width:${100*s.done/s.total}%"></i></div>
+  <div class="sheet ${s.back?'stackv':'front'}">
+  ${s.back?`<div class="head"><span class="big">${h(w.w)}</span>${sayBtn(w)}</div>${body(w)}`:`<span class="big" style="font-size:clamp(38px,10vw,68px);font-weight:800;overflow-wrap:anywhere">${h(w.w)}</span>${sayBtn(w)}<p class="soft">Say the meaning to yourself first, then check.</p><button class="go" data-do="flip">Show meaning</button>`}</div>
+  ${s.back?`<div class="rate"><button data-rate="0">${L[0]}<small>again soon</small></button><button data-rate="1">${L[1]}<small>tomorrow or so</small></button><button data-rate="2">${L[2]}<small>in a few days</small></button></div>`:''}</div>`;
+}
+
+/* ---------- quiz ---------- */
+const bare=x=>x.replace(/^~/,'').toLowerCase(),good=a=>a.filter(x=>x[0]!=='~'&&x.split(' ').length<3);
+const pos=w=>/^To /.test(w.en)?'v':/^(An? |The |One |Something|State|Lack|Unity|Discover|Know|Extreme|Extrem.*love|Excessive love|Great |Deep |Cheerful readiness|Official|Failure|Refusal|Generosity|Calmness|Exagg|Worship|Estim|Harsh|Moderation|Punish|Violation|Readiness|Acceptance|Danger|Rude and angry|Moving|Shyness|Firm determ|Secret coop|Continuous|Supremacy|Complete honesty|Careful use|Dishonest|Branching|Willingness|Courteous|Shameless|Noisy|Intensity)/.test(w.en)?'n':'a';
+let toks=null,near=null;
+function graph(){
+  toks={};const at={};
+  for(const w of W){const k=key(w),t=new Set([k,...w.syn.map(bare),...w.ant.map(bare),...w.bn.split(/[,;()=]/).map(x=>x.trim()).filter(Boolean)]);toks[k]=t;for(const x of t)(at[x]??=[]).push(k)}
+  near={};for(const k in toks)near[k]=new Set([...toks[k]].flatMap(x=>at[x]));
+}
+function ask(k,types=['bn','rev','syn','ant']){
+  if(!toks)graph();
+  const w=by[k],syn=good(w.syn),ant=good(w.ant),can=types.filter(t=>t==='syn'?syn.length:t==='ant'?ant.length:1);
+  const type=can[Math.random()*can.length|0],ban=new Set(),pick=a=>a[Math.random()*a.length|0];
+  for(const n of near[k])for(const x of toks[n])ban.add(x);           // anything related to the word cannot be a wrong option
+  const others=shuffle(W).filter(o=>!near[k].has(key(o))).sort((a,b)=>(pos(b)===pos(w))-(pos(a)===pos(w)));
+  let right,wrong=[];
+  if(type==='bn'||type==='rev'){right=type==='bn'?w.bn:w.w;const used=new Set();
+    for(const o of others){if([...toks[key(o)]].some(x=>used.has(x)))continue;toks[key(o)].forEach(x=>used.add(x));wrong.push(type==='bn'?o.bn:o.w);if(wrong.length===3)break}}
+  else{const own=type==='syn'?syn:ant,trap=type==='syn'?ant:syn;right=pick(own);if(trap.length)wrong.push(pick(trap));
+    for(const o of others){const c=good([...o.syn,...o.ant]).filter(x=>!ban.has(bare(x))&&!wrong.some(y=>bare(y)===bare(x)));if(c.length)wrong.push(pick(c));if(wrong.length===3)break}}
+  const opts=shuffle([right,...wrong]);
+  return{k,type,opts,a:opts.indexOf(right),p:null};
+}
+function pool(src){
+  const all=W.map(key),known=all.filter(rec);
+  if(src==='today'){const t=today(),a=all.filter(k=>rec(k)?.f===t),b=shuffle(weak().filter(k=>!a.includes(k))),c=shuffle(known.filter(k=>!a.includes(k)&&!b.includes(k)));return[...shuffle(a),...b,...c]}
+  if(src==='known')return shuffle(known);if(src==='weak')return shuffle(weak());
+  if(src==='bank')return shuffle(W.filter(w=>w.bank).map(key));if(src==='all')return shuffle(all);
+  return shuffle(W.filter(w=>w.u===src||w.also===src).map(key));
+}
+function startQuiz(src,n,mock){
+  let p=pool(src).slice(0,n);if(!p.length)return false;
+  if(src==='today'&&p.length<n&&p.length>=4)while(p.length<n)p=[...p,...shuffle(p)].slice(0,n);
+  quiz={src,mock,qs:shuffle(p).map(k=>ask(k)),i:0,end:mock?Date.now()+p.length*30000:0,over:false};study=null;
+  if(location.hash!=='#quiz')location.hash='quiz';draw();scrollTo(0,0);return true;
+}
+function grade(q){
+  const k=q.k,t=today(),old=rec(k),ok=q.p===q.a;
+  if(q.p===null)return;
+  if(ok){if(old)saveWord(k,{...old,c:old.c+1})}
+  else saveWord(k,{...(old||{f:t}),b:old?Math.min(old.b,1):0,m:(old?.m||0)+1,c:0,l:t,lf:t,d:old?plus(t,1):t});
+  bump({q:1,ok:ok?1:0});
+}
+function answer(i){
+  const q=quiz.qs[quiz.i];
+  if(quiz.mock){q.p=q.p===i?null:i;draw();return}
+  if(q.p!==null)return;q.p=i;grade(q);draw();
+}
+function finish(){if(quiz.over)return;quiz.over=true;if(quiz.mock)quiz.qs.forEach(grade);draw();scrollTo(0,0)}
+const qText=q=>{const w=by[q.k],b=`<b>${h(w.w)}</b>`;return q.type==='bn'?`What does ${b} mean?`:q.type==='rev'?`Which word means <span lang="bn">“${h(w.bn)}”</span>?`:q.type==='syn'?`Which is a synonym of ${b}?`:`Which is an antonym of ${b}?`};
+const clock=()=>{const s=Math.max(0,Math.ceil((quiz.end-Date.now())/1000));return(s/60|0)+':'+String(s%60).padStart(2,'0')};
+setInterval(()=>{if(!quiz?.mock||quiz.over)return;if(Date.now()>=quiz.end)finish();else if($('#clock'))$('#clock').textContent=clock()},1000);
+const options=(q,show)=>`<div class="opts">${q.opts.map((o,i)=>{const c=(q.p===i?'pick ':'')+(show?i===q.a?'right':q.p===i?'wrong':'':'');return`<button class="${c}" data-opt="${i}" ${show?'disabled':''} ${q.p===i?'aria-pressed="true"':''}><span class="bub">${'ABCD'[i]}</span><span>${h(o)}</span>${show&&i===q.a?'<em>Correct</em>':show&&q.p===i?'<em>Your answer</em>':''}</button>`}).join('')}</div>`;
+function vQuiz(){
+  if(!quiz){
+    const src=[['today','Today’s words and weak ones'],['known','All words I have studied'],['weak','My weak words'],['bank','Bank past-exam words'],['all','All '+W.length+' words'],...[...new Set(W.map(w=>w.u))].sort((a,b)=>(a[0]<b[0])-(a[0]>b[0])||a.slice(1)-b.slice(1)).map(u=>[u,unitName(u)])];
+    return`<div class="stackv"><div class="sheet stackv"><h1>Practice quiz</h1><p>Four options each, on meanings, synonyms and antonyms. You see the answer straight away, and words you miss go to your weak list.</p>
+    <div class="form"><label>Words to use<select id="qsrc">${src.map(([v,t])=>`<option value="${v}">${h(t)}</option>`).join('')}</select></label><label>Questions<select id="qn"><option>10</option><option selected>20</option><option>30</option><option>50</option></select></label><button class="go" data-do="quiz-go">Start quiz</button></div></div>
+    <div class="sheet stackv"><h2>Mock test</h2><p>50 questions in 25 minutes. Answers appear only at the end, with a second score that takes off 0.25 for each wrong answer.</p><div class="row"><button class="go" data-do="mock-bank">Bank past-exam words</button><button data-do="mock-known">Words I have studied</button><button data-do="mock-all">All words</button></div></div></div>`}
+  const n=quiz.qs.length,ok=quiz.qs.filter(q=>q.p===q.a).length,tried=quiz.qs.filter(q=>q.p!==null).length;
+  if(quiz.over){
+    const miss=quiz.qs.filter(q=>q.p!==q.a),neg=ok-(tried-ok)*.25;
+    return`<div class="stackv card"><div class="sheet stackv"><h1>${ok} of ${n} correct</h1>${quiz.mock?`<p>With 0.25 off for each wrong answer: <b>${neg}</b>. You left ${n-tried} blank.</p>`:''}<div class="row"><button class="go" data-do="quiz-end">Done</button>${weak().length?'<button data-do="quiz-weak">Quiz my weak words</button>':''}</div></div>
+    ${miss.length?`<div class="sheet stackv"><h2>Look at these again</h2>${miss.map(q=>`<div class="eg"><p>${qText(q)}</p><p>${q.p===null?'Left blank.':'You chose '+h(q.opts[q.p])+'.'} <b>Correct: ${h(q.opts[q.a])}</b></p><p class="soft">${q.type==='rev'?h(by[q.k].en):h(by[q.k].bn)}</p></div>`).join('')}</div>`:''}</div>`}
+  const q=quiz.qs[quiz.i],show=!quiz.mock&&q.p!==null,last=quiz.i===n-1;
+  return`<div class="card stackv"><div class="row"><b>Question ${quiz.i+1} of ${n}</b><span style="flex:1"></span>${quiz.mock?`<b id="clock">${clock()}</b>`:`<span>${ok} correct</span>`}<button class="txt" data-do="${quiz.mock?'finish':'quiz-end'}">${quiz.mock?'Finish test':'Stop'}</button></div>
+  <div class="bar"><i style="width:${100*(quiz.i+(show?1:0))/n}%"></i></div>
+  <div class="sheet"><h2 style="line-height:1.3">${qText(q)}</h2>${options(q,show)}
+  ${show?`<div class="stackv" style="margin-top:18px"><div class="row"><b style="font-size:20px">${h(by[q.k].w)}</b>${sayBtn(by[q.k])}</div>${body(by[q.k])}</div>`:''}</div>
+  <div class="row next">${quiz.mock?`<button data-do="prev" ${quiz.i?'':'disabled'}>Previous</button>`:'<span></span>'}${quiz.mock||show?`<button class="go" data-do="${last?'finish':'next'}">${last?quiz.mock?'Finish test':'See result':quiz.mock&&q.p===null?'Skip':'Next question'}</button>`:''}</div></div>`;
+}
+
+/* ---------- pages ---------- */
+function vToday(){
+  if(!S.main)return`<div class="sheet today"><div class="stackv"><h1>${W.length} words in 30 days</h1><p>Words from past bank exams come first. You learn about ${Math.ceil(W.length/LEARN_DAYS)} new words a day for 25 days. The last 5 days are for weak words and mock tests.</p><p>Each day has three parts: new words, reviews, and a ${QUIZ_GOAL}-question quiz.</p><div><button class="go" data-do="start" ${S.ready?'':'disabled'}>${S.ready?'Start day 1 today':'Loading your progress'}</button></div></div><div class="grid"><h2>Your 30 days</h2>${bubbles()}<p class="soft" style="margin-top:16px">A bubble fills in when you finish that day. Dashed days are for mock tests.</p></div></div>`;
+  const p=planDay(),q=quota(),r=due(),d=day(),wk=weak(),learnt=recs().length,mockDay=p>LEARN_DAYS&&!q.left&&learnt>=W.length;
+  const steps=[];
+  if(!mockDay)steps.push([q.left===0,'New words',learnt>=W.length?'You have started every word':`${q.done} of ${q.goal} done`,'new',q.left?'Learn':learnt<W.length?'10 more':'']);
+  steps.push([!r.length,'Reviews',r.length?`${r.length} due today`:d.r?'All done for today':'Nothing due yet','due',r.length?'Review':'']);
+  if(mockDay&&wk.length)steps.push([false,'Weak words',`${wk.length} left to fix`,'weak','Practise']);
+  steps.push(mockDay?[d.q>=QUIZ_GOAL,'Mock test',d.q?`${d.q} questions answered today`:'50 questions, 25 minutes','mock-all',d.q>=QUIZ_GOAL?'Again':'Start']:[d.q>=QUIZ_GOAL,'Daily quiz',`${Math.min(d.q,QUIZ_GOAL)} of ${QUIZ_GOAL} questions`,'quiz-today',learnt?d.q>=QUIZ_GOAL?'Again':'Start':'']);
+  const all=steps.every(s=>s[0]),nextI=steps.findIndex(s=>!s[0]&&s[4]);
+  return`<div class="stackv"><div class="sheet today"><div><h1>${p>PLAN_DAYS?'Plan finished':'Day '+p}</h1><p class="soft">${all?'Everything is done for today. Come back tomorrow.':p>PLAN_DAYS?'Keep your reviews going until the exam.':p>LEARN_DAYS?'Final days: fix weak words and take mock tests.':'Do these three in order.'}</p>
+  <ul class="steps">${steps.map((s,i)=>`<li><span class="bub ${s[0]?'full':''}">${i+1}</span><span><b>${s[1]}</b><br><span class="soft">${s[2]}</span></span>${s[4]?`<button class="${i===nextI?'go':''}" data-do="${s[3]}">${s[4]}</button>`:''}</li>`).join('')}</ul></div>
+  <div class="grid"><h2>${p>PLAN_DAYS?'Your 30 days':PLAN_DAYS-p===0?'Last day':PLAN_DAYS-p+' days left'}</h2>${bubbles()}</div></div>
+  <div class="sheet"><dl class="facts"><div><dt>Days in a row</dt><dd>${streak()}</dd></div><div><dt>Words started</dt><dd>${learnt}</dd></div><div><dt>Weak words</dt><dd>${wk.length}</dd></div></dl></div></div>`;
+}
+function bubbles(){const p=planDay();return`<div class="days">${Array.from({length:PLAN_DAYS},(_,i)=>{const d=S.main?day(plus(S.main.start,i)):{},some=d.n+d.r+d.q>0,n=i+1;return`<span class="bub ${d.done?'full':some?'some':''} ${n===p?'now':''} ${n>LEARN_DAYS?'mock':''}" title="Day ${n}${d.done?': done':some?': partly done':''}">${n}</span>`}).join('')}</div>`}
+const row=k=>{const w=by[k],o=open===k;return`<li><button data-open="${h(k)}" aria-expanded="${o}"><span class="dot ${status(k)}"></span><b>${h(w.w)}</b><span class="m" lang="bn">${h(w.bn)}</span></button>${o?`<div class="detail stackv"><div>${sayBtn(w)}</div>${body(w)}</div>`:''}</li>`};
+function vWeak(){
+  const l=weak();
+  return`<div class="sheet stackv"><h1>${l.length?l.length+' weak word'+(l.length>1?'s':''):'No weak words yet'}</h1><p>${l.length?'Words you forgot or got wrong, worst first. A word leaves this list after you get it right twice in a row.':'Words you forget in reviews or get wrong in a quiz collect here by themselves.'}</p>${l.length?`<div class="row"><button class="go" data-do="weak">Practise with cards</button><button data-do="quiz-weak">Quiz me on these</button></div><ul class="list" id="wlist">${l.map(row).join('')}</ul>`:''}</div>`}
+function found(){
+  const q=filt.q.trim().toLowerCase();
+  return W.filter(w=>(!filt.unit||w.u===filt.unit||w.also===filt.unit)&&(!filt.exam||(filt.exam==='bank'?w.bank:filt.exam==='bcs'?w.ex.some(x=>/bcs/i.test(x)):filt.exam==='any'?w.ex.length:w.note))&&(!filt.state||(filt.state==='n'?!rec(key(w)):status(key(w))===filt.state))&&
+    (!q||(w.w+' '+w.bn+' '+w.en+' '+w.syn.join(' ')+' '+w.ant.join(' ')+' '+w.ex.join(' ')).toLowerCase().includes(q))).sort((a,b)=>q?b.w.toLowerCase().startsWith(q)-a.w.toLowerCase().startsWith(q):0);
+}
+function words(){const l=found();$('#count').textContent=l.length+' word'+(l.length===1?'':'s');$('#list').innerHTML=l.slice(0,shown).map(w=>row(key(w))).join('');$('#more').hidden=l.length<=shown}
+function vWords(){
+  const sel=(id,label,o)=>`<label>${label}<select id="${id}">${o.map(([v,t])=>`<option value="${v}" ${filt[id.slice(1)]===v?'selected':''}>${t}</option>`).join('')}</select></label>`;
+  const us=[...new Set(W.map(w=>w.u))].sort((a,b)=>(a[0]<b[0])-(a[0]>b[0])||a.slice(1)-b.slice(1));
+  return`<div class="sheet stackv"><h1>All words</h1><div class="form"><label>Search<input type="search" id="fq" placeholder="Word, meaning or exam" value="${h(filt.q)}"></label>${sel('funit','Unit',[['','All units'],...us.map(u=>[u,unitName(u)])])}${sel('fexam','Exam',[['','Any'],['bank','Bank exams'],['bcs','BCS'],['any','Any past exam'],['note','Has a correction note']])}${sel('fstate','Progress',[['','Any'],['n','Not started'],['l','Learning'],['m','Mastered'],['w','Weak']])}</div><p id="count" class="soft"></p><ul class="list" id="list"></ul><div><button id="more" data-do="more">Show more</button></div></div>`}
+function vProgress(){
+  const c={'':0,l:0,m:0,w:0};W.forEach(w=>c[status(key(w))]++);
+  const ds=Object.keys(S.d).map(t=>day(t)),q=ds.reduce((a,d)=>a+d.q,0),ok=ds.reduce((a,d)=>a+d.ok,0),us=[...new Set(W.map(w=>w.u))].sort((a,b)=>(a[0]<b[0])-(a[0]>b[0])||a.slice(1)-b.slice(1));
+  return`<div class="stackv"><div class="sheet stackv"><h1>${c.m} of ${W.length} words mastered</h1><p>A word is mastered when you recall it easily on two different days.</p><dl class="facts"><div><dt>Days left</dt><dd>${S.main?Math.max(0,PLAN_DAYS-planDay()):PLAN_DAYS}</dd></div><div><dt>Days in a row</dt><dd>${streak()}</dd></div><div><dt>Quiz answers right</dt><dd>${q?Math.round(100*ok/q)+'%':'None yet'}</dd></div></dl></div>
+  <div class="sheet stackv"><h2>Every word, by unit</h2><div class="key"><span><i class="dot"></i>Not started ${c['']}</span><span><i class="dot l"></i>Learning ${c.l}</span><span><i class="dot m"></i>Mastered ${c.m}</span><span><i class="dot w"></i>Weak ${c.w}</span></div>
+  <div class="units">${us.map(u=>{const l=W.filter(w=>w.u===u);return`<button data-unit="${u}"><b>${unitName(u)}</b><span class="soft">${l.filter(w=>status(key(w))==='m').length} of ${l.length}</span><span class="dots">${l.map(w=>`<i class="dot ${status(key(w))}" title="${h(w.w)}"></i>`).join('')}</span></button>`}).join('')}</div></div>
+  ${S.main?`<div class="row" id="reset"><button class="txt" data-do="reset">Start the 30 days again</button></div>`:''}</div>`}
+
+/* ---------- drawing and events ---------- */
+const tab=()=>['today','quiz','weak','words','progress'].includes(location.hash.slice(1))?location.hash.slice(1):'today';
+function draw(){
+  const t=tab();document.querySelectorAll('#nav a').forEach(a=>a.hash==='#'+t&&!study?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  view.innerHTML=study?vStudy():{today:vToday,quiz:vQuiz,weak:vWeak,words:vWords,progress:vProgress}[t]();
+  if(!study&&t==='words')words();
+}
+function refresh(){ // new data arrived: redraw, but never under a card, a question or a field being typed in
+  if(!W.length||study||(tab()==='quiz'))return;
+  if($('#reset')?.dataset.ask)return;
+  if(tab()==='words'&&$('#list'))words();else draw();
+}
+const need=()=>{if(!S.main){location.hash='today';return false}return true};
+const act={
+  start(){if(!S.ready)return;S.main={start:today(),epoch:(S.main?.epoch||0)+1};put('main',S.main);draw()},
+  new(){startStudy('new')},due(){startStudy('due')},weak(){startStudy('weak')},flip(){study.back=true;draw();},undo,
+  end(){study=null;if(location.hash==='#today'||!location.hash)draw();else location.hash='today'},
+  'quiz-today'(){if(need())startQuiz('today',QUIZ_GOAL)},'quiz-weak'(){if(need())startQuiz('weak',20)},
+  'quiz-go'(){if(need()&&!startQuiz($('#qsrc').value,+$('#qn').value))note('There are no words in that group yet. Study some first, or choose another group.')},
+  'mock-bank'(){if(need())startQuiz('bank',50,true)},'mock-all'(){if(need())startQuiz('all',50,true)},
+  'mock-known'(){if(need()&&!startQuiz('known',50,true))note('You have not studied any words yet.')},
+  'quiz-end'(){quiz=null;if(tab()==='today')draw();else location.hash='today'},
+  next(){quiz.i++;draw();scrollTo(0,0)},prev(){quiz.i--;draw()},finish,
+  more(){shown+=60;words()},
+  reset(){const r=$('#reset');r.dataset.ask=1;r.innerHTML='<b>This clears all your progress. Start again from day 1?</b><button data-do="reset-yes">Yes, start again</button><button data-do="reset-no">Keep my progress</button>'},
+  'reset-yes'(){delete $('#reset').dataset.ask;act.start();location.hash='today'},'reset-no'(){delete $('#reset').dataset.ask;draw()}
+};
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.say){say(d.say);return}
+  if(!$('#msg').textContent.startsWith('Not saved'))note();
+  if(d.do)act[d.do]();else if(d.rate)rate(+d.rate);else if(d.opt)answer(+d.opt);
+  else if(d.open){open=open===d.open?'':d.open;const l=b.closest('ul');l.innerHTML=[...l.querySelectorAll('[data-open]')].map(x=>row(x.dataset.open)).join('');l.querySelector(`[data-open="${d.open}"]`).focus({preventScroll:true})}
+  else if(d.unit){filt={q:'',unit:d.unit,exam:'',state:''};shown=60;location.hash='words'}
+});
+document.addEventListener('input',e=>{const i=e.target.id;if(/^f(q|unit|exam|state)$/.test(i)){filt[i.slice(1)]=e.target.value;shown=60;words()}});
+document.addEventListener('keydown',e=>{
+  if(e.target.matches('input,select')||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(study&&study.q.length){if(!study.back&&e.key===' '&&!e.target.closest('button')){e.preventDefault();act.flip()}else if(study.back&&'123'.includes(e.key)){rate(e.key-1)}}
+  else if(quiz&&!quiz.over&&tab()==='quiz'&&/^[a-d1-4]$/i.test(e.key)){const i='abcd1234'.indexOf(e.key.toLowerCase())%4;if(quiz.mock||quiz.qs[quiz.i].p===null)answer(i)}
+});
+addEventListener('hashchange',()=>{study=null;if(tab()!=='quiz'&&quiz?.over)quiz=null;draw();scrollTo(0,0)});
+document.querySelector('#nav').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&study&&a.hash===(location.hash||'#today')){study=null;draw()}});
+addEventListener('claude:export',e=>{if($('#list'))e.detail.setRows('#list',found().map(w=>({Word:w.w,Bangla:w.bn,English:w.en,Synonyms:w.syn.map(bare).join(', '),Antonyms:w.ant.map(bare).join(', '),Example:w.eg,Exams:w.ex.join('; '),Unit:unitName(w.u),Progress:{'':'Not started',l:'Learning',m:'Mastered',w:'Weak'}[status(key(w))]})))});
+let last=today();setInterval(()=>{if(today()!==last){last=today();refresh()}},30000);
+
+async function boot(kept){
+  try{W=await(await fetch('words.json')).json()}catch(e){view.innerHTML='<div class="sheet"><h1>The words did not load</h1><p>Check your internet connection, then open the page again.</p></div>';return}
+  W.forEach(w=>by[key(w)]=w);
+  window.claude?.hot?.snapshot?.(()=>({study,quiz,filt}));
+  if(kept?.quiz)quiz=kept.quiz;if(kept?.filt)filt=kept.filt;
+  draw();await connect();
+}
+window.wordSheet={ask,graph,S,get W(){return W},quota,due,weak,day,status}; // for tests
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>

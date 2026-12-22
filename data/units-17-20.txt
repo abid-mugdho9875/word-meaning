@@ -1,0 +1,71 @@
+@U17
+Proliferate||প্রচুর সংখ্যায় স্বীয় বংশবৃদ্ধি করা|To increase rapidly in number|Grow rapidly, Spread, Multiply|Decrease, Dwindle|Coffee shops have proliferated across the city.
+Propensity||প্রবণতা|A natural tendency|Natural inclination||He has a propensity to exaggerate.
+Propitiate||শান্ত করা|To win back someone's favour|Appease, Pacify, Conciliate, Mollify, Placate|Agitate, Incite, Irritate, Provoke, ~Upset, ~Worry|They offered sacrifices to propitiate the gods.
+Prolific|NSI AD-2021;SESIP 2019;BKB SO-2015;BB OC-23;One Bank TAO-2026|প্রচুর উৎপাদনশীল, দ্রুত বিস্তার করে এমন|Producing a great deal|Proliferative, Fertile, Proliferous|Sterile, Barren, Infertile|She is a prolific writer with sixty books.
+Proscribe||নিষিদ্ধ করা, নির্বাসিত করা|To forbid officially; to outlaw|Ostracize, Banish, Outlaw|Allow, Permit, Approve|The group was proscribed as a terrorist organisation.
+Pungent|DU C Unit 2009-10|তীব্র কটুগন্ধ|Sharp in taste or smell|Stinging, Caustic, Sarcastic|~Pleasant, Sweet, Tasteless|The pungent smell of onions filled the kitchen.
+Qualified||উপযুক্ত, যোগ্যতাসম্পন্ন; সীমিত, আংশিক|Having the needed skills; also limited or partial|Capable, Suitable, Competent|~Impotent, Inadequate, Incapable|She is well qualified for the post.
+Quibble||তুচ্ছ বিষয়ে আপত্তি|A minor objection or complaint|~Dispute, ~Clash, Squabble|Approval, ~Directness, ~Facing|My only quibble is with the colour of the cover.|The book gives no Bangla meaning here. I wrote this one.
+Quiescent||নিশ্চল|At rest; temporarily inactive|At rest, Dormant, Temporarily inactive|Active, ~Engaged, Dynamic|The disease can stay quiescent for years.
+Rarefied||বিরল, হালকা (বায়ু)|Made less dense, as of a gas|Made less dense|~Inglorious, ~Profane|Climbers struggle to breathe in the rarefied mountain air.
+Recalcitrant|24th BCS;UCBL PO-2017;PDB AD-2013;MBBS-2020;DNC 2019;DBL MTO-2021;PBL SO-2019;CU 2020-21|বিরূপ, অবাধ্য|Determined to resist authority|Stubborn, Unruly, Incorrigible, Rebellious, Mutinous|Obedient, Yielding, ~Gentle, ~Modest|The recalcitrant student refused to follow the rules.
+Rebellious|JRT 8 Banks SO-2022;IU 2016-17;HSC 2018|বিদ্রোহী সুলভ, অবাধ্য|Refusing to obey authority|Unruly, Incorrigible, Mutinous, ~Revolt|~Royal, Obedient, ~Reliable|The rebellious troops refused to march.
+Razzmatazz|17th & 24th BCS|কোলাহল, শোরগোল; অতি সাজানো, নাটকীয় বা উজ্জ্বল কিছু|Noisy, showy activity meant to attract attention|Showmanship, Spectacle, Flamboyance|Simplicity, Plainness, Subtlety|The new phone was launched with great razzmatazz.
+Recluse||নিঃসঙ্গ ব্যক্তি|A person who lives alone and avoids others|Hermit, Loner|~Gregarious, ~Sociable|After his wife's death he became a recluse.
+Recondite||দুর্বোধ্য|Little known and hard to understand|Abstruse, Profound, ~Secret|Obvious, Straightforward|He writes about recondite points of ancient law.
+Refractory||একগুঁয়ে, অবাধ্য, যা সহজে পরিচালিত বা নিয়ন্ত্রিত হয় না|Hard to manage or control|Stubborn, Unmanageable|Obedient, Manageable|The rider could not calm the refractory horse.
+Rancor|রেলপথ উপসহকারী প্রকৌশলী 2018;রেলপথ মন্ত্রণালয় 2017;23rd BCS;PSC 2006, 2007|ঘৃণা, বিদ্বেষ, হিংসা|Deep and lasting bitterness|Malevolence, Ill-will, Resentment|Love, Liking, ~Inclination|He spoke of his old enemy without rancor.
+@U18
+Refute||খণ্ডন করা|To prove that something is wrong|Disprove, ~Abnegate|~Agree, ~Aid, ~Allow|She refuted his claim with clear evidence.
+Relegate||নির্বাসিত করা, নিম্ন পদে নামানো|To banish to an inferior position|Banish, ~Delegate, ~Assign|Promote, ~Deny|The team was relegated to the second division.
+Reproach|BB AD-2013;BRU-16;BREB 2019;IBA BBA-2017;RBL OG-2019;JU-18;PBL-20;JBL-17|তিরস্কার করা, ভর্ৎসনা করা, নিন্দা করা|To blame or criticise someone|Admonish, Chide, Rebuke, Reprimand, Reprove|~Exoneration, Appreciate, Praise, ~Pride, ~Regard, ~Respect|She reproached him for forgetting her birthday.
+Reprobate||হীন ব্যক্তি|A person hardened in sin|Devoid of a sense of decency|~Good, ~Kind, ~Honest|The old reprobate gambled away his pension.
+Repudiate|SBL OG-2018;DESCO-2019;EXIM-2020|পরিত্যাগ করা, অস্বীকার করা|To refuse to accept or be connected with|Rebuff, Disown, Disavow, Refuse, Disclaim|Accept, Recognize, Embrace|The party repudiated the violent acts of its members.
+Rescind||বাতিল করা|To cancel officially|Cancel|Ratify, Sanction|The government rescinded the order after protests.
+Resolution|40th BCS;IBA BBA-2018|সমাধান, দৃঢ় সংকল্প|Firm determination|~Stamina, Determination, Resolve, Perseverance|Vacillation, ~Oscillation, ~Fluctuation|He faced the danger with great resolution.
+Reticent|RU 2020-21;PBL 2020|স্বল্পভাষী|Not willing to speak freely|Reserved, ~Shy, Taciturn, ~Meek|Talkative, Chatty, Garrulous, Loquacious|She was reticent about her private life.
+Reverent||ভক্তিপূর্ণ|Showing deep respect|Respectful, Worshipful|Irreverent, Cheeky|The crowd stood in reverent silence.
+Sage|City Bank MTO-2016|ঋষি, মহাজ্ঞানী|A person celebrated for wisdom; wise|Sagacious, Wise, Prudent|~Dull, ~Slow, Stupid, ~Unstylish, Unintelligent|The villagers asked the old sage for advice.
+Salubrious|City Bank MTO-2016|স্বাস্থ্যকর|Good for the health|Salutary, Healthful, Wholesome|Deleterious, Harmful|They moved to the hills for the salubrious air.
+Sanction|PSC Various Post-2025|অনুমোদন|To give official approval|Approve, Ratify|Deny, Reject|The board sanctioned the loan.
+Satiate||সম্পূর্ণ পরিতৃপ্ত করা|To satisfy fully|Satisfy fully|~Disappoint, ~Abstain|The huge meal satiated the hungry players.
+Saturate||পরিপূর্ণ করা, সম্পূর্ণ সিক্ত করা|To soak thoroughly|Soak thoroughly|Dehydrate, ~Deprive, ~Dissatisfy|The heavy rain saturated the fields.
+Savor||গন্ধ, সুস্বাদু, সুগন্ধ; উপভোগ করা|To enjoy a taste or experience fully|Enjoy|~Boredom, ~Dullness|He savored every bite of the mango.
+Sanguine|38th BCS;PBL SO-2019;BAD-2018;প্রশাসনিক বি.সহ ২০১৯;জ্বালানী ও খনিজ মন্ত্র ২০১৯|আশাবাদী|Cheerfully hopeful|Optimistic, Hopeful, Cheerful, Confident|Pessimistic, Doubtful, ~Sceptic|She is sanguine about her chances of success.
+Squander|DU B-unit 2007-08;ডিগ্রি English (NU) 2018;EMBA 2012|অপব্যয় করা, বেহিসাবি খরচ করা|To waste money, time or a chance|Waste, Lavish, Dissipate|Economize, Retrench, Skimp|He squandered his savings on gambling.
+Stagnation|Export-Import 2020;30th BCS;IBA-MBA 2018|স্থবিরতা, নিশ্চলতা|A state of no growth or movement|Torpidity, Torpor, Languor|Improvement, Prosperity, Advancement|The economy suffered years of stagnation.
+@U19
+Supersede||সরাইয়া রাখা, স্থলাভিষিক্ত হওয়া|To take the place of something older|Cause to be set aside, Replace|Keep, Retain, ~Stay, ~Support|Mobile phones have superseded landlines.
+Supposition||অনুমান|An idea believed without proof|Hypothesis, Surmise|Fact, Proof, Reality|His theory is based on pure supposition.
+Supercilious||যিনি অন্যদের নিচু বা তুচ্ছ মনে করেন এবং অহংকারের সাথে আচরণ করেন|Behaving as if others are inferior|Imperious, Haughty, Contemptuous|Obsequious, Subservient, Fawning, Sycophantic|The supercilious clerk barely looked at us.
+Tacit|Midland Bank TAO-2015|অকথিত, মৌন|Understood without being said|Unspoken, Unexpressed|Spoken|There was a tacit agreement not to mention the war.
+Tangential||স্পর্শকতুল্য, সামান্য সংশ্লিষ্ট|Only slightly connected|~Palpable, Peripheral|~Intangible, ~Abstract|That point is tangential to our discussion.
+Tedious|BRUR 2018|ক্লান্তিকর, একঘেয়ে|Long, slow and boring|Tiring, Exhausting|Stimulating|Copying the list by hand was tedious work.
+Tenuous|প্রা.শি. নিয়োগ-২০১৮|সরু ও দুর্বল|Very thin or weak|Thin, Fragile, Frail, Delicate|Strong, Robust|There is only a tenuous link between the two cases.
+Tirade|Standard Bank TAO-2016|অপবাদপূর্ণ সুদীর্ঘ বক্তৃতা; অত্যন্ত জোরালো তিরস্কার|An extended scolding|Extended scolding, Diatribe, ~Sermon, Harangue|Compliment, Praise, ~Calm, ~Harmony, ~Peace|The boss launched into a tirade about lateness.
+Torpor||অসক্রিয়তা, জড়ত্ব|A state of being inactive and sluggish|~Ambiguity, ~Obscurity, ~Gloom, Lethargy, Sluggishness, Dormancy|~Consciousness, ~Diligence, ~Industry|The hot afternoon left everyone in a torpor.|The book also prints অস্পষ্টতা, ambiguity, obscurity and illegibility here. Those do not mean torpor.
+Tortuous|Standard Bank TAO-2016|কুটিল, আঁকাবাঁকা, সর্পিল|Full of twists and turns|Sinuous, Meandering, Winding, Zigzag, Twisting|Straight, Direct|A tortuous road leads up to the temple.
+Tractable|PU-2017;MBBS-2020|সহজে নিয়ন্ত্রণ করা যায় এমন|Easily managed|Easily managed, Docile, ~Restrained, Submissive, Compliant|Intractable, Unruly, Obstinate, Stubborn, Refractory|The tractable horse was perfect for beginners.
+Transgression||পাপ, সীমালঙ্ঘন|Violation of a law or moral rule|Violation, Sin, Offence, Misdemeanor|~Kindness, Obedience, ~Submission|He was punished for his transgressions.
+Thrive||সমৃদ্ধিলাভ করা|To grow or develop well|Bloom, Flourish|Wither, Decline|Mango trees thrive in this soil.
+Truculence||নিষ্ঠুরতা, উগ্রতা|Readiness to fight or argue|Aggressiveness, Ferocity|~Cowardice, Submission|His truculence made him hard to work with.
+Vacillate|BB AD-2021|ইতস্তত করা, দ্বিধা করা, আন্দোলিত হওয়া|To keep changing one's mind|Fluctuate, Waver, ~Demur|~Determined, ~Embrace, ~Steadfast|She vacillated between the two job offers.
+Venerate|BB AD-2015;36th BCS;EC-2019|শ্রদ্ধা করা|To respect deeply|Revere, Worship, Esteem, Honor|Scorn, Despise, ~Condemn|The villagers venerate the old saint.
+Veracious|JRT 7 Banks 2021;RU MBA 2022-23|সত্যবাদী, সত্যনিষ্ঠ|Habitually truthful|Truthful, Upright, Honest, ~Rightness|Mendacious, ~Fantasy|He is known as a veracious witness.
+@U20
+Verbose|RBL 2021;PBL 2021;যুব উন্নয়ন ২০২০;44th BCS|শব্দবহুল, শব্দভারাক্রান্ত|Using too many words|Wordy, Prolix, ~Bombastic|Laconic, Pithy, Brief|His verbose report could be cut to one page.
+Viable|মাও.বি.প্রবি.-২০২০;24th BCS|টেকসই, টিকে থাকতে সমর্থ|Able to work or survive|Feasible, Practicable, ~Alive|Impossible, Impracticable|Solar power is a viable option for the village.
+Vicious|RU 2019;DU C Unit 2019-20|দুশ্চরিত্র, হিংস্র|Cruel and violent; wicked|Devilish, Evil, Wicked|Virtuous, ~Human|The guard was hurt in a vicious attack.
+Virtuous||নৈতিক সদগুণসম্পন্ন|Having high moral standards|Righteous, Moral, Ethical|~Aberrant, ~Deviant, Decadent|She led a simple and virtuous life.
+Vituperative|IBA-MBA 2020-21;HSC 2021;PBL TAO-2015;MBM 2017|গালাগালিপূর্ণ, নিন্দাপূর্ণ|Full of angry insults|Insulting, Vitriolic, ~Obscene, Scurrilous, Offensive, Abusive, Scolding, ~Outrageous, ~Invective|~Commendation, ~Compliment, ~Exaltation, ~Praise|The debate turned into a vituperative exchange.
+Volatile|Cambridge IELTS 13;মাও.বি.প্রবি. 2019-20;DU D 2017;Exim Bank TO 2018|পরিবর্তনশীল, অস্থির, অপ্রত্যাশিতভাবে আচরণ বা অবস্থার পরিবর্তন হয় এমন; দাহ্য (রাসায়নিক অর্থে)|Likely to change suddenly|Unstable, Explosive, Erratic|Stable, Calm, Steady|Share prices are volatile this month.
+Vengeance|43rd BCS;BAPEX AM 2016;DESCO 2019|প্রতিশোধ, সমুচিত জবাব|Punishment given in return for a wrong|Revenge, Reprisal|Pardon, ~Grace|He swore vengeance on his father's killers.
+Warranted||ন্যায়সঙ্গত; নিশ্চয় করিয়া বলা|Justified by the facts|Justified, Authorized|~Uncertain, Unjustified, Unwarranted|The strong criticism was fully warranted.
+Wary|BADC 4 Dec 2020;যবি.প্রবি 19;খুবি 2019-20|সতর্ক, সাবধান|Careful about possible danger|Cautious, Chary, Circumspect|Incautious, ~Inconsiderate, Indiscreet|Be wary of strangers who offer easy money.
+Welter|NCTB April 2021;33rd BCS;প্রতিরক্ষা মন্ত্রণালয় 2016|অশান্তি, টালমাটাল|A confused mass; turmoil|Turmoil, ~Bewildering|Calm, Order, Peace|We were lost in a welter of rules and forms.
+Whimsical|Standard Bank TAO-2016;CGA Auditor 2022|হুজুগে, খামখেয়ালী|Changeable and playful in an odd way|Changeable, Fanciful, Capricious, Inconstant|Steady|Her whimsical drawings show flying teapots.
+Zealot|Eastern Bank TAO-2016|অতি গোঁড়া লোক, ধর্মান্ধ|A person who shows excessive zeal|Fanatic|~Conservative, Moderate|The zealot would not listen to any other opinion.
+Zenith|CAAB-2021;RU FBS 2021-22;DNC SI 2019|শীর্ষবিন্দু|The highest point|Vertex, Culmination, Pinnacle, Acme, Summit, Apex, Top|Nadir, Bottom, Trough|The empire reached its zenith in his reign.
+Zeal|CU D unit 2021;FBS Admission 2023-24|প্রবল আগ্রহ|Great energy and enthusiasm|Fervor, Zest, Enthusiasm|Apathy, Indifference|She worked for the poor with great zeal.
+Yield||আত্মসমর্পণ করা বা পরিত্যাগ করা|To give way or surrender|Surrender, Succumb|Resist, ~Destroy|He refused to yield to their threats.

@@ -1,0 +1,42 @@
+"""Merge data/*.txt into site/words.json. Word order is the study order: bank-exam words first."""
+import json, re, glob, collections, sys
+BANK = re.compile(r"bank|ব্যাংক|combined so|jrt|\b(bb|sbl|rbl|jbl|abl|pbl|dbbl|dbl|db|pb|ebl|ucb|ucbl|nbl|mbl|mtbl|ibbl|sebl|seb|sbi|bkb|ksb|pkb|nrb|nrbc|ific|ubl|jb|icb|exim|export-import|dhaka bank)\b(?! (batch|bcs))", re.I)
+def split(s): return [x.strip() for x in s.split(",") if x.strip()]
+words, unit = {}, None
+order = ["units-01-05", "units-06-11", "units-12-16", "units-17-20", "level-02"]
+problems = []
+for f in order:
+    for n, line in enumerate(open(f"data/{f}.txt", encoding="utf-8"), 1):
+        line = line.rstrip("\n")
+        if not line or line[0] == "#": continue
+        if line[0] == "@": unit = line[1:]; continue
+        p = line.split("|")
+        if line[0] == "=":
+            w = words.get(p[0][1:].lower())
+            if not w or len(p) != 4: problems.append((f, n, line[:60])); continue
+            w["also"] = unit
+            low = lambda L: {x.lstrip("~").lower() for x in L}
+            w["ex"] += [e for e in p[1].split(";") if e and e not in w["ex"]]
+            for k, col in (("syn", 2), ("ant", 3)):
+                w[k] += [x for x in split(p[col]) if x.lstrip("~").lower() not in low(w[k])]
+            continue
+        if len(p) not in (7, 8): problems.append((f, n, len(p), line[:60])); continue
+        k = p[0].lower()
+        if k in words: problems.append(("dup", f, n, k)); continue
+        words[k] = dict(w=p[0], u=unit, ex=[e.strip() for e in p[1].split(";") if e.strip()], bn=p[2], en=p[3],
+                        syn=split(p[4]), ant=split(p[5]), eg=p[6], note=p[7] if len(p) == 8 else "")
+L = list(words.values())
+for w in L:
+    w["bank"] = sum(bool(BANK.search(e)) for e in w["ex"])
+    root = re.sub(r"(ed|ing|e|y|s)$", "", w["w"].lower())[:max(4, len(w["w"]) - 3)]
+    if root not in w["eg"].lower(): problems.append(("example lacks word", w["w"], w["eg"]))
+    both = {x.lstrip("~").lower() for x in w["syn"]} & {x.lstrip("~").lower() for x in w["ant"]}
+    if both: problems.append(("syn=ant", w["w"], both))
+L.sort(key=lambda w: (-min(w["bank"], 1), 0))  # stable: book order inside each group
+with open("site/words.json", "w", encoding="utf-8") as out:
+    out.write("[\n" + ",\n".join(json.dumps(w, ensure_ascii=False, separators=(",", ":")) for w in L) + "\n]\n")
+print(len(L), "words;", sum(1 for w in L if w["bank"]), "with bank tags;", sum(1 for w in L if w["note"]), "notes")
+print(collections.Counter(w["u"] for w in L))
+for p in problems: print("!", p)
+if "-t" in sys.argv:
+    print(sorted({e for w in L for e in w["ex"] if BANK.search(e)})); print(); print(sorted({e for w in L for e in w["ex"] if not BANK.search(e)}))

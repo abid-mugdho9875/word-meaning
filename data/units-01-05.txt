@@ -1,0 +1,124 @@
+# word|exams (;)|Bangla meaning|English meaning|synonyms|antonyms|example|note.  "~" before a synonym or antonym = printed in the book but a loose or wrong match, so shown but never quizzed.
+@U1
+Abhor|DU C unit 2011-12;BCS;DU 2000-01;MBM 2006;Premier Bank 2025;Southeast Bank 2025|তাচ্ছিল্যভরে অত্যন্ত ঘৃণা করা|To hate very strongly|Loathe, Detest, Despise, Hate, Abominate, Execrate, ~Vituperate, ~Abuse, ~Criticize, ~Bellyache|Desire, Relish, Cherish, Praise, Admire|She abhors any kind of cruelty to animals.
+Abortive|Premier Bank TAO-2026;RU MBA-2026|ব্যর্থ, নিষ্ফল, অসম্পূর্ণ অবস্থায় থেমে যাওয়া, অকালেই নষ্ট হওয়া|Failing to produce the intended result|Futile, Vain, Barren, ~Debacle, Unsuccessful, Sterile|Fertile, Fruitful, Productive, Successful|The rebels made an abortive attempt to seize the airport.
+Abate|Dhaka Bank MTO-2014;MBM, RU;DB TAO-2024|তীব্রতা কমানো, দূর করা, হ্রাস পাওয়া, প্রশমিত করা|To become or make less intense|Subside, Lessen, Decrease, Diminish, Reduce, Curtail|Intensify, Enhance, Increase|We waited indoors until the storm abated.
+Aberrant|BKB SO-2017;KSB-2020|মূলধারা থেকে বিচ্যুত, বিপথগামী|Departing from the normal course|Abnormal, Deviant|Normal, Typical|His aberrant behaviour worried his teachers.
+Abeyance|MBM 2019-20;IBA BBA 2017-18;IBBL PO-2025;RU-2024;NRB TAO-2026|মুলতবি অবস্থা, সাময়িক অসক্রিয়তা|A state of temporary inactivity|Suspension, Delay, Interruption, Postponement, Dormancy|Continuation, Activity, Renewal|The project is in abeyance until new funds arrive.
+Abscond|JnU Admission 2019-20;City Bank MTO-2024;BRB AM-2024|পলাতক হওয়া, আত্মগোপন করিয়া থাকা|To depart secretly and hide|Escape, Flee, Run away, Bolt, Decamp, Vamoose|Appear, Surrender, ~Come, ~Continue, Remain, Stay|The cashier absconded with the company's money.
+Abstemious|IER, UPC 2020;IBA-MBA 2024|সংযমী, মিতাচারী|Sparing in eating and drinking|Austere, Sober, Self-abnegating|Gluttonous, Greedy, ~Hungry|He is abstemious and never takes a second helping.
+Admonish|RBL SO-2014;DBBL PO-2012;City Bank MTO-2026|সতর্ক করা, সাবধান করে দেওয়া, তিরস্কার করা|To warn or scold firmly|Chide, Rebuke, Reprimand, Reproach, Warn|Flatter, Laud, ~Permit, Praise, Applaud, Approve, Commend, Extol|The teacher admonished the boys for coming late.
+Adulterate|DBBL MTO-2024|বিশুদ্ধতা নষ্ট করা, ভেজাল মিশ্রিত|To make impure by adding something inferior|Contaminate, Spoil, Sully, Pollute|Purify, Cleanse|Some dishonest traders adulterate milk with water.
+Aesthetic|MBM 15th Batch-2014;DBBL MTO-2024|নান্দনিক, সৌন্দর্যবোধ সংক্রান্ত, শিল্পরুচিসম্মত|Dealing with or capable of appreciating the beautiful|Artistic, Tasteful, Elegant, Exquisite, Gorgeous, ~Attractiveness|Displeasing, Ugly, Grotesque, Unattractive|The old building was saved for its aesthetic value.
+Aggregate|IBA BBA-2016;RU-2024|সমষ্টিগত, একত্র করা|To gather into a whole; total|Gather, Accumulate|Uncombined, Particular, Individual|The site aggregates news from many papers.
+Alacrity|Petrobangla AM-2016;MRA AD-2023;BREB 2023;One Bank-2025;Combined SO-2026;DBBL TO-2024|উৎসাহ, সানন্দ, ব্যগ্রতা, উদ্দীপনা; দ্রুত ও সপ্রতিভ প্রস্তুতি|Cheerful readiness|~Cheerful, Eagerness, Promptness, Enthusiasm, Readiness, Zeal|Apathy, ~Gentle, Aversion, Lethargy, Indifference, Reluctance|She accepted the invitation with alacrity.
+Alleviate|NSI/CNP 2021;MBM 2022-23;সুপ্রিম কোর্ট প্রটোকল অফিসার-২০২৩;CU B Unit 2022-23;RU 2022-23|উপশম, দূর করা, হ্রাস করা|To make pain or a problem less severe|Relieve, Mitigate, Allay, Temper|Aggravate, ~Degrade, Worsen|This medicine will alleviate your headache.
+Amalgamate|RU MBA-2024;সাইফার কর্মকর্তা-২০১৮;RUET-2026|সংযুক্ত করা, সম্মিলিত করা, একীভূত করা, দৃঢ় করা|To combine into one|Coalesce, Merge, Fuse, Consolidate, Unite|Separate, Split, Detach|The two small banks were amalgamated last year.
+Ambiguous|প্রা.সহ.শি. নিয়োগ-২০১৮;RU-2020;CU B unit-2020;JBL RC-2026|অস্পষ্ট, অনিশ্চিত, রহস্যময়, দ্ব্যর্থবোধক|Unclear or doubtful in meaning; open to different interpretations|~Illegible, Indistinct, Equivocal, Vague, Enigmatic, Dubious, Obscure|Unambiguous, Obvious, Explicit, Lucid, Precise|The question was ambiguous, so students answered it differently.
+Ambivalent|IBA MBA 2017;City Bank MTO-2016;37th BCS;তথ্য মন্ত্রণালয়-২০১৯|বিরোধ, দ্বিমুখিতা, অনিশ্চয়তা; একই ব্যক্তিতে বিপরীত অনুভূতির যুগপৎ অবস্থান|Undecided; having opposed feelings at the same time|Uncertain, Equivocal, ~Reluctant, ~Vague|Definite, Unambivalent|He felt ambivalent about leaving his home town.
+Ameliorate|JRT 7 Banks SO-2021;Premier Bank-2020;পল্লী বিদ্যুৎ-২০২১|উন্নত করা, উন্নতি করা, উৎকর্ষ সাধন করা|To make better or more tolerable|Improve, Boost, Enhance, Amend|Deteriorate, Exacerbate, Worsen|New drains ameliorated conditions in the slum.
+Anachronism|পিএসসির বিভিন্ন পদ-২০২২;পল্লী বিদ্যুৎ সহকারী ম্যানেজার-২০২২/২০২৪|কালব্যতিক্রম, কালবৈষম্য|Something or someone misplaced in time|~Disorder, ~Disharmony, Solecism, Prochronism, ~Antiquated|~Discipline, ~Order, ~Concord, Synchronism, ~Current|A wristwatch in a film about Akbar is an anachronism.|The book also prints নৈরাজ্য, অরাজকতা here. Those belong to "anarchy", so I left them out.
+Analogous|PBL TJO-2013|অনুরূপ, তুলনীয়|Similar in certain ways|Comparable, Similar, Parallel|~Alien, Dissimilar, Unlike, ~Disagreeing|The heart is analogous to a pump.
+Anarchy|MBM 2015|নৈরাজ্য, অরাজকতা, বিশৃঙ্খলা|Absence of a governing body; lawless disorder|State of disorder, Mayhem, Turmoil|Discipline, Order, Concord|The country fell into anarchy after the government collapsed.
+Anomalous||ব্যতিক্রমী, অস্বাভাবিক|Not fitting the usual pattern|Abnormal, Irregular|Normal, Typical|One anomalous result made the scientists repeat the test.
+Antipathy|IU 2019;Petrobangla AM-2016|বিরোধিতা, বিদ্বেষ, প্রবল ঘৃণা|A strong feeling of dislike|Dislike, Aversion|Admiration, Respect, Appreciation, Esteem, Honor, Rapport, Regard|There was deep antipathy between the two rivals.
+Apathy|DU A unit 2019-20|উদাসীনতা, অনাগ্রহ, অনুভূতিহীনতা, অনীহা|Lack of interest or feeling|Lack of caring, Indifference, Insouciance|Attention, Concern, Responsiveness|Voter apathy led to a very low turnout.
+Appease|Basic Bank AM-2018;BSCS-2019;JRT 2 Banks-2018|প্রশমিত করা, শান্ত বা খুশি করা|To calm someone by giving what they want|Pacify, Soothe, Placate, Mitigate, Relieve, Alleviate, Allay, Mollify|Annoy, Irritate, Aggravate|The manager tried to appease the angry customers.
+Apprise|Dutch Bangla Bank PO-2012;47th BCS Written|অবহিত করা, জানানো, অবগত করা|To inform someone|Inform, Notify, Report, Point out|Conceal, Hide, ~Secret|Please apprise me of any change in the schedule.
+Approbation|MRA 2023;পল্লী বিদ্যুৎ-২০২১;বন অধিদপ্তর-২০২৩|অনুমোদন, ক্ষমতা প্রদান, স্বীকৃতি|Official approval or praise|Approval, Accreditation, Sanction, Acclaim, Commendation|Disapproval, Censure, Denunciation|The plan won the approbation of the whole board.
+Abandon|Cambridge IELTS;EMBA-2012/2022|পরিত্যাগ করা, অস্বীকার করা, ছেড়ে দেওয়া|To give up or leave completely|Renounce, Abnegate, Relinquish, Abdicate, Give up, Waive, Abjure, Forsake, Eschew|Adopt, Retain, Espouse, Pursue, Continue|The crew had to abandon the sinking ship.
+@U2
+Abolish|DMCL-2026;RU BBA-2026|বাতিল করা, উচ্ছেদ করা|To put an end to officially|Exterminate, Repeal, Terminate, Annul, Eliminate, Abrogate|Create, ~Rear, ~Forge, ~Fabricate, ~Erect|Many countries have abolished the death penalty.
+Appropriate|National University 2021;Eastern Bank-2008|উপযুক্ত, যথাযথ|Suitable; (verb) to take possession of for one's own use|Apt, Felicitous, Suitable, Proper, ~Accurate, ~Acquire|Improper, Inappropriate, Inopportune, Irrelevant, ~Misbehaving, Unfitting|Wear clothes appropriate for a job interview.
+Arduous|SBI PO-2022|শ্রমসাধ্য, কষ্টসাধ্য|Needing great effort|Hard, Strenuous, Difficult, Tough|Effortless, Facile, ~Mild, ~Pleasant, ~Trivial|They finished the arduous climb just before dark.
+Artless|MAT, CMAT-2020;SEB PLC PO-2025|সরল, কৌশলহীন; সৎ বা আন্তরিক|Honest or sincere; without guile|Without guile, Open and honest|Artful, ~Complicated, Pretentious, Sophisticated|Her artless answer made everyone trust her.
+Ascetic|BBS Nov 2021;JRT OG-2026|কঠোর সংযমী, সাধু, যোগী, সন্ন্যাসী|A person practising self-denial; severely simple in living|Practicing self-denial, Austere, Spartan, Abstemious, Self-disciplined, ~Austerity|Hedonistic, ~Sybarite, Indulgent, Luxurious|The monk lived an ascetic life in a bare room.
+Astute|BEZA AM-2020;City Bank-2026|তীক্ষ্ণবুদ্ধি, প্রখর বুদ্ধিসম্পন্ন, দূরদর্শী|Quick to see and use an advantage|Shrewd, Ingenious, Perceptive, Canny|Imprudent, Asinine, Fatuous, Inane|An astute investor sold her shares before the crash.
+Assiduous|IBBL PO-2012|উদ্যোগী, পরিশ্রমী, নিষ্ঠাবান|Hardworking and careful|Diligent, Persevering, Hardworking|Idle, Careless, Inactive, Lazy|Assiduous practice made him a fine typist.
+Assuage|CU 2020|উপশম করা, হ্রাস করা|To ease or lessen pain, hunger or anger|Satisfy, Soothe, Alleviate|Exacerbate, Aggravate|Nothing could assuage her grief.
+Attenuate|Premier Bank JTO-2013|লাঘব করা, কমানো, হ্রাস করা|To make thinner or weaker|Reduce, Decrease, Bring down|Strengthen|Thick walls attenuate the noise from the road.
+Audacious|MBA-2017;DBBL PO-2012;Eastern Bank-12|দুঃসাহসী, উদ্ধত, স্পর্ধা, ধৃষ্টতাপূর্ণ|Fearlessly bold, sometimes rude|Daring, Bold, Brazen, Blatant, Haughty, Insolent|Timid, Cowardly, Polite, ~Courtesy, Pusillanimous|The thieves carried out an audacious daylight robbery.
+Austere|Mutual Trust Bank TAO-2015;NRBC Bank PO-2023|কঠোর, কঠোর আত্মসংযমী|Forbiddingly stern; severely simple and unornamented|Severe, Stringent, Strict, Unadorned, Stern|Urbane, Ornate, Lavish, Gentle, Lenient|His office was austere, with only a desk and a chair.
+Autonomous|IFIC Bank OC-2013;GRE;PBL-2019|স্বায়ত্তশাসিত, স্বাধীন|Self-governing|Sovereign, Self-governing, Independent|Subservient, Unfree|The university is an autonomous institution.
+Aver|SBC AM-2024;IBA-MBA-2025;CU B Unit 2026|দৃঢ়তার সাথে বলা|To state firmly|Assert, Maintain, Declare, Affirm|Repudiate, Disavow, Deny|The witness averred that she had seen the driver.
+Baffle||হতবুদ্ধি করা, ধাঁধায় ফেলা; বানচাল করা, প্রতিহত করা|To confuse completely|Nonplus, ~Foil|Unravel, ~Facilitate|The strange illness baffled the doctors.
+Banal|JU 2015, 2026;Uttara Bank PO-2018;JU 2020-21|গতানুগতিক, মামুলি|Lacking originality; ordinary|Hackneyed, Trite, Commonplace, Pedestrian, Stale|Extraordinary, Stimulating, New, Novel|The film was spoiled by banal dialogue.
+Belie|MTBL PO-2012|মিথ্যা ধারণা জন্মান, প্রতিশ্রুতি রক্ষা না করা|To give a false impression of; to contradict|Contradict, Give a false impression, Disprove|Confirm, Verify|Her calm voice belied her fear.
+Belittle|JB LEO-2017;IBA-MBA-2012|মর্যাদাহানি করা; কোন ব্যক্তি বা বস্তুকে হেয় করা|To make someone or something seem unimportant|Trivialize, Humiliate|Praise, ~Priority, Eulogize|Do not belittle the efforts of beginners.
+@U3
+Beneficent|Auditor 2015|দয়ালু, দানশীল|Kindly; doing good|Generous, Charitable, Kindly, Doing good|Cold-hearted, Maleficent, Malicious, Misanthropic|A beneficent donor paid for the new library.
+Bolster|Padma Bank-2016|সমর্থন ও উৎসাহ দান করা|To support or strengthen|Support, Reinforce|Undermine|Good marks bolstered his confidence.
+Bombastic|MBA-IBA 2004-2005|শব্দাড়ম্বরপূর্ণ, ফাঁকা বুলি, অত্যধিক জমকালো|Using inflated language|Pompous, Verbose, High-flown, Turgid|Humble, Quiet, Terse, Reserved, Restrained|His bombastic speech was long but said nothing.
+Boorish||বর্বর, গেঁয়ো, অসভ্য|Rude and bad-mannered|Rude, Insensitive|Gentle, Kind, Polite|His boorish jokes embarrassed the guests.
+Burgeon|15th BCS|দ্রুত বেড়ে ওঠা, বিকশিত হওয়া|To grow or develop quickly|Flourish, Proliferate|Dwindle|Online shopping has burgeoned in recent years.
+Burnish||পালিশ করা, চাকচিক্য|To make shiny by rubbing|Make shiny by rubbing, Polish|~Dull, Tarnish|She burnished the brass lamp until it shone.
+Buttress||কোন ধারণা বা যুক্তি বা প্রথাকে সমর্থন করা|To support or strengthen an idea or argument|Support, Bolster, Strengthen|~Forbid, ~Disallow, ~Boycott, ~Disapproval|He buttressed his argument with facts and figures.
+Capricious|40th BCS|খামখেয়ালী, অনিয়মিত|Changing suddenly without reason|Whimsical, Unpredictable, Fickle|Firm, ~Determine, ~Prudent|The capricious weather ruined our picnic plans.
+Castigate|RBL SO-2013;DBBL PO-2017;JBL SO-2015;HSC 19|কঠোর সমালোচনা করা, ভর্ৎসনা করা, নিন্দা করা, বেদম প্রহার করা|To criticise or punish severely|Upbraid, Reproach, Chastise, Punish, ~Humiliate|Praise, Laud, Reward, Appreciate|The judge castigated the police for their carelessness.
+Catalyst|NBL TAO Cash-2017|অনুঘটক|An agent that speeds up a chemical action or a change|~Agent that speeds change|Block, Hindrance, Blockage, Prevention|The protest became a catalyst for reform.
+Caustic|18th BCS, PSC|বিদ্রূপাত্মক, দগ্ধকারক পদার্থ, দাহক|Burning; sarcastically biting|Scathing, Sarcastic, Burning|Kind, Mild, ~Nice, ~Sweet, ~Calm, Soothing|Her caustic remark hurt his feelings.
+Chicanery||প্রতারণা, ছল|Dishonest tricks|Trickery, Deception|Honesty, Truthfulness, Forthrightness|He won the election through chicanery.|The book also prints বোকা (fool) here, which does not fit, so I left it out.
+Coagulate|DU C unit 2019|জমাট বাঁধা, ঘনীভূত হওয়া|To change from liquid into a thick mass|Thicken, Congeal, Clot|Melt, ~Separate, ~Soften, Thin, Dilute|Blood coagulates when it meets the air.
+Clandestine|MBA 2018;NBL-2017;MBA 2015|গুপ্ত, লুক্কায়িত|Kept or done in secret|Sneaky, Surreptitious, Furtive|Open, ~Frank, Revealed, Blatant|The spies held a clandestine meeting at night.
+Coda|Hotel Management-2021|সংক্ষিপ্ত করা; সমাপনী অংশ|Concluding section of a musical or literary composition|~Summary, Conclusion|Commencement, Introduction, Opening, ~Start, Foreword, Preface|The symphony ends with a quiet coda.
+Construe|জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (D) 2025|ব্যাখ্যা করা, অর্থ করা, অনুবাদ করা (প্রসঙ্গ অনুযায়ী)|To interpret in a particular way|Explain, ~Articulate|Misconstrue, Misinterpret|Her silence was construed as agreement.
+Coarse|JRT OC-2026|রুক্ষ, খসখসে, অমার্জিত|Rough in texture or manner|Rough, Harsh, Crude|Fine, Smooth, Refined|The sack was made of coarse cloth.
+Consonant||সঙ্গতিপূর্ণ, সামঞ্জস্যপূর্ণ|In agreement or harmony with|Congruous, Harmonious|Discordant, Dissonant, Incongruous|His actions are consonant with his beliefs.
+@U4
+Cogent|RU MBA 2022-23;HSC-2019|প্রবল, জোরালো|Clear, logical and convincing|Convincing|Unconvincing, Unsound|She gave cogent reasons for changing the law.
+Commensurate|Bank/BCS/Other Exams|আনুপাতিক, সমানুপাতিক|Matching in size or degree|Proportionate, Equal, Appropriate|~Misappropriate|The salary is commensurate with experience.
+Compendium||সারসংক্ষেপ|A brief but comprehensive summary|Summary, ~Brief, ~Comprehensive|~Expand|He published a compendium of folk remedies.
+Complaisance|MBL PO-2018|অপরকে সন্তুষ্ট করার ইচ্ছা|Willingness to please others|Trying to please, Acquiescence|Disobedience|Out of complaisance, he agreed to every request.
+Compliant|MBBS 2020;DU 2020|অনুগত, বাধ্য, বিনয়ী|Ready to obey or yield|~Modest, Yielding, Obedient, Docile, Submissive|Recalcitrant, ~Cantankerous|The compliant patient followed every instruction.
+Conciliatory||বন্ধুত্বপূর্ণ|Intended to make peace|Reconciling, Soothing|~Rebellious, Antagonistic|After the quarrel he spoke in a conciliatory tone.
+Condone|RU MBA 2022-23|ক্ষমা করা, না দেখার ভান করা|To overlook or forgive wrong behaviour|Overlook, Forgive, Give tacit approval, Excuse|~Deny, ~Refuse, ~Regard, ~Respect, Censure, Condemn|The school does not condone cheating.
+Confound||কিংকর্তব্যবিমূঢ় করা, বিভ্রান্ত করা|To confuse and surprise|Confuse, Puzzle, Bewilder|~Calm, Clarify, ~Comfort, Enlighten|The magician's trick confounded the audience.
+Connoisseur|UPSC, MAT-2010|রসপণ্ডিত, শিল্পকলা প্রভৃতির সমঝদার|A person competent to judge art or matters of taste|Judge of art, Lover of art|Amateur, Novice, Neophyte|My uncle is a connoisseur of classical music.
+Contention||বিবাদ, যুক্তি|A dispute; a claim or thesis|Claim, Thesis|Agreement|It is her contention that the tax is unfair.
+Contentious||বিবাদমূলক, কলহপ্রিয়|Causing or liking argument|Quarrelsome, Controversial|Peaceful, Pacific, Amiable|Land ownership is a contentious issue in the village.
+Contrite|Khulna University 2022-23|কৃতকর্মের জন্য অনুতপ্ত|Deeply sorry for a wrong done|~Chastened, Penitent, Repentant, Remorseful|~Hurtful, Impenitent, ~Indifferent, ~Defiant|The contrite boy apologised for breaking the window.
+Conundrum|MBBS 2015|হেঁয়ালি, ধাঁধা, প্রহেলিকা|A puzzle or riddle|Puzzle, Riddle, Dilemma, Enigma, Mystery|~Consistency, ~Reliability|How to cut costs without cutting jobs is a conundrum.
+Cordial||সহৃদয় বা আন্তরিক|Warm and friendly|Warm, Congenial|Hostile, Aggressive|We received a cordial welcome from our hosts.
+Corroborate||সমর্থন করা, প্রমাণ দ্বারা নিশ্চিত করা|To support with evidence|Confirm, Verify, Validate|Deny, Disprove, Refute|Two witnesses corroborated his story.
+Cynical|32nd BCS;DU A 2021;JRT 8 Banks 2022|নৈরাশ্যবাদী, সংশয়প্রবণ, মানুষের সততা বা উদ্দেশ্য সম্পর্কে অবিশ্বাসী|Distrusting people's honesty or motives|Pessimistic, Skeptical, Doubtful, Distrustful|Uncynical, Optimistic, Gullible|Years in politics had made her cynical.
+Convoluted||বাঁকানো, জটিল|Coiled around; very complicated|Involved, Intricate|Straight, Clear, Uncomplicated|The plot was so convoluted that nobody could follow it.
+Craven||কাপুরুষ|Lacking courage|Cowardly|Brave|It was a craven act to run away and leave the child.
+Cruel|DU C unit 2017;Probashi Kallyan Bank 2018;JnU C 2014;JU A 2013;সোনালী ব্যাংক 2018|অমানবিক, কঠোর, নির্দয়|Causing pain without pity|Brutal, Ruthless, Savage|Compassionate, Sympathetic|It is cruel to keep a bird in such a tiny cage.
+Daunt||ভয় দেখানো, নিরুৎসাহিত, ভীত করা|To discourage or frighten|Intimidate, Frighten|~Calm, ~Comfort, ~Delight, Encourage, Hearten|The size of the task did not daunt her.
+Decorous|MBM 2019|বিনয়, নম্র|Polite and proper in behaviour|~Modesty, ~Etiquette|Impolite, Indecent, Inappropriate|The guests behaved in a decorous manner.
+Default||ঋণ বা অর্থ পরিশোধে ব্যর্থ|Failure to do something required, such as repaying a loan|Failure to act|~Right, ~Sufficiency|The company is in default on its bank loan.
+Deference|RU MBA 2022-23;NSI 2015|শ্রদ্ধা, সম্মান|Courteous regard for another's wishes|Esteem, Homage, Reverence|Contempt, Dishonor|They stood up in deference to the old teacher.
+Delineate||চিত্রের সাহায্যে বর্ণনা করা, সুন্দরভাবে বর্ণনা করা|To describe or draw exactly|Portray, Depict, Sketch, Explain|~Confuse, Distort|The report delineates the duties of each officer.
+Denigrate||কলঙ্কিত করা, হেয় করা|To criticise unfairly|Blacken|Extol|It is wrong to denigrate other people's faith.
+Deride||উপহাস করা, বিদ্রূপ করা|To laugh at with contempt|Ridicule, Mock|Praise, Respect|Critics derided the plan as childish.
+Derivative|MBA 2019-20|মৌলিক নয়|Unoriginal; obtained from another source|Unoriginal, Obtained from another source|~Superior, Original, Unique|His first novel was dull and derivative.
+Desiccate||শুষ্ক করা, শুকান|To dry up completely|Dry up|~Moist|The hot wind desiccated the crops.
+Defiant|রাজশাহী কৃষি উন্নয়ন ব্যাংক 2017;MBBS 2019-20;বাংলাদেশ কৃষি ব্যাংক 2017;NRBC ব্যাংক Jan 2021|যে ইচ্ছাকৃতভাবে নিয়ম, আদেশ বা কর্তৃপক্ষের বিরোধিতা করে|Openly refusing to obey|Rebellious, Insubordinate|Obedient, Docile, Ductile|The defiant child refused to say sorry.
+Desultory|কবি নজরুল বিশ্ব.বি-২০১৯;DU C unit 2007-08|এলোমেলো|Without plan or purpose|Aimless, Discursive, Haphazard, Scattered|Planned, Organized|They had a desultory chat about the weather.
+Deterrent|MBA-IBA-2012|প্রতিবন্ধক|Something that discourages an action|Hindrance, Restraint, Prevention|Encouragement, Incentive|Heavy fines act as a deterrent to speeding.
+Diatribe|JRT OC-2026|গালিগালাজ, তীব্র সমালোচনা, সুদীর্ঘ আলোচনা|A long, bitter verbal attack|Bitter scolding, Invective|Compliment, Praise, Recommendation|He launched into a diatribe against the referee.
+Dichotomy|NRB Global Bank PO-2018;CU 2022-23|বৈপরীত্য, দ্বিবিভাজন|Branching into two parts, especially contradictory ones|Split, ~Riddle, ~Conundrum|Agreement, Likeness, Sameness, Similarity|There is a dichotomy between what he says and what he does.
+Diffidence||আত্মবিশ্বাসের অভাব, সংকোচ|Shyness; lack of self-confidence|Shyness|Confidence|Her diffidence kept her from speaking in class.|The book prints অবিশ্বাস. "Lack of self-confidence" is the exact sense, so I wrote that instead.
+Diffuse||বিস্তৃত করা, চারদিকে ছড়িয়ে যাওয়া|To spread out like a gas; wordy|Wordy, Rambling, Spread out|Concentrate|The smell of coffee diffused through the house.
+Digression||প্রসঙ্গ হতে চ্যুত হওয়া|Moving away from the main subject|Deviation|~Accord, ~Similarity|After a short digression, the speaker returned to his topic.
+Dirge||গান, অন্ত্যেষ্টিগাথা|A funeral song|Lament with music|~Soft, ~Unperceptive, ~Dull, ~Mild|A slow dirge was played at the funeral.
+Distinct|JU 2013;DU C 2019-20;DBBL MTO-2024|পৃথক, স্বতন্ত্র; যা অন্য কিছু থেকে স্পষ্টভাবে আলাদা|Clearly different or easily recognised|Discrete, Separate, Obvious, Patent, Manifest|Similar, ~Like, Blurred, Obscure|The twins have quite distinct personalities.
+Divulge|AB Bank-11;IBA-BBA 2018|গোপন তথ্য ফাঁস করা|To make a secret known|Reveal, Disclose|Hide, Conceal|He refused to divulge the source of the news.
+@U5
+Disabuse||ভুল ধারণা বা মোহ থেকে মুক্ত করা|To free someone from a false belief|Undeceive, Disillusion|~Limit, ~Restrain|Let me disabuse you of the idea that this is easy.
+Discerning|Postal Life Insurance-2022|নির্ণায়ক, বিচক্ষণ|Mentally quick and observant; having insight|Observant, Having insight|Unaware, Disregardful, Neglectful|Discerning readers will notice the mistake.
+Discordant|BBS-2019|বিসদৃশ|Not in harmony; conflicting|~Idiosyncratic, ~Weird, Conflicting|Similar, Agreeable, Concordant, Cooperating, Harmonious|His angry speech struck a discordant note at the party.
+Discredit||সুনামহানি, কলঙ্ক|To damage the good name of|Defame, Destroy confidence in, Disbelieve|~Flatter, Honor, Laud, Praise, ~Upgrade, Credit|They spread rumours to discredit the minister.
+Discord|NSI AD-2019|মতানৈক্য, বেসুরো|Lack of agreement|Friction, Dispute, Conflict, Cacophony|Harmony, Consonance|Money problems caused discord in the family.
+Discrepancy||অমিল|A difference between things that should match|Difference|Correspondence|There is a discrepancy between the two bills.
+Discrete||স্বতন্ত্র|Consisting of distinct parts|Separate, Unconnected|~Similar, Attached, Combined, Joined|The course is divided into five discrete units.
+Disingenuous||অসরল, কপট|Not sincere; pretending to know less than one does|Deceitful, Insincere|Candid, Outspoken|It was disingenuous to say he had never seen the letter.
+Disinterested|DU C unit 2019-20;বশেমুপ্রবি G-2020|নিরপেক্ষ|Having no personal interest; fair|Unprejudiced, Impartial, Unbiased|Prejudiced, Biased|A disinterested judge must decide the case.
+Disjointed||টুকরা টুকরা|Separated at the joints; lacking coherence|Lacking coherence|Coherent, Connected, Contiguous, Jointed, Ordered, ~United|He gave a disjointed account of the accident.
+Disperse|BWDB-2019, 2025|ছত্রভঙ্গ করা, ছড়িয়ে দেওয়া|To scatter in different directions|Scatter, Diffuse|Congregate, Assemble|The police dispersed the crowd.|The book prints this headword as "Disparage", but its meaning, synonyms and antonyms are those of "Disperse". Corrected.
+Dismiss||খারিজ, বাদ দেওয়া|To reject or send away|Reject, Eliminate from consideration|~Assemble|The court dismissed the case for lack of evidence.
+Disparage|বশেমুপ্রবি 2020;BB OG-2016;বঙ্গবন্ধু প্রযুক্তি ২০২০|অবজ্ঞা করা, হেয় করা|To speak of as having little value|Belittle, Criticize|Applaud, Praise|Do not disparage your rivals; learn from them.
+Disparate|KSB 2021;IBBL G-3 2020;DU C Unit 2019-20;NU 2019-20|অসম, অসদৃশ|Completely different in kind|Different, Unrelated, Distinctive|Similar, Like|The book joins disparate ideas from art and science.
+Dissemble|MBM 2016;KSB 2021;IBBL G-3 2020;DU 2016-17|গোপন রাখা বা নিজের সত্যিকার অনুভূতি গোপন করা|To hide one's real feelings|Disguise, Pretend, Suppress|Divulge, Disclose, Expose, Reveal|She dissembled her anger with a smile.
+Disseminate||প্রচার করা, বিস্তার করা|To spread information widely|Distribute, Spread, Scatter|Conceal, Hide, Collect|Radio helps disseminate health advice in villages.
+Dogged||দৃঢ়প্রতিজ্ঞ, অবিচল; বাধা-বিপত্তি সত্ত্বেও লক্ষ্যে অটল থাকা|Showing determination that does not give up|Stubborn, Obstinate, Tenacious|~Weak, ~Feeble|Her dogged effort finally won her the job.

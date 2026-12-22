@@ -1,0 +1,277 @@
+# Same columns as the unit files. Lines starting "=" repeat a word already in Units 1-20: =word|exams|extra synonyms|extra antonyms
+@L1
+Abstruse||বোঝা বা ধারণ করা কঠিন|Hard to understand or grasp|||His abstruse theory confused even the experts.
+Acute||তীক্ষ্ণ, বুদ্ধিমান, সজাগ|Sharp; shrewd|Sharp, Shrewd||Dogs have an acute sense of smell.
+=Alacrity|Combined SO-2026|Eagerness, Promptness|Reluctance
+Adroit||দক্ষ, নিপুণ, চতুর, বিচক্ষণ; সামাজিকভাবে স্বচ্ছন্দ|Skillful; clever; socially at ease|Skillful, Dexterous, Clever, Shrewd||She is adroit at handling difficult customers.
+Adverse||প্রতিকূল, বিরোধী|Unfavorable; antagonistic|Unfavorable, Antagonistic||The match was cancelled because of adverse weather.
+=Ascetic|JRT OG-2026||
+Affectation||অপ্রাকৃতিক বা কৃত্রিম আচরণ, সাধারণত প্রভাবিত করার উদ্দেশ্যে|Unnatural or artificial behaviour, usually intended to impress|||His foreign accent is pure affectation.
+=Ambiguous||Unclear, Confusing|
+=Ambivalent||Undecided|
+=Ameliorate|||
+Anoint||ঈশ্বরীয় সাহায্যে বা সদৃশ ভাবে নির্বাচন করা|To choose by or as if by divine intervention|||The old leader anointed his son as successor.
+Arcane||রহস্যময়, শুধুমাত্র কয়েকজনের কাছে পরিচিত|Mysterious; known only to a select few|Mysterious||The arcane rules of the club puzzled new members.
+Archaic||অত্যন্ত পুরানো, প্রাচীন, সেকেলে|Extremely old; outdated|Ancient, Outdated, Extremely old||The factory still uses archaic machines.
+=Artless|SEB PLC PO-2025|Honest, Sincere, Natural|
+Ascendancy||আধিপত্য, কর্তৃত্ব|Supremacy; domination|Supremacy, Domination||The party gained ascendancy after the election.
+Aspiration||উচ্চ সাফল্যের প্রতি প্রবল আকাঙ্ক্ষা|A strong desire for high achievement|Strong desire||Her aspiration is to become a bank officer.
+=Assiduous|||
+Astonishment||দারুণ বিস্ময় বা বিস্ময়|Great surprise or amazement|Amazement, Great surprise||To our astonishment, the old car started at once.
+Augment|BIDA AD-25;47th BCS Written|বড় করা, যোগ করা, বৃদ্ধি করা|To make bigger; to add to|Increase, Add to, Make bigger||He teaches in the evening to augment his income.
+=Austere||Unadorned, Stern|
+Avarice||লোভ, সম্পদের প্রতি অত্যধিক লোভ|Excessive love of riches|Greed||Avarice led him to cheat his own brother.
+Aversion||স্থির, তীব্র অপছন্দ|A fixed, intense dislike|Intense dislike||She has an aversion to loud music.
+=Banal||Unoriginal, Ordinary|
+Base||শালীনতার অভাব থাকা বা প্রদর্শন করা; নীচ|Having or showing a lack of decency|||Betraying a friend for money is a base act.
+=Belie|||
+Benign||কোমল, ক্ষতিকর নয়, দয়ালু|Gentle; not harmful|Gentle, Not harmful, Kind, Mild||The doctor said the tumour was benign.
+Boon||সময়োপযোগী আশীর্বাদ বা উপকার|A timely blessing or benefit|Blessing, Benefit||The new road is a boon to the farmers.
+Bucolic||চমৎকার গ্রামীণ, গ্রামের মতো, দেশীয়|Charmingly rural|Rural, Rustic, Country-like||They retired to a bucolic village in the hills.
+Coercive|JRT SO-2026|জবরদস্তিমূলক, বলপ্রয়োগকারী|Using force or threats|Forceful, Compulsory|Voluntary, Persuasive|The police were accused of using coercive methods.
+Canny||সতর্ক এবং বুদ্ধিমান|Careful and shrewd|Careful, Shrewd||A canny shopper compares prices first.
+Canonize||শুদ্ধ হিসেবে গণ্য করা, মহিমান্বিত করা|To treat as sacred; to glorify|Glorify, Treat as sacred||Fans have almost canonized the late singer.
+Credulous|BIDA-2025|সহজে বিশ্বাসপ্রবণ, অন্ধভাবে বিশ্বাস করে এমন|Too ready to believe things|Gullible, Naive, Trusting||Credulous people fall for such tricks.
+@L2
+Clangor||জোরে কোলাহল, হট্টগোল|A loud racket; a din|Racket, Din||The clangor of bells woke the whole street.
+Coalesce||এক হয়ে একত্রিত হওয়া, সংযুক্ত হওয়া|To come together as one|Fuse, Unite, Come together||Small groups coalesced into a national movement.
+Collusion||ষড়যন্ত্র, গোপন সহযোগিতা|Secret cooperation for a dishonest purpose|Conspiracy, Secret cooperation||The two firms fixed prices in collusion.
+=Commensurate|||
+Comprehensive||সবকিছু অন্তর্ভুক্ত, ব্যাপক|Covering or including everything|Including everything||The guide gives comprehensive coverage of the syllabus.
+Concoct||দক্ষতা এবং বুদ্ধিমত্তা ব্যবহার করে পরিকল্পনা করা|To devise, using skill and intelligence|Devise||He concocted an excuse for being late.
+Concomitant||একই সাথে সংঘটিত বা বিদ্যমান|Occurring or existing concurrently|Occurring concurrently||Loss of memory is a natural concomitant of old age.
+=Confound||Perplex|
+Conjure||যাদু বা অতিপ্রাকৃত উপায়ে আহ্বান বা ডাকা; যাদুর মতো কিছু সৃষ্টি বা কল্পনা করা|To call up as if by magic|||The smell of rain conjures up memories of my village.
+Cajole|BIDA AD-2025|মিষ্টি কথায় বা তোষামোদ করে কাউকে রাজি করানো, প্রলুব্ধ করা|To persuade by flattery or gentle urging|Persuade, Coax, Wheedle, Entice|Deter, Discourage, Dissuade, ~Warn|He cajoled his father into buying a motorbike.
+Crepuscular|50th BCS|গোধূলিকালীন; ভোর বা সন্ধ্যার সময় সক্রিয় (বিশেষ করে প্রাণীদের ক্ষেত্রে)|Relating to twilight; active at dawn or dusk|~Twilight, ~Dusk||Rabbits are crepuscular animals.
+Continuity||একটানা প্রবাহ বা ধারাবাহিকতা; একটি সুশৃঙ্খল সম্পূর্ণতা|An uninterrupted succession or flow; a coherent whole|Uninterrupted flow||The new manager promised continuity in policy.
+Conventional||সাধারণ, গতানুগতিক|Common and customary|Common, Customary, Unexceptional||She prefers conventional medicine to herbal cures.|The book also prints ব্যতিক্রমী (exceptional), which is the opposite, so I left it out.
+Cosmopolitan||অনেক জায়গা বা অবস্থায় স্বচ্ছন্দ, আন্তর্জাতিকভাবে পরিশীলিত|At home in many places; internationally sophisticated|Worldly, Internationally sophisticated||Dubai is a cosmopolitan city.
+Covet||ঈর্ষান্বিতভাবে কামনা করা|To wish for enviously|Desire, Crave, Envy|Dislike, Renounce, Spurn|He coveted his neighbour's new car.
+Credence||সত্য বা বৈধ হিসেবে গ্রহণ|Acceptance as true or valid|Acceptance as true||The new evidence gives credence to her story.
+Cunning||চতুর কৌশল এবং প্রতারণায় পারদর্শী|Marked by artful subtlety and deceptiveness|Sly, Crafty||The cunning fox tricked the crow.
+Cursory||তড়িঘড়ি, অগভীর|Hasty; superficial|Perfunctory, Superficial, Hasty|Thorough, Meticulous|He gave the contract only a cursory glance.
+=Daunt||Make fearful|
+Debacle||হঠাৎ সহিংস পতন বা বিপর্যয়; সম্পূর্ণ পরাজয়|A sudden, complete failure or defeat|Collapse, Rout, Violent breakdown||The bank's collapse was a financial debacle.
+=Defiant||Boldly resisting|
+Deflect||বাঁক নেওয়া বা কাউকে/কিছুকে বাঁকাতে বাধ্য করা|To turn aside or cause to turn aside|Turn aside||The goalkeeper deflected the ball over the bar.
+Delimit||সীমা বা সীমানা নির্ধারণ করা|To establish the limits or boundaries|Establish limits||The treaty delimits the border between the two states.
+=Derivative|||
+=Disparate||Incompatible, Unequal|
+Dispassionate||শক্তিশালী অনুভূতি বা আবেগ দ্বারা প্রভাবিত নয়|Not influenced by strong feelings or emotions|Not influenced by emotions||A judge must take a dispassionate view of the case.
+=Dissemble||Conceal|
+=Disseminate|47th BCS Written|Make widely known|
+Doctrinaire||ব্যবহারিক দিক না দেখে কঠোরভাবে কোনো মতবাদ অনুসরণ করা|Inflexibly committed to a doctrine without regard to its practicality|||His doctrinaire approach left no room for compromise.
+=Dogmatic|||
+@L3
+Dubious||সন্দেহপূর্ণ, অনিশ্চিত|Full of doubt; uncertain|Uncertain, Full of doubt||I am dubious about his promise to pay.
+Duplicity||দ্বিমুখী হওয়ার কাজ, দ্বৈত আচরণ, প্রতারণা|The act of being two-faced|Double dealing, Deception||His duplicity was exposed when both friends compared notes.
+Dynamism||ক্রমাগত পরিবর্তন, কার্যকলাপ বা অগ্রগতি|Continuous change, activity, or progress|||The young director brought dynamism to the company.
+=Ebullient||Bubbling with excitement|
+=Eccentric||Not conventional, Irregular|
+=Eclectic|||
+=Efficacy|ICB Capital Management Senior Officer-2026;City Bank MTO-2026||
+Efflorescence||ধীরে ধীরে কোনো কিছুর বিকাশ বা প্রসার; সর্বোচ্চ উৎকর্ষের সময়|A gradual process of unfolding or developing; the time of greatest vigor|||The period saw an efflorescence of Bengali poetry.
+Egalitarianism||সকল মানুষের সামাজিক ও অর্থনৈতিক সাম্যের বিশ্বাস|The belief in the social and economic equality of all people|||Free schooling for all reflects the state's egalitarianism.
+Egoism||স্বার্থপরতা; নিজস্ব স্বার্থকে মানব আচরণের চালিকাশক্তি হিসেবে দেখার মতবাদ|The doctrine that human behaviour is motivated by self-interest|||His egoism kept him from helping anyone.
+=Equanimity|BKB SO-2015;IFIC TSO-2026|Calmness, Poise|Anxiety, ~Disturbance, Irritation, Panic, Excitement
+Enigma||গুপ্তরহস্য|A mystery|Mystery, Puzzle, Riddle, Conundrum, Paradox||How the thief escaped remains an enigma.
+Epitome||সংক্ষিপ্ত সারসংক্ষেপ; কোন কিছুর নিখুঁত উদাহরণ|The perfect example of something; a brief summary of the whole|Embodiment, Essence, Quintessence, Exemplar||She is the epitome of good manners.
+=Equivocal|||
+Erroneous||ত্রুটি থেকে উদ্ভূত, ভুল|Containing or derived from error|Mistaken||The report was based on erroneous figures.
+Erstwhile||অতীতে, প্রাক্তন সময়ে, পূর্বে|In the past; former|Formerly, At a former time||His erstwhile friends now avoid him.
+=Erudite||Deeply learned|
+Ethos||কোনো ব্যক্তি, সমাজ, প্রতিষ্ঠান বা যুগের বৈশিষ্ট্যমূলক নীতি, মূল্যবোধ ও আদর্শ; চেতনা|The characteristic values and spirit of a person, group or age|||Hard work is part of the company's ethos.
+Eloquent|JRT SO-2026|বাগ্মী, সাবলীল ও প্রভাবশালী বক্তা|Able to speak fluently and persuasively|Articulate, Fluent|Inarticulate, Tongue-tied|Her eloquent speech moved the audience to tears.
+=Exacerbate|||
+Exigent||দ্রুত ব্যবস্থা নেওয়ার দাবি, জরুরী|Demanding prompt action|Urgent||The exigent needs of the refugees could not wait.
+Explicit||স্পষ্টভাবে এবং সরাসরি প্রকাশ|Clearly and directly expressed|Clearly expressed||He gave explicit instructions to lock the door.
+Exploit||সর্বোচ্চ সুবিধা লাভের উদ্দেশ্যে ব্যবহার করা, প্রায়ই স্বার্থপর বা অনৈতিক উপায়ে|To use to the greatest advantage; to use selfishly or unethically|||Some factories exploit their workers.
+Extant||এখনও অস্তিত্ব আছে, ধ্বংস হয়নি|Still in existence; not destroyed|Still in existence, Not destroyed||Only two copies of the manuscript are extant.
+Extemporaneous||অল্প বা কোন প্রস্তুতি ছাড়াই সম্পাদিত|Carried out with little or no preparation|||He gave an extemporaneous speech at the wedding.
+Extraneous||অপ্রয়োজনীয়, অপ্রাসঙ্গিক, অতিরিক্ত|Not needed or not related|Unnecessary, Irrelevant, Extra||Remove all extraneous details from your essay.
+Extrapolate||পরিচিত কিছু থেকে অনুমান করা|To project or deduce from something known|Infer, Project||We can extrapolate future sales from this year's figures.
+@L4
+=Facetious||Not serious|
+Flagitious|BKB SO-2015|জঘন্য অপরাধমূলক, অত্যন্ত নিন্দনীয়, পাপাচারপূর্ণ|Shamefully wicked or criminal|Heinous, Atrocious|Virtuous, Noble, Innocent|The court punished his flagitious crimes.
+Feckless||অসতর্ক ও দায়িত্বজ্ঞানহীন|Careless and irresponsible|Careless, Irresponsible||Her feckless husband never kept a job.
+Feeble||শারীরিক শক্তির অভাব, দুর্বল|Lacking bodily strength|Weak||The old man was too feeble to climb the stairs.
+Feign||ভান করা, মিথ্যা ছদ্মরূপ ধারণ করা|To give a false appearance of|Give a false appearance||He feigned illness to miss school.
+Fortuitous||আকস্মিক, ঘটনাক্রমে ঘটছে|Occurring by chance|Accidental, Occurring by chance||Our fortuitous meeting led to a long friendship.
+=Flout|BIDA AD-2025|Ignore|
+Glum||বিষাদগ্রস্ত, মনমরা|Moody and melancholy|Moody, Melancholy||He looked glum after the defeat.
+Harbinger||অগ্রদূত, একটি সংকেত|A forerunner; a signal of|Forerunner, Signal||The cuckoo is a harbinger of spring.
+Herald||আনন্দের সঙ্গে ঘোষণা করা; বার্তাবাহক|To proclaim, especially with enthusiasm; a messenger|~Blurt out, Trumpet, Proclaim, Messenger||The discovery heralded a new age of medicine.
+Heterodox||প্রচলিত বিশ্বাসের সঙ্গে অসম্মত, প্রচলিত মতের বিরোধী|Not in agreement with accepted beliefs|Not in agreement with accepted beliefs||His heterodox views angered the priests.
+Hidebound|Dhaka Bank MTO-2025|একগুঁয়ে পক্ষপাতদুষ্ট, সংকীর্ণমনা, বা অনমনীয়|Stubbornly prejudiced, narrow-minded or inflexible|Narrow-minded, Inflexible, Rigid, Reactionary, Dogmatic||The hidebound committee rejected every new idea.
+=Homogeneous|||
+Hortatory||উৎসাহব্যঞ্জক বা প্রবল আহ্বানসূচক|Marked by exhortation or strong urging|Strongly urging||The captain gave a hortatory talk before the match.
+Humanism||মানবতাবাদ|A system of thought that focuses on humans and their values, capacities and worth|||Humanism places people at the centre of thought.|The book gives no Bangla meaning here. I wrote this one.
+Hypothesis||যা যুক্তি বা তদন্তের জন্য সত্য বলে ধরা হয়, একটি অনুমান|Something taken to be true for the purpose of argument or investigation|Assumption||The experiment proved her hypothesis.
+Hirsute||অতিরিক্ত লোমযুক্ত, লোমশ, চুলে ঢাকা (বিশেষ করে শরীর/মুখে)|Hairy||Bald|The hirsute sailor had a beard down to his chest.
+Illuminate||বোধগম্য করা, স্পষ্ট করা|To make understandable|Clarify, Make understandable||The examples illuminate a difficult rule.
+Imminent||শীঘ্রই ঘটবে এমন, সন্নিকটে|Just about to happen|Just about to happen||Dark clouds showed that rain was imminent.
+Impecunious||অর্থহীন বা দারিদ্র্যগ্রস্ত, যার কাছে টাকা-পয়সার অভাব থাকে|Having little or no money|Having little money||The impecunious student could not pay his rent.
+Impediment||বাধা, প্রতিবন্ধক|Something that blocks progress|Hindrance, Obstruction||Lack of money is an impediment to his studies.
+Impenetrable||অনুপ্রবেশ করা বা প্রবেশ করা অসম্ভব; বোঝা অসম্ভব|Impossible to enter; impossible to understand|||The forest was dark and impenetrable.
+Imperative||প্রয়োজনীয় বা জরুরী|Necessary or urgent|Necessary, Urgent||It is imperative that you arrive on time.
+Imperceptible||মন বা ইন্দ্রিয় দ্বারা উপলব্ধি করা অসম্ভব বা কঠিন|Impossible or difficult to perceive by the mind or senses|||The change in colour was almost imperceptible.
+Impetus||প্রেরণা, উদ্দীপনা|An impelling force|Impulse, Impelling force||The prize gave fresh impetus to her research.
+=Implicit||Implied|
+Inalienable||অন্যদের কাছে স্থানান্তর করা যাবে না, অবিচ্ছেদ্য|Unable to be transferred to others|||Every citizen has an inalienable right to liberty.
+Incendiary||যা শক্তিশালী অনুভূতি বা সংঘাত সৃষ্টি করার ঝোঁক রাখে|Tending to arouse strong emotion or conflict|Provocative, Controversial, Inflammatory, Contentious||The incendiary speech started a riot.
+Incense||খুব রাগান্বিত করা|To make very angry|Make very angry||The unfair decision incensed the players.
+Inclusive||যা তার পরিধির মধ্যে অনেক কিছু বা সবকিছুকে অন্তর্ভুক্ত করে|Taking in a great deal or everything within its scope|||The price is inclusive of breakfast.
+Indefatigable||অবিচল প্রচেষ্টা চালিয়ে যাওয়ার ক্ষমতা থাকা, অক্লান্ত|Showing a capacity for persistent effort|Untiring, Unflagging, Persistent, Relentless||She was an indefatigable worker for women's rights.
+Indict||অপরাধের অভিযোগ করা, কঠোরভাবে সমালোচনা করা|To accuse of wrongdoing|Accuse, Criticize severely||The former minister was indicted for corruption.
+=Indifferent||~Mediocre|
+@L5
+=Indolent||Sluggish, Lethargic, Slothful|
+Industrious||কাজ বা পড়াশোনায় উদ্যমী, পরিশ্রমী|Energetic in work or study|Energetic in work||Industrious students finish their work early.
+Inhibit||ফিরে রাখা, আটকে রাখা|To hold back|Restrain, Hold back||Shyness inhibited him from asking questions.
+=Innocuous||Benign, Mild, Unobjectionable|
+Innovation||নতুন কিছু চালু করার কাজ, উদ্ভাবন|The act of introducing something new|Introducing something new||Mobile banking was a great innovation.
+Inscrutable||বোঝা বা ব্যাখ্যা করা কঠিন|Difficult to understand or interpret|Difficult to understand||His inscrutable smile told us nothing.
+=Insipid||Bland, Tasteless, Monotonous, Uninspiring, Drab, ~Dry|
+Insular||সংকীর্ণমনা, বিচ্ছিন্ন|Narrow-minded; cut off from other people and ideas|Narrow-minded, Isolated||The insular community distrusted outsiders.|The rows are shifted in the book: it prints the meaning of "Integrate" beside this word. I wrote the correct meaning.
+Integrate||দুই বা ততোধিক জিনিস একত্রিত করা|To combine two or more things into a whole|Combine, Merge, Unite, Consolidate, Incorporate, Blend||The new software integrates all our records.
+Invalidate||বাতিল করা, অকার্যকর করা|To make no longer valid|Nullify, Cancel||One missing signature can invalidate the form.|The rows are shifted in the book: it prints the meaning of "Irksome" beside this word. I wrote the correct meaning.
+Irksome||বিরক্তি বা ক্লান্তি সৃষ্টি করে|Causing annoyance or weariness|Annoying, Tedious, ~Boring, Tiresome, Irritating, Vexing, ~Nuisance, ~Displeasing||Filling in the same form twice is irksome.
+Ironic|IBA-MBA, JnU 2026|ব্যঙ্গাত্মক, বিদ্রূপপূর্ণ|Saying or being the opposite of what is meant or expected|Sarcastic, Sardonic, ~Mocking, ~Cynical, Wry, Satirical, Paradoxical||It is ironic that the fire station burned down.
+Kindred||আত্মীয়, সখ্যসম্পন্ন, রক্তের সম্পর্কযুক্ত|Related by blood or alike in nature|Related, Allied, Similar, Connected, Affiliated, Like-minded, ~Kin, ~Relatives, Cognate, Comparable||The two artists were kindred spirits.
+=Laconic||Concise|Talkative
+=Laud||Praise, Acclaim|Criticize, Condemn
+=Lucid||Clear|Confusing
+Lucrative||সম্পদ সৃষ্টি, লাভজনক|Producing wealth|Profitable, Producing wealth||He left teaching for a more lucrative job.
+Luminary||যিনি অনুপ্রেরণার উৎস অথবা কোনো ক্ষেত্রে বিশিষ্টতা অর্জন করেছেন|A person who inspires others or achieves eminence in a field|||Many luminaries of science attended the event.
+Magnify||আরও তীব্র বা চরম করে তোলা, বড় করে দেখানো|To make more intense or extreme|Make more intense||Fear magnified every small sound.
+Makeshift||ক্ষণস্থায়ী, অস্থায়ীভাবে ব্যবহারের জন্য উপযোগী|Suitable as a temporary substitute|Temporary||They slept in a makeshift tent after the flood.
+Malign||মন্দ, ক্ষতিকর এবং বিশেষ করে মিথ্যা কথা বলা|To make evil, harmful and often untrue statements about|Speak evil of||She was maligned by jealous rivals.
+Marginalize||নিম্নস্তরে বা প্রান্তে সরিয়ে দেওয়া বা সীমাবদ্ধ করে রাখা|To relegate or confine to a lower or outer edge|||Poor people are often marginalized in society.
+Melee|BB AD-2023|হাতাহাতি লড়াই, গোলযোগপূর্ণ সংঘর্ষ, বিশৃঙ্খল মারামারি|A confused fight|Brawl, Skirmish||Three people were hurt in the melee.
+Mendacious||মিথ্যা বলা, অসৎ|Lying; dishonest|Lying, Dishonest||The mendacious witness was sent to jail.
+=Mitigate|||
+Morbid||অস্বাস্থ্যকর বা বিকৃত চিন্তা ও অনুভূতি, বিশেষ করে মৃত্যু বা রোগ-ব্যাধি সম্পর্কিত|Having unwholesome thoughts, especially of death or disease|Unwholesome||He has a morbid interest in graveyards.
+Mortify||অপমান করা|To make someone feel deeply ashamed|Humiliate, Embarrass, Shame, Chagrin, Abash||I was mortified when my phone rang in the exam hall.
+=Mundane|||
+Munificent||অত্যন্ত উদার, দানশীল|Very generous|Very generous, Lavish||A munificent gift paid for the new hospital wing.|The book prints জমকালো; শালীন (gorgeous; decent). The word means very generous, so I corrected the Bangla.
+@L6
+Naivete||জাগতিক অভিজ্ঞতা ও উপলব্ধির অভাব, সরলতা|Lack of worldly experience and understanding|||His naivete made him trust the wrong people.
+Narcissism||নিজের শরীর বা নিজের প্রতি অত্যধিক ভালবাসা|Excessive love of one's body or oneself|Excessive self-love||Posting fifty selfies a day looks like narcissism.
+Notorious||ব্যাপকভাবে পরিচিত এবং সাধারণত প্রতিকূলভাবে, কুখ্যাত|Known widely and usually unfavorably|||The road is notorious for accidents.
+Nascent|JRT OC-2026|নবজাত, উদীয়মান, সূচনালগ্নে থাকা|Just beginning to develop|Emerging, Developing|Mature, Established|The nascent film industry needs support.
+Nebulous|BB AD-23|অস্পষ্ট, অস্পষ্ট ধারণাসম্পন্ন, ধোঁয়াটে, অপরিষ্কার|Not clear or definite|Vague, Jumbled|~Sententious|He has only a nebulous idea of his future.
+Obscure||অস্পষ্ট, অজানা, বুঝতে কঠিন, অন্ধকার|Unknown; hard to understand; dark|Unknown, Hard to understand, Dark||The poem is full of obscure references.
+Offset||ভারসাম্য বজায় রাখা, প্রতিহত করা বা ক্ষতিপূরণ করা|To compensate for|Counterbalance, Counteract, Compensate for||Higher sales offset the rise in costs.
+Omnipresent||একযোগে সর্বত্র উপস্থিত|Present everywhere simultaneously|Present everywhere||Security cameras are omnipresent in the building.
+=Opaque|||
+=Opulent||Luxurious, Wealthy, Prosperous|
+Orthodox||ধর্মীয় বা প্রথাগত নীতিতে দৃঢ়ভাবে বিশ্বাসী ও তা অনুসরণকারী|Adhering to established principles or doctrines, especially in religion|Conventional||He was raised in an orthodox family.
+Outstrip||অতিক্রম করা, ছাড়িয়ে যাওয়া|To do better or go faster than|Surpass, Excel, Outdo, Outshine, Outdistance, Outpace||Demand for rice may outstrip supply.
+Overshadow||তুলনা করে তুচ্ছ করা|To make insignificant by comparison|Make insignificant||Her success overshadowed that of her brother.
+Painstaking||অত্যন্ত সতর্ক, কষ্ট করে যত্নসহ করা|Taking great pains to be careful|Extremely careful||The map is the result of painstaking work.
+Panacea||এমন কিছু যা সবকিছু নিরাময় বা ভালো করে|Something that cures everything|Cure for everything||Money is not a panacea for all problems.
+Paradox||সত্য ঘটনা বা বক্তব্য যা নিজেই পরস্পরবিরোধী মনে হয়|A true statement or thing that nonetheless seems to contradict itself|||It is a paradox that the richest land has the poorest people.
+Pusillanimous|JRT SO-2026|ভীরু, সাহসহীন|Lacking courage|Cowardly, Timid|Brave, Courageous|The pusillanimous official dared not speak the truth.
+=Partisan|||
+Patent||আইনি অধিকার বা অনুমোদন; স্পষ্ট বা প্রকাশ্য; পেটেন্ট নেওয়া|Obvious; also, the legal right to an invention|Evident, Apparent, Obvious, ~Copyright, ~Obtain, ~Claim||His excuse was a patent lie.
+Percipience|50th BCS-2026|তীক্ষ্ণ বোধশক্তি, উপলব্ধিশীলতা, দ্রুত ও গভীরভাবে বোঝার ক্ষমতা|The ability to understand quickly and deeply|Insight, Acumen, Discernment, Perception, Shrewdness|Dullness, ~Blindness, Ignorance, Obtuseness|She judged the candidates with great percipience.
+=Penchant||Strong liking|
+=Perfunctory||Unenthusiastic, ~Careless|
+Periphery||কোনো কিছুর বাহ্যিক প্রান্ত|The outside edge of something|Outside edge||New houses stand on the periphery of the town.
+Perturb||ব্যাপকভাবে বিরক্ত করা, ক্ষুব্ধ করা|To disturb greatly|Disturb greatly||The strange phone call perturbed her.
+Peruse||মনোযোগ দিয়ে পড়া|To read carefully|Read carefully||He perused the contract before signing it.
+Pervade||সর্বত্র ছড়িয়ে দেওয়া|To spread throughout|Spread throughout||A sense of fear pervaded the town.
+Physiological||একটি জীবন্ত জীবের স্বাভাবিক ক্রিয়াকলাপের বৈশিষ্ট্য|Characteristic of the normal functioning of a living organism|||Sweating is a physiological response to heat.
+Pivotal||অত্যন্ত গুরুত্বপূর্ণ|Of central importance|Crucial, Central, Key, Critical, Vital||She played a pivotal role in the talks.
+Pluralism||যেখানে বিভিন্ন জাতি, ধর্ম বা সংস্কৃতির গোষ্ঠী একসঙ্গে সম্মানিত ও গ্রহণযোগ্য হয়|A condition in which many ethnic, religious or cultural groups are present and tolerated in a society|||The country is proud of its religious pluralism.
+@L7
+Polarize||বিভক্ত হয়ে বিরোধী গোষ্ঠী বা দল গঠন করা|To break up into opposing factions or groupings|Break into opposing groups||The issue has polarized the nation.
+=Precarious|||
+Precocious||নির্দিষ্ট বয়সের তুলনায় অগ্রসর বিকাশ, মেধা বা আগ্রহসম্পন্ন|Having abilities advanced for one's age|Advanced for one's age||The precocious child read novels at six.
+Predilection||কিছু করার জন্য একটি স্বাভাবিক পছন্দ|A natural preference for something|Natural preference||He has a predilection for sweet things.
+Prescience||কোনো কাজ বা ঘটনার আগে থেকেই জ্ঞান বা পূর্বানুমান|Knowledge of actions or events before they occur|Foreknowledge||With great prescience she sold the land before prices fell.
+Pretentious||নিজেকে গুরুত্বপূর্ণ বা যোগ্য মনে করে এমন আচরণ করা, যদিও তা সত্য নয়|Behaving as if one is important or deserving when such is not the case|||The menu was full of pretentious French names.
+=Prevaricate|||
+=Proliferate|||
+Prolix||অতিরিক্ত দীর্ঘ সময় ধরে কথা বলা বা লেখা|Tending to speak or write at excessive length|Too long||The prolix lecture put half the class to sleep.
+Promulgate|JRT SO-2025|ঘোষণা করা, প্রকাশ্যে বা আনুষ্ঠানিকভাবে কিছু ঘোষণা করা|To publicly or formally declare something|Proclaim, Declare publicly|Suppress|The new law was promulgated in March.
+Propitious||অনুকূল লক্ষণ বা শর্ত দ্বারা চিহ্নিত|Marked by favorable signs or conditions|Favorable||It was a propitious time to start a business.
+Provident||ভবিষ্যতের জন্য প্রস্তুতি বা প্রদান, মিতব্যয়ী|Preparing or providing for the future|Frugal, Providing for the future||Provident families save a little every month.
+Provocative||প্ররোচিত বা উত্তেজিত করার প্রবণতা|Tending to provoke or stimulate|Tending to provoke||His provocative remarks started an argument.
+Proxy||একজন নিযুক্ত বা অন্যের জন্য কাজ করার জন্য অনুমোদিত|One appointed or authorized to act for another|Authorized agent||She voted by proxy because she was abroad.
+Prudent||সতর্ক, দূরদৃষ্টি থাকা|Having foresight|Careful, Having foresight||It is prudent to save for old age.
+Punctilious||কর্ম বা আচরণে রীতির সূক্ষ্মতম বিশদগুলোর প্রতিও কঠোরভাবে মনোযোগী|Strictly attentive to minute details of form in action or conduct|||He is punctilious about answering every letter.
+Quotidian||প্রতিদিন, সাধারণ|Happening every day; ordinary|Everyday, Commonplace||The novel describes the quotidian life of a clerk.
+Rebut||প্রত্যাখ্যান; বিরোধিতা করে তর্ক করা, মিথ্যা প্রমাণ করা|To argue against; to prove to be false|Contradict, Prove false||The lawyer rebutted each charge in turn.
+Recapitulate||সারসংক্ষেপ করা, পুনরায় বলা|To repeat the main points|Summarize, ~Review, Restate, Reiterate, ~Outline, ~Condense||Let me recapitulate the main points.
+Reconcile||মীমাংসা করা, সমাধান করা|To settle; to bring back together|Settle, Resolve||The brothers were reconciled after ten years.|The book prints স্থায়ীভাবে বসবাস করা (to live permanently), a wrong sense of "settle". Corrected.
+=Recondite||Hard to understand|
+Referendum||কোনো প্রস্তাবিত আইন বা জনস্বার্থসংশ্লিষ্ট বিষয়ের ওপর জনগণের সরাসরি ভোট গ্রহণের প্রক্রিয়া|A direct popular vote on a proposed public measure|Direct popular vote||The country held a referendum on the new constitution.
+Refuge||সুরক্ষা বা আশ্রয়|A safe place|Protection, Shelter||They took refuge in a school during the cyclone.
+Relentless||একটানা, অপ্রতিরোধ্য|Never stopping|Continuous, Unstoppable||The relentless rain flooded the streets.
+Relish||আন্তরিক উপভোগ বা প্রশংসা|Hearty enjoyment or appreciation|Hearty enjoyment||He ate the hilsa with relish.
+=Repudiate||Reject, Renounce|
+Resolute||দৃঢ়, অটুট, সংকল্পবদ্ধ|Firm in purpose|Determined, Firm, Unwavering||She was resolute in her decision to leave.
+Resonant||গম্ভীর ও প্রতিধ্বনিময়, যার প্রভাব দীর্ঘকাল থাকে|Strong and deep in tone; having a lasting effect|Resounding||The singer has a deep, resonant voice.
+Revere||অত্যন্ত সম্মান করা|To respect highly|Honor, Respect highly||The people revere their national poet.
+Ridicule||উপহাস, বিদ্রূপ করা, ঠাট্টা করা|To make fun of|Make fun of||They ridiculed his old-fashioned clothes.
+Ruthless||নির্মম, কোন সহানুভূতি বা করুণা না থাকা|Having no compassion or pity|Without pity||The ruthless dictator jailed his critics.
+=Sanguine|||
+Scanty||ছোট, অপর্যাপ্ত|Too small in amount|Small, Insufficient||The crops failed because of scanty rainfall.
+@L8
+Scintillate||ঝলমল করা, বুদ্ধিদীপ্তভাবে উজ্জ্বল হওয়া|To sparkle; to be brilliantly clever|Sparkle, Shine|~Dull, Fade|The stars scintillated in the clear sky.
+Secular||ধর্মনিরপেক্ষ, ধর্ম বা আধ্যাত্মিক বিষয়ের সঙ্গে সম্পর্কহীন|Having nothing to do with religion or spiritual concerns|Not religious||The school offers a secular education.
+Serendipity||আকস্মিক সৌভাগ্য, অপ্রত্যাশিত ভালো জিনিস পাওয়া|Discovering good things without looking for them|Accidental good fortune||Finding my old friend on the train was pure serendipity.
+Shrewd||চতুর, কৌশলী বুদ্ধিমত্তা|Showing clever awareness or resourcefulness|Clever||He is a shrewd judge of character.
+Sinister||অসৎ, দুষ্ট; বিপদের পূর্বাভাস দানকারী|Foreshadowing evil or trouble|Evil, Wicked||There was something sinister about the empty house.
+Solicitous||উৎসাহী ও যত্নশীল, উদ্বিগ্নভাবে খেয়াল রাখা|Anxiously caring or attentive|Anxiously caring, Attentive||The nurse was solicitous about his comfort.
+Solidarity||সংহতি, উদ্দেশ্য, আগ্রহ বা সহানুভূতির ঐক্য|Unity of purpose, interest, or sympathy|Unity||Workers marched in solidarity with the strikers.
+Speculative||অনুমানের উপর ভিত্তি করে|Based on guesswork|Based on guesswork||The news report was purely speculative.
+Sporadic||থেমে থেমে হওয়া, ছড়িয়ে ছিটিয়ে, মাঝে মাঝে ঘটা|Occurring in bursts every once in a while|Scattered, Stopping and starting||We heard sporadic gunfire through the night.
+Spurious||সন্দেহজনক, জাল, মিথ্যা|Not genuine|~Doubtful, Bogus, False||He was arrested for selling spurious medicine.
+Sacrosanct|BKB SO-2015|অতিপবিত্র, অস্পৃশ্য (লঙ্ঘন করা যায় না এমন), অবিচ্ছেদ্যভাবে সম্মানিত|Too sacred or important to be changed|Sacred, Inviolable|Unholy, Profane|Friday lunch with the family is sacrosanct.
+Superficial||শুধুমাত্র পৃষ্ঠের উপর, অগভীর, পুঙ্খানুপুঙ্খ না|On the surface only|Shallow, Not thorough||The wound was only superficial.
+=Supercilious||Arrogant, Disdainful|~Unctuous, Cringing
+@L9
+Supplant||প্রতিস্থাপন করা, পরিবর্তে আসা, বদলি করা|To take the place of|Substitute for, Take the place of||Email has supplanted the letter.
+Surrogate||বিকল্প ব্যক্তি বা বস্তু; প্রতিনিধিস্থানীয়|A person or thing acting in place of another|Substitute, Proxy, Replacement, Stand-in, Representative|Original, ~Actual|His aunt was a surrogate mother to him.
+Synthesis||অংশগুলোকে মিলিয়ে একটি সম্পূর্ণ রচনা করা, সমন্বয় বা একীকরণ|The combining of parts to form a whole|Combining of parts||Her music is a synthesis of East and West.
+=Tacit||Implicit, ~Understood, ~Silent, Implied|Explicit, Expressed
+Taciturn||অল্পভাষী|Not talkative|Reserved, ~Aloof, Reticent, Uncommunicative, Quiet, Silent, Laconic||The taciturn farmer answered with a nod.
+Temperance||সংযম এবং আত্মসংযম|Moderation and self-restraint|Moderation, Self-restraint||His doctor advised temperance in eating.
+Temporal||অস্থায়ী, চিরস্থায়ী নয়, ক্ষণস্থায়ী|Lasting only for a time|Not eternal, Passing||Wealth and fame are temporal things.
+Tenable||যুক্তিসঙ্গত ও সমর্থনযোগ্য|That can be defended|Defensible, Justifiable|Untenable, Indefensible|That theory is no longer tenable.
+Tensile||প্রসার্য বা প্রসারিত হওয়ার সক্ষম|Capable of being stretched or extended|Stretchable||Steel has great tensile strength.
+Terse||সংক্ষিপ্ত কিন্তু অর্থপূর্ণ; সংক্ষিপ্ত ও প্রাঞ্জল (কখনো কখনো রূঢ়ভাবে সংক্ষিপ্ত)|Using few words, sometimes rudely|Brief, Concise, Laconic|Verbose, Wordy, Lengthy, ~Elaborate, ~Detailed|She sent a terse reply: "Not possible."
+Tepid||মানসিক উষ্ণতা বা উৎসাহের অভাব; কুসুম গরম|Lacking in emotional warmth or enthusiasm|Unenthusiastic||The play received tepid applause.
+Transgress||লঙ্ঘন করা (বিশেষ করে আইন), পাপ করা|To violate a law; to sin|Violate, ~Sin||Those who transgress the rules will be punished.
+Trifling||তুচ্ছ, গুরুত্বহীন|Of little worth or importance|Trivial, Petty, Insignificant, Minor, Negligible||They quarrelled over a trifling sum of money.
+Thrifty||মিতব্যয়ী|Careful with money|Frugal, Sparing|Prodigal, Lavish, Extravagant|Her thrifty habits helped her buy a flat.
+@L10
+Trivial||নগণ্য, সামান্য তাৎপর্য বা মূল্য|Of little significance or value|Of little significance||Do not waste time on trivial matters.
+Tumultuous||উচ্চস্বর, সশব্দ, উচ্ছৃঙ্খল|Very loud and disorderly|Noisy, Disorderly, Very loud||The team received a tumultuous welcome.
+Ubiquitous|JBL & ABL RC-2026|একই সময়ে সর্বত্র থাকা|Being everywhere at the same time|Being everywhere||Mobile phones are now ubiquitous.
+Unison|BIDA AD-2025|একসাথে, একযোগে, সমস্বরে|Together at the same time; complete agreement|Harmony, Accord, Unity, Concord, Synchrony|Discord, Disagreement, Conflict, Dissonance|The children answered in unison.
+Undermine||দুর্বল করা|To weaken gradually or secretly|Weaken, Sabotage, Erode, Diminish, Subvert, Impair, ~Threaten||Constant criticism undermined his confidence.
+Underscore||গুরুত্বারোপ করা, জোর দেওয়া|To put emphasis on|Stress, Emphasize||The accident underscores the need for safety rules.
+Uniform||সুসংগত, অপরিবর্তনীয়, সবার জন্য একই|The same for everyone|Consistent, Unchanging||The bricks are of uniform size.
+Vain||নিজের চেহারা বা সাফল্য নিয়ে অতিরিক্ত গর্ব করা; বৃথা|Showing excessive pride in one's appearance or accomplishments; also useless|||He is so vain that he checks every mirror.
+Vanquish||যুদ্ধে পরাজয় বা জয় করা|To defeat or conquer in battle|Conquer, Defeat, Overcome, Subdue, Crush, Triumph over, Rout||The army vanquished the invaders.
+Vitriolic||তীব্র বিদ্বেষপূর্ণ, বিষাক্ত ভাষায় আক্রমণাত্মক, তিক্ত সমালোচনামূলক|Full of bitter criticism|Caustic, Biting, Vituperative, Acrimonious|Laudatory|The critic wrote a vitriolic review of the film.
+=Veracious||~Accurate, ~Genuine, ~Reliable, Sincere, ~Authentic|
+Vex||উত্ত্যক্ত করা, বিরক্ত করা, বিভ্রান্ত করা|To annoy or confuse|Annoy, Pester, Confuse||The delay vexed the passengers.
+Vigorous||শক্তিশালী, জোরালো, উদ্যমপূর্ণ, প্রাণবন্ত|Strong and full of energy|Stalwart, Robust, Hearty|~Vulnerable, ~Exposed, ~Impotent, Weary|Vigorous exercise keeps the heart healthy.
+Vindicate||সব দোষ বা সন্দেহ থেকে মুক্ত করা, ন্যায়সঙ্গত প্রতিপন্ন করা|To clear from all blame or suspicion|Clear from blame, Justify||The inquiry vindicated the officer.
+Vintage||পুরাতন বা অপ্রচলিত, ঐতিহ্যবাহী|Old and of lasting quality|~Outmoded, Classic, Antique, Old-fashioned, ~Traditional, ~Timeless, ~Historic||He collects vintage cars.
+Vivacious||প্রাণবন্ত, চঞ্চল, উদ্যমী, হাসিখুশি|Full of life and energy|Lively, Energetic, Animated, Spirited, Cheerful||The vivacious host made everyone feel welcome.
+Voluminous||বৃহদায়তন, বিশাল, প্রচুর, ব্যাপক|Very large or long|Massive, Bulky, Extensive, Ample, Copious||He left behind voluminous notes.
+Voracious||অতৃপ্ত, লোভী, ক্ষুধার্ত, উদগ্রীব|Wanting great amounts of food or of something else|Greedy, Ravenous, Insatiable, ~Eager, Hungry||She is a voracious reader of novels.
+Vow||শপথ, প্রতিজ্ঞা, অঙ্গীকার করা|To make a solemn promise|Pledge, Swear|~Hoodwink|He vowed never to smoke again.
+Wane||ক্ষয় হওয়া, হ্রাস পাওয়া, দুর্বল হওয়া|To become smaller or weaker|Decay, Diminish, Dwindle|Augment, Increase, ~Accrue|Public interest in the case began to wane.
+Wither||শুকিয়ে যাওয়া, কুঁকড়ে যাওয়া, মলিন হয়ে যাওয়া|To dry up and lose life|~Enervate|Flourish|The plants withered in the hot sun.
+Wicked||দুষ্ট, পাপিষ্ঠ, খারাপ স্বভাবের|Morally bad|Evil, Vicious, Heinous|Scrupulous|The wicked king taxed even the poorest.
+Woe||দুঃখ, বেদনা, বিপদ, দুর্দশা|Great sadness or trouble|Sorrow, Misery, Distress, Grief, ~Despair||He told me all his tales of woe.
+Witty||রসিক, বুদ্ধিদীপ্ত, চটপটে মজার কথা বলতে সক্ষম|Clever and amusing in speech|Humorous, ~Sharp||Her witty answers made the audience laugh.
+Zeitgeist||যুগচেতনা, সময়ের মনোভাব বা প্রবণতা|The spirit of a particular time|Spirit of the age, Cultural climate, ~Trend, ~Ethos, Mood of the era||The song captured the zeitgeist of the 1970s.
+=Zenith||Peak|

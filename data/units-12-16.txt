@@ -1,0 +1,102 @@
+@U12
+Ingenuous|MBM 2016|অকপট, সরলচিত্ত|Innocent, honest and trusting|Naive and trusting, ~Young, Unsophisticated|Disingenuous, Tricky|It was ingenuous of him to believe every promise.
+Ingenious|JU 2016;SEBL-16;Bank Asia PO-2015;Janata Bank-2019;DU A Unit 2020-21;নির্বাচন কমিশন-২০১৯;স্বাস্থ্য অধিদপ্তর-২০১৯|উদ্ভাবনে দক্ষ, বিচক্ষণ|Clever at inventing things or solving problems|Inventive, Innovative, Talented, Creative, Resourceful|Maladroit, Inane, Incompetent, ~Disqualified, Unimaginative|She found an ingenious way to save water.
+Inherent||সহজাত|Firmly established by nature or habit|Firmly established by nature|~Learned|There are risks inherent in every business.
+Innocuous|Janata Bank MTO-2015|নির্দোষ, অক্ষতিকর|Not harmful|Harmless, Innoxious, Inoffensive|Deleterious, Harmful|It looked like an innocuous insect, but it stung.
+Insensible|AB Bank MTO-2015|সহানুভূতিহীন, অনুকম্পাহীন|Unconscious; not aware of or not caring|Indifferent, Unconscious, Unresponsive, Numbed|~Concern, ~Feeling, ~Consciousness, ~Sympathy, Caring|He lay insensible for an hour after the fall.
+Insinuate||পরোক্ষভাবে কটাক্ষ করা|To suggest something bad indirectly|Hint, Imply, ~Creep in, ~Indicate|~Conceal, ~Hide|Are you insinuating that I took the money?
+Insipid|BADC-2018;37th BCS;প্রাইমারী শিক্ষক-২০১৯|স্বাদহীন, পানসে; একঘেয়ে, নীরস|Lacking flavour; dull|Lacking in flavor, Dull, Savorless, Banal|Tasty, Palatable, Exciting, ~Alluring|The soup was insipid and needed salt.
+Insularity||সংকীর্ণচিত্ততা|Lack of interest in other people or cultures|Narrow-mindedness, Isolation|~Fairness, Tolerance|Travel cured him of his insularity.
+Intractable||অবাধ্য|Hard to control or solve|Unruly, Stubborn, Unyielding|Tractable, Amenable, Docile, Obedient, Compliant, ~Amiable|Traffic is an intractable problem in the capital.
+Infringe|18th BCS|আইন ভঙ্গ করা, লঙ্ঘন করা|To break a law or limit someone's rights|Encroach, Violate, Transgress, Breach|Obey, Comply, ~Discharge|Copying the book infringes the author's rights.
+Inundate||প্রবাহিত করা, উপচাইয়া উঠা, প্লাবিত করা|To flood; to overwhelm|Overwhelm, Flood, Submerge|~Clear, ~Dwindle|The office was inundated with applications.
+Inured|SEB PLC TO-2026|অভ্যস্ত করা, কঠোর বা কষ্টের সাথে মানিয়ে নেওয়া|Accustomed to something unpleasant|Accustomed, Hardened|~Abnormal, ~Unusual, Unaccustomed|Farmers are inured to working in the heat.
+Invective|JRT OC-2026|আক্রমণমূলক কথা বলা, কটূক্তি, কটুবাক্য|Rude and angry language|Abuse, Curse, Vituperation|Praise, Compliment|The two leaders exchanged bitter invective.
+Indignant||ক্ষুব্ধ, ন্যায়বিচারহীনতা বা অন্যায়ের কারণে ক্রুদ্ধ|Angry because of something unfair|Wrathful, Angry, Cross|~Sunny, ~Optimistic|She was indignant at being called a liar.
+Indifferent|DU A 2019-20;CU D 2018-19;DU C 2017|উদাসীন, আগ্রহী নয় এমন|Having no interest or concern|Lukewarm, Apathetic, Cold|~Gumption, Sympathetic|He seemed indifferent to our problems.
+Indistinct|CU B 2019-20;GRE Big Book Test-4|অস্পষ্ট, অস্ফুট|Not clear|Hazy, Blurry, Vague, Obscure|Distinct, Apparent, Manifest|We heard indistinct voices in the next room.
+@U13
+Irascible|RU 2020-21;HSC 2019|খিটখিটে|Easily made angry|Irritable, Easily angered, ~Angry|Genial, ~Pleasant, ~Cheerful, Amiable|The irascible neighbour shouts at every child.
+Irresolute||চঞ্চলমতি, দ্বিধাগ্রস্ত|Uncertain how to act|Uncertain how to act, ~Weak|Decisive|An irresolute captain is a danger to his team.
+Itinerary||ভ্রমণপথ, ভ্রমণসূচি|The plan of a trip|Plan of a trip|~Stagnation|Our itinerary includes two days in Sylhet.
+Jeer|JU E Unit 2020-21;BBA-2018|বিদ্রূপ করা|To laugh at or shout rudely|Mock, Deride|Applaud, Acclaim|The crowd jeered at the referee.
+Jeopardy|IU 2019|বিপদ|Danger of loss or harm|Danger, Peril|Security, Safety|The fire put many lives in jeopardy.
+Jocund|UBL PO-2021;CGA Auditor 2022;Dhaka Bank-2016|হাসিখুশি, আমুদে|Cheerful and light-hearted|Jovial, Merry, Jolly, Cheerful|Sober, Grave|The jocund host kept everyone laughing.
+Laconic|BB OG-2015;SBL-16;MBM-2015|সংক্ষিপ্ত, স্বল্পভাষী|Brief and to the point|Brief, Succinct, Terse|Wordy, Verbose, Voluble|His laconic reply was a single "No".|The book prints স্পষ্টভাষী (outspoken). The word means using few words, so I wrote স্বল্পভাষী, which the book itself uses for Laconic in Unit 9.
+Lassitude||শ্রান্তি, ক্লান্তি|A state of tiredness|Languor, Weariness, Exhaustion|~Diligence, Energy, ~Industry, Vigor|The summer heat filled us with lassitude.
+Latent|DU A Unit 2019-20;JRT 2 Banks-2018|অন্তর্নিহিত, সুপ্ত, লুকায়িত, প্রকাশ না হওয়া|Potential but undeveloped; hidden|Dormant, Hidden, Lurking|Active, ~Dynamic|Good teaching brings out latent talent.
+Laud|Titas Gas-2018;Medical Admission 2021;জনতা ব্যাংক 2017;বাংলাদেশ ব্যাংক 2016;MBBS 2021|কারো উল্লেখযোগ্য কাজ, গুণ বা অবদানের জন্য উচ্চ প্রশংসা করা|To praise highly|Extol, Eulogize, Applaud|~Bellyache, Censure, ~Abhor|The newspapers lauded the young inventor.
+Lethargic|Janata Bank-2012|অলস|Without energy; sluggish|Drowsy, ~Dull, Sluggish, Languid|Active, Animated, ~Caring, Energetic, Lively, Vivacious|The heavy lunch made him lethargic.
+Levee|প্রিমিয়ার Bank 2020|নদীতীরের বাঁধ, নদীর উঁচু পাড়|A bank built to stop a river flooding|Dam, Dike, Embankment|~Undock, ~Exit|The river broke through the levee and flooded the fields.
+Levity|RU B 2017;Medical 2016|চিন্তা বা আচরণের ক্ষেত্রে কোন কিছুকে হালকাভাবে নেওয়া|Lack of seriousness|Lack of seriousness, Frivolity, ~Light mildness|~Inanity|A funeral is no place for levity.
+Legendary|বাংলাদেশ কৃষি ব্যাংক 2018;15th BCS|বিখ্যাত|Very famous|Famous, Prominent|Infamous, Notorious|Her courage became legendary.
+Lackluster|Dental Add 2020-21|নিষ্প্রভ, নিষ্প্রাণ, গতানুগতিক|Lacking energy or brightness|Drab, ~Apathetic, Humdrum|Lively, Vivacious, Exuberant|The team gave a lackluster performance.
+Loquacious|NBL PO 2018;JBL SO-2015;CGDF-2022;JRT SO-2025|বহুভাষী, বাচাল|Talking a lot|Talkative, Garrulous|Taciturn, Reticent, Laconic|My loquacious cousin talked all night.
+Lucid|CGDF-2012|পরিষ্কার, উজ্জ্বল|Easily understood; bright|Easily understood, ~Luster, ~Glow, ~Refulgence, ~Shine, Luminous, ~Shiny|Obscure, ~Puzzled, Vague, ~Shadowy, Unclear|The teacher gave a lucid explanation.
+Licentious|BB AD-2021|লম্পট, চরিত্রহীন|Without moral control|Debauched, Louche, Indecent, Immoral, Decadent|Moral, Ethical, Upright, Decent, Virtuous|The novel describes the licentious life of a prince.
+@U14
+Magnanimity|NSI Field Officer 2017;JU 16;RU 15;26th BCS;BEPZA April 2021;45th BCS;City Bank MTO-2025|উদারতা, মহানুভবতা; বিশেষ করে শত্রুর প্রতি ক্ষমাশীলতা বা দয়ার আচরণ|Generosity of mind, especially towards a rival|~Benevolent, ~Charitable, ~Altruistic, ~Generous|~Malevolent, ~Frugal, ~Economical, ~Invidious|The winner showed magnanimity by praising his opponent.|The printed synonyms and antonyms are adjectives; they match "magnanimous".
+Malingerer|BRTC AD-2026|রোগভানকারী|One who feigns illness to escape duty|One who feigns illness|~Face, ~Do, ~Meet|The doctor saw at once that he was a malingerer.
+Malleable|City Bank MTO-2018;AB Bank MTO-2015|ঘাতসহ, নমনীয়|Capable of being shaped by pounding; easily influenced|Impressionable, Flexible, Amenable|Inflexible, Rigid, Stiff, Unadaptable, Firm|Gold is a malleable metal.
+Massive|MBU 2019-20;IBBL Off.-2012|বৃহদায়তন, প্রকাণ্ড|Very large|Gargantuan, Colossal, Gigantic, Astronomical|Microscopic, Minute, Diminutive|A massive rock blocked the road.
+Maverick|KUET 2020-21|যারা প্রচলিত মতে বিশ্বাসী নয় এমন ব্যক্তি, বাউণ্ডুলে|An independent, unconventional person|~Unconventional, Rebel, Nonconformist, ~Eccentric|~Conventional, ~Orthodox, Conformist, ~Conforming|A maverick in the party, she often voted alone.
+Mendacity||মিথ্যা, সত্য না বলা|The habit of lying|~Dubious, Deception, Deceit, Dishonesty|~Naive, Truthfulness, Uprightness, Frankness|His mendacity was exposed in court.
+Metamorphosis||রূপান্তর|A complete change of form|Change of form|~Continue|A caterpillar becomes a butterfly by metamorphosis.
+Meticulous|বেগম রোকেয়া বিশ্ব ২০১৬-১৭;তথ্য মন্ত্রণালয় ২০১৯;JBL & ABL RC-2026|অতিসতর্ক, খুঁতখুঁতে|Excessively careful about details|Painstaking, Scrupulous, Fastidious, Precise|Careless, Perfunctory, Casual|She keeps meticulous records of every expense.
+Misanthrope|25th BCS|মানববিদ্বেষী ব্যক্তি, মানুষকে অপছন্দ করে এমন ব্যক্তি|One who hates mankind|~Pessimist, Cynic, ~Scoffer, ~Skeptic|Philanthropist, Humanitarian, ~Benefactor, ~Positive|The old misanthrope never spoke to his neighbours.
+Mitigate||উপশম করা, প্রশমিত করা|To make less severe|Ameliorate, Palliate, Appease, Moderate|Intensify, Increase|Trees help mitigate the effects of heat.
+Mollify|DESCO 2019|শান্ত করা|To make someone less angry|Soothe, Pacify, Appease, Calm|Exasperate|His apology mollified the angry customer.
+Morose|BREB Admin 2019;বশেমুরপ্রবি ২০১৯|খিটখিটে, মনমরা|Feeling unhappy, in a bad mood|Melancholy, Gloomy, Depressed|~Bright, Cheerful, ~Gentle, Happy, Joyful, ~Pleasant|He became morose after losing his job.
+Mundane|BWDB 2019;24th BCS;EMBA 2012;Bank Asia 2017;GRE Big Book Test-2|জাগতিক, পার্থিব|Worldly as opposed to spiritual; ordinary|Ordinary, Boring, Worldly|Extraordinary, Exciting, Spiritual|She escaped her mundane tasks by reading novels.
+@U15
+Nefarious|DU 2019-20;HSC 2019|দুশ্চরিত্র, জঘন্য|Extremely wicked|Wicked, Evil, Devilish, Vile, Depraved|~Honesty, ~Human, ~Ideal, Moral, Virtuous, Ethical|The gang's nefarious plan was discovered in time.
+Neophyte||নবদীক্ষিত ব্যক্তি|A recent convert; a beginner|Recent convert, Beginner, Apprentice|Expert, Professional|As a neophyte in politics, he made many mistakes.
+Obdurate|JU 2016;JBL AEO-2015;24th BCS;PDB AD-2013;TAX UA 2023|অনমনীয়, একগুঁয়ে, হৃদয়হীন|Refusing to change one's mind|Intractable, Stubborn, Obstinate, Rigid|Obedient, Submissive, Docile, ~Tame|The obdurate official refused to hear our appeal.
+Obsequious|CU A 2017;EXIM Bank TO 2018|চাটুকার, তোষামোদপ্রবণ; অত্যন্ত মনোযোগী ও আদর-আপ্যায়নে অতিরিক্ত|Too eager to please or obey|Lavishly attentive, Servile, Sycophantic|Arrogant, Assertive, Brazen, ~Confident, Presumptuous|The obsequious waiter bowed at every word.|The book also prints অস্পষ্ট here, which means "unclear" and does not fit, so I left it out.
+Obviate||দূর করা, ভারমুক্ত হওয়া, আগেই বুঝতে পেরে তদনুযায়ী কাজ করা|To make something unnecessary; to prevent|Prevent, Preclude, Avert|~Aid, Allow, ~Assist, ~Encourage, ~Promote, Permit|Online payment obviates the need to stand in line.
+Occlude||বন্ধ করে দেওয়া|To block or close up|Shut, Close|Open|A blood clot occluded the artery.
+Officious|পানি উন্নয়ন বোর্ড সহকারী পরিচালক-২০১৫|অনধিকার চর্চা|Excessively pushy in offering one's services|Obtrusive, Impertinent, Intrusive, Meddlesome|Modest, ~Shy, Reserved|An officious guard told us where to stand.
+Onerous||গুরুভার, কষ্টসাধ্য কাজ|Heavy and difficult as a duty|Burdensome|~Nice, ~Simple, Trivial, Light|Caring for ten children is an onerous duty.
+Opaque|CU A 2017;EXIM Bank TO 2018;CU B 2019-20;Standard Bank 16|অস্পষ্ট, অস্বচ্ছ, দুর্বোধ্য|Impossible to see through; impossible to understand|Indistinct, Inscrutable, Impenetrable, ~Blurred|Transparent, ~Apparent, Lucid, Diaphanous|The bathroom window is made of opaque glass.
+Opprobrium||নিন্দা, তিরস্কার|Harsh public criticism or disgrace|Infamy, Vilification|Credit, ~Elevation, Esteem|The company earned opprobrium for polluting the river.
+Opulent|খুবি (B) 2019-20;অনার্স English (NU) 2019;40th BCS;Eastern Bank-2025|অত্যন্ত ধনী, জাঁকজমকপূর্ণ বা বিলাসবহুল|Rich and luxurious|Affluent, ~Abundance, Expensive, Sumptuous, Costly|Inexpensive, ~Moderate, ~Pauper, ~Dearth|They stayed in an opulent palace hotel.
+Oscillate||স্পন্দিত হওয়া, দোদুল্যমান হওয়া|To swing back and forth|Vibrate, Waver|~Remain, ~Stay, Stabilize, ~Steady|His mood oscillates between hope and despair.
+Ostentatious|BB AD-2016|জাঁকালো, লোক দেখানো|Trying to attract attention|Showy, Pretentious|~Moderate, Modest, Reserved|He wore an ostentatious gold watch.
+Paragon||সম্পূর্ণতার আদর্শ|A model of perfection|Model of perfection|~Flaw, ~Imperfection|She is a paragon of honesty.
+Partisan|দুদক-২০১০|দলীয়, পক্ষপাতপূর্ণ|Committed to a party; prejudiced|Prejudiced, ~Advocate, ~Nepotism, Biased|~Adversary, Impartial|The newspaper is too partisan to be trusted.
+Pathological||রোগসংক্রান্ত; আবেগপূর্ণ|Pertaining to disease; compulsive|Pertaining to disease|Wholesome, ~Robust|He is a pathological liar.|The book gives only আবেগপূর্ণ. I added রোগসংক্রান্ত (relating to disease), which matches its English meaning. It also prints "Unwellness" as an antonym, which is wrong, so I left it out.
+Paucity|EBL Officer-2015|অভাব, ঘাটতি|Too small an amount of something|Scarcity, ~Absence, Deficit, Inadequacy, Shortage, Lack, Dearth, Deficiency|Sufficiency, Abundance, ~Enough, Plenty, ~Affluence|There is a paucity of good books on this topic.
+Pedantic|DU C Unit 2012-13|গোঁড়া, স্কুল-শিক্ষকসুলভ|Showing off learning; caring too much about small rules|Bookish, Over scrupulous, ~Scrupulous|~Plain, ~Simple, Imprecise, Informal|His pedantic corrections annoyed everyone.
+Penchant||প্রবল ঝোঁক, গভীর পছন্দ, স্বভাবগত আগ্রহ|A strong liking|Inclination, Fondness|Antipathy, Aversion|He has a penchant for spicy food.
+Penury||দারিদ্র্য, দৈন্য|Extreme poverty|Destitution, Severe poverty, ~Stinginess|~Rich, ~Solvent|The artist died in penury.
+Perennial||বহুবর্ষজীবী, চিরস্থায়ী|Lasting for a long time or happening again and again|Recurrent, Eternal, Long-lasting|Occasional, Temporary|Flooding is a perennial problem here.
+Perfidious|PBL MTO-2018|অবিশ্বাসী, বিশ্বাসঘাতক|Not able to be trusted|Treacherous, Disloyal|Faithful, Loyal, ~Devout|A perfidious friend sold his secrets.
+Perfunctory||দ্রুতসম্পাদিত, অগভীর, ভাসা ভাসা|Done quickly without care or interest|Superficial, Cursory, Not thorough|Thorough|The guard gave our bags a perfunctory check.
+Permeable|ICB Islamic Bank-2022|ভেদ্য|Allowing liquids or gas to pass through|Penetrable, Porous|Impenetrable, Impermeable|Sandy soil is permeable to water.
+Pervasive||পরিব্যাপক|Spread throughout|Spread throughout|Scarce, Uncommon, ~Light, ~Narrow|The smell of fish was pervasive in the market.
+Phlegmatic||জড়, উদাসীন|Calm; not easily disturbed|Calm, Not easily disturbed|Passionate, Vehement|The phlegmatic driver did not react to the insults.
+Piety||ভক্তি, ধার্মিকতা|Deep respect for God and religion|Devoutness, Reverence for God|~Apathy, Disbelief, ~Disloyalty, Faithlessness|Her piety showed in her daily prayers.
+Placate|হাজী দানেশ বিশ্ব ২০|শান্ত করা|To make less angry|Pacify, Conciliate|Agitate, Incite, Irritate, Provoke|He bought flowers to placate his wife.
+Plasticity||নমনীয়তা|The quality of being easily shaped|Elasticity, Suppleness, ~Plainness|Stiffness, Rigidity, Inflexibility|Clay is prized for its plasticity.
+Platitude|NU 2020-21|মামুলি মন্তব্য|A remark that has been used too often to be interesting|Trite remark, Commonplace statement|~Nuance|His speech was full of platitudes about hard work.
+Plethora|মাদক দ্রব্য অধি.-২০১৯;40th BCS|আধিক্য|A larger amount than needed|Surplus, Glut, Excess, Overabundance|Shortage, Scarcity, Dearth|There is a plethora of phones to choose from.
+Precedence|28th BCS;DSHE-2021;প্রাইমারী ১৮;পরিসংখ্যান ১৮|অগ্রগণ্যতা|The right to come before others|Priority, Preference, Pre-eminence|Posteriority, ~Disfavor|Safety takes precedence over speed.
+Porous||ছিদ্রযুক্ত, বহুরন্ধ্র|Full of tiny holes|Full of pores, Like a sieve|Nonporous, Dense, Airtight|Water soaked into the porous rock.
+Provoke|EXIM ব্যাংক (TO) Jan 2020;বাংলাদেশ পরিসংখ্যান ব্যুরো ২০২০|উসকানি দিয়ে কিছু ঘটানো, বিরক্ত করা|To cause anger or a reaction|Instigate, Incite, Nettle, Annoy, Vex, Irritate, Anger, Agitate|Pacify, Placate|Do not provoke the dog; it bites.
+Pursue||অনুসরণ করা, ধাওয়া করা|To follow or chase|Chase, Seek|Avoid, Shun, ~Refrain|The police pursued the thief through the market.
+@U16
+Pragmatic|RBL SO-2013;MBBS 2019;SBL TAO-2016;JU-18;KNU-19|প্রয়োগবাদী, বাস্তববাদী|Concerned with practical results|Practical, Rational, Realistic, Sensible|Impractical, ~Inefficient, ~Homesick, Unrealistic|We need a pragmatic solution, not a perfect one.
+Preamble||প্রস্তাবনা|An introductory statement|Introductory statement|Epilogue, Conclusion, ~Appendix|The preamble explains the purpose of the constitution.
+Precarious|JRT 5 Bank 2019;BCIC 2019;NSI 2021|নিরাপত্তাহীন, ঝুঁকিপূর্ণ|Not safe or certain|Perilous, Uncertain, Risky, Insecure, Unstable|Safe, Reliable, Secure, ~Harmless, ~Innocuous|The ladder was in a precarious position.
+Precipitate|চারু কলা ২০২২-২৩|মন্দ কাজকে ত্বরান্বিত করা; হঠকারী|To make something bad happen sooner; hasty|Rash, Premature, Hasty, Sudden|~Stop, ~Hold, ~Keep, Slow, ~Wait|The murder precipitated a political crisis.
+Precursor||অগ্রদূত, ঘটনার পূর্বাভাস|Something that comes before and leads to another|Forerunner, Pioneer|~Conclusion, ~Completion|Black clouds are a precursor of rain.
+Presumptuous||বেয়াদব, ধৃষ্ট, অতি আত্মবিশ্বাসী (সীমা লঙ্ঘনকারী আচরণ)|Too confident; going beyond proper limits|Arrogant, Impudent, Insolent|Humble, Modest, Respectful|It was presumptuous of him to sit in the chief's chair.
+Prevaricate||সত্যের অপলাপ করা|To avoid telling the truth directly|Lie, ~Shuffle|~Be honest, ~Confront|Stop prevaricating and answer the question.
+Pristine||অক্ষত, অপরিবর্তিত, নষ্ট হয়নি এমন; আদিম|In perfect, original condition|~Primitive, Unspoiled, Untouched|Blemished, Worn, ~Impair|The island has pristine white beaches.
+Probity||সততা, নৈতিক শুদ্ধতা, নীতিবোধ|Complete honesty|Honesty, Uprightness, Integrity|Duplicity|A judge must be a person of probity.
+Problematic|DU B-unit 2007-08;ডিগ্রি English (NU) 2018;EMBA 2012|যা সমস্যা সৃষ্টি করে বা যার মধ্যে জটিলতা ও অনিশ্চয়তা রয়েছে|Causing difficulty; open to doubt|Doubtful, Unsettled, Questionable, Perplexing|Definite, ~Proven, Sure, Undoubted|Finding parking there is always problematic.
+Prodigal|SBL TAO-2016;RU C+A Unit 2020-21;CAAB 2021;JU 2020-21|অপব্যয়ী, অমিতব্যয়ী|Reckless with money|Wasteful, Spendthrift, ~Wanton|~Temperate, Economical, Thrifty|The prodigal son spent all his father's money.
+Profound|BB AD-2016;PBL SO-2017;EXIM Bank-2018;তথ্য মন্ত্রণালয়-২০১৯|গভীর জ্ঞানপূর্ণ|Not superficial; very deep|Sagacious, ~Sage, ~Deepest, Heartfelt, ~Keen, ~Sincere, Intense, ~Prudent, ~Wise|~Stupid, ~Inane, ~Silly, Shallow, Superficial|His words had a profound effect on me.
+Prohibitive||প্রতিষেধক, অতিরিক্ত|Tending to prevent the purchase or use of something|Inclined to prevent or forbid|Cheap, Inexpensive|The cost of land in the city is prohibitive.
+Proficient||দক্ষ, যোগ্য|Skilled through practice|Adroit, Adept, Dexterous, Competent|Inept, Clumsy, Unskilled|She is proficient in three languages.
+Palpable||স্পষ্ট, দৃশ্যমান, স্পর্শযোগ্য, অনুভূতযোগ্য|Easily felt or noticed|Tangible, Obvious, Evident|Intangible, Subtle, ~Ambiguous|The tension in the room was palpable.
