@@ -1,0 +1,220 @@
+# word|kind|Bangla|two sentences, split by " / ", with the word in *stars*. A line starting with > is the tip. A blank line ends the set.
+affect|verb|প্রভাবিত করা|Smoking can seriously *affect* your health. / The strike did not *affect* bank services.
+effect|noun|প্রভাব, ফল|The medicine had no *effect* on him. / The new rule came into *effect* on Sunday.
+> Affect হলো Action (কাজ), Effect হলো End result (ফল)।
+
+accept|verb|গ্রহণ করা|Please *accept* my sincere apology. / The bank does not *accept* torn notes.
+except|preposition|ব্যতীত, ছাড়া|Everyone came *except* Rahim. / The office is open every day *except* Friday.
+> Except-এর Ex মানে বাইরে, অর্থাৎ বাদ দিয়ে।
+
+advice|noun|পরামর্শ|She gave me a good piece of *advice*. / He ignored his doctor's *advice*.
+advise|verb|পরামর্শ দেওয়া|I *advise* you to start early. / Lawyers *advise* their clients on legal matters.
+> Advice-এ ice আছে, ice একটি জিনিস (noun)। s থাকলে verb।
+
+principal|adjective, noun|প্রধান; অধ্যক্ষ; আসল টাকা|Rice is the *principal* crop of the country. / He repaid the *principal* with interest.
+principle|noun|নীতি|She refused the bribe as a matter of *principle*. / He explained the basic *principle* of banking.
+> Principal is your pal, অধ্যক্ষ একজন ব্যক্তি। Principle আর rule দুটোই le দিয়ে শেষ।
+
+complement|verb, noun|পরিপূরক হওয়া|The red scarf will *complement* her white dress. / Good service is the perfect *complement* to good food.
+compliment|verb, noun|প্রশংসা|He paid her a *compliment* on her cooking. / Thank you for the kind *compliment*.
+> Complement-এ e, যেমন complete। Compliment-এ i, "I like it" বলা মানে প্রশংসা।
+
+stationary|adjective|স্থির|The bus hit a *stationary* truck. / The lift remained *stationary* for an hour.
+stationery|noun|কাগজ-কলম ইত্যাদি লেখার সামগ্রী|The office ordered pens and other *stationery*. / He runs a small *stationery* shop near the school.
+> Stationery-তে e, যেমন envelope। Stationary-তে a, যেমন stand।
+
+eminent|adjective|বিখ্যাত, বিশিষ্ট|An *eminent* economist gave the lecture. / Several *eminent* scholars signed the letter.
+imminent|adjective|আসন্ন|The sky was black and a storm was *imminent*. / Experts warned of *imminent* danger from the rising river.
+immanent|adjective|অন্তর্নিহিত, সর্বব্যাপী|Many mystics believe God is *immanent* in nature. / They hold that beauty is *immanent* in every living thing.
+> Eminent = Excellent মানুষ। Imminent = Immediately ঘটবে। Immanent = ভেতরে (in) থাকে।
+
+elicit|verb|বের করে আনা (উত্তর, তথ্য)|The teacher tried to *elicit* an answer from the shy boy. / His jokes failed to *elicit* a single laugh.
+illicit|adjective|অবৈধ|Police seized a truck full of *illicit* drugs. / He was jailed for *illicit* trade in gold.
+> Illicit = Illegal, দুটোই ill দিয়ে শুরু।
+
+allusion|noun|পরোক্ষ উল্লেখ|The poem contains an *allusion* to the Mahabharata. / He made an *allusion* to her past without naming it.
+illusion|noun|ভ্রম, মায়া|The mirror creates an *illusion* of space. / A mirage is an optical *illusion*.
+delusion|noun|ভ্রান্ত বিশ্বাস|He suffers from the *delusion* that he is a king. / His *delusion* that the doctors were poisoning him grew worse.
+> Illusion চোখের ভুল, Delusion মনের ভুল বিশ্বাস, Allusion ইঙ্গিত।
+
+ingenious|adjective|উদ্ভাবনী, চতুর|She found an *ingenious* solution to the water problem. / The lock was an *ingenious* device with no key.
+ingenuous|adjective|সরল, অকপট|The *ingenuous* child told everyone the family secret. / Her *ingenuous* face showed she could not lie.
+> Ingenious-এ i, যেমন intelligent। Ingenuous-এ u, যেমন unsuspecting।
+
+disinterested|adjective|নিরপেক্ষ, স্বার্থহীন|A referee must be *disinterested* in the result. / We need a *disinterested* judge with nothing to gain.
+uninterested|adjective|আগ্রহহীন|He yawned and looked *uninterested* in the lecture. / Many teenagers are *uninterested* in politics.
+> Disinterested = স্বার্থ নেই। Uninterested = মন নেই।
+
+discreet|adjective|বিচক্ষণ, গোপনীয়তা রক্ষায় সতর্ক|Please be *discreet* and tell no one. / He made *discreet* inquiries so that nobody would notice.
+discrete|adjective|পৃথক, আলাদা|The process has four *discrete* stages. / The data is divided into *discrete* groups.
+> Discrete-এ t মাঝখানে বসে দুই e-কে আলাদা করেছে, তাই অর্থ আলাদা।
+
+council|noun|পরিষদ|The city *council* approved the new road. / She was elected to the student *council*.
+counsel|noun, verb|পরামর্শ; আইনজীবী|He sought wise *counsel* from his grandfather. / They *counsel* students on career choices.
+> Counsel-এর sel মনে রাখুন: সেলে (sell) পরামর্শ দেয়। Council = মানুষের দল।
+
+adverse|adjective|প্রতিকূল|The flight was delayed by *adverse* weather. / The drug has *adverse* side effects.
+averse|adjective|বিমুখ, অনিচ্ছুক|He is not *averse* to hard work. / Many investors are *averse* to risk.
+> Averse মানুষের মনোভাব, পরে to বসে। Adverse অবস্থা বা আবহাওয়া।
+
+childish|adjective|ছেলেমানুষি (নেতিবাচক)|Stop this *childish* quarrel at once. / It was *childish* of him to cry over losing a game.
+childlike|adjective|শিশুর মতো সরল (ইতিবাচক)|She looked at the stars with *childlike* wonder. / The old artist kept his *childlike* innocence.
+> Childish দোষ, childlike গুণ।
+
+economic|adjective|অর্থনীতি সংক্রান্ত|The country faces an *economic* crisis. / The government announced a new *economic* policy.
+economical|adjective|সাশ্রয়ী|This small car is very *economical* on fuel. / Buying in bulk is more *economical*.
+> Economical = কম খরচ। Economic = অর্থনীতি।
+
+historic|adjective|ইতিহাসে গুরুত্বপূর্ণ|The seventh of March speech was a *historic* moment. / The two leaders signed a *historic* peace deal.
+historical|adjective|ইতিহাস সংক্রান্ত|She writes *historical* novels set in Mughal India. / The library keeps old *historical* records.
+> Historic = বিখ্যাত ঘটনা। Historical = অতীত সম্পর্কিত যেকোনো কিছু।
+
+continual|adjective|বারবার ঘটে, থেমে থেমে|The *continual* phone calls disturbed my study every few minutes. / We were annoyed by his *continual* interruptions.
+continuous|adjective|অবিরাম, বিরতিহীন|The machine ran for ten hours of *continuous* operation without a stop. / A *continuous* line of cars stretched across the bridge.
+> Continuous-এর ous = one unbroken sequence. একটানা।
+
+credible|adjective|বিশ্বাসযোগ্য|The police found a *credible* witness. / Her story sounded *credible*, so we believed it.
+credulous|adjective|সহজে বিশ্বাস করে এমন|The cheat easily fooled the *credulous* villagers. / Only a *credulous* person would believe that advertisement.
+creditable|adjective|প্রশংসনীয়|The team gave a *creditable* performance though they lost. / Coming second was a *creditable* result for a beginner.
+> Credible = গল্প বিশ্বাস করা যায়। Credulous = মানুষ যে সব বিশ্বাস করে।
+
+desert|noun, verb|মরুভূমি; ত্যাগ করা|Camels can cross the *desert* without water for days. / A good soldier does not *desert* his post.
+dessert|noun|খাবারের শেষে মিষ্টান্ন|We had ice cream for *dessert*. / The restaurant serves *dessert* after the main meal.
+> Dessert-এ দুটি s, কারণ মিষ্টি আমরা দুইবার চাই।
+
+device|noun|যন্ত্র, কৌশল|This *device* measures blood pressure. / A phone is a useful *device* for learning.
+devise|verb|উদ্ভাবন করা, পরিকল্পনা করা|We must *devise* a plan to cut costs. / Engineers tried to *devise* a safer brake.
+> ice = noun, ise = verb, যেমন advice আর advise।
+
+emigrate|verb|দেশ ছেড়ে চলে যাওয়া|Many families *emigrate* from the island every year. / He decided to *emigrate* from his homeland to find work.
+immigrate|verb|বিদেশে এসে বসবাস করা|Thousands *immigrate* to Canada each year. / They hope to *immigrate* to Australia and settle there.
+> E = Exit (from), I = In (to)।
+
+farther|adverb, adjective|আরও দূরে (দূরত্ব)|Chattogram is *farther* from Dhaka than Cumilla is. / We walked two miles *farther* down the road.
+further|adverb, adjective|আরও, অতিরিক্ত|For *further* information, visit our website. / The case needs *further* investigation.
+> Farther-এ far আছে, তাই মাপা যায় এমন দূরত্ব।
+
+fewer|adjective|কম সংখ্যক (গোনা যায়)|There were *fewer* students in class today. / He made *fewer* mistakes this time.
+less|adjective|কম পরিমাণ (গোনা যায় না)|Please put *less* sugar in my tea. / We have *less* time than we thought.
+> গোনা গেলে fewer, না গেলে less।
+
+flaunt|verb|জাহির করা|Rich people sometimes *flaunt* their wealth. / She likes to *flaunt* her new jewellery at parties.
+flout|verb|অমান্য করা|Drivers who *flout* traffic rules are fined. / The company continued to *flout* the court's order.
+> Flaunt = দেখানো, Flout = আইন out করে দেওয়া।
+
+human|adjective, noun|মানুষ সংক্রান্ত|The *human* body has 206 bones. / The accident was caused by *human* error.
+humane|adjective|দয়ালু, মানবিক|Prisoners deserve *humane* treatment. / The kind officer was known for his *humane* attitude to refugees.
+> Humane-এর e মনে করুন empathy।
+
+judicial|adjective|বিচার বিভাগীয়|The government ordered a *judicial* inquiry led by a judge. / Courts are part of the *judicial* system.
+judicious|adjective|সুবিবেচনাপূর্ণ|With *judicious* use of money, she saved enough for a house. / It was *judicious* of him to wait before deciding.
+> Judicial = আদালতের। Judicious = বিবেচকের।
+
+loose|adjective|ঢিলা|These trousers are too *loose* for me. / A *loose* wire caused the fire.
+lose|verb|হারানো|Do not *lose* your admit card. / If we play badly, we will *lose* the match.
+> Lose থেকে একটি o হারিয়ে গেছে।
+
+moral|noun, adjective|নীতিশিক্ষা; নৈতিক|The *moral* of the story is that honesty pays. / Helping the poor is our *moral* duty.
+morale|noun|মনোবল|The victory lifted the *morale* of the troops. / Low pay hurt the *morale* of the workers.
+> Morale-এর e মনে করুন energy, মনের জোর।
+
+personal|adjective|ব্যক্তিগত|Do not ask *personal* questions at an interview. / He resigned for *personal* reasons.
+personnel|noun|কর্মীবৃন্দ|All bank *personnel* must wear an identity card. / The army sent medical *personnel* to the flood area.
+> Personnel-এ দুটি n, কারণ অনেক কর্মী।
+
+precede|verb|আগে ঘটা|A short speech will *precede* the dinner. / Dark clouds often *precede* a storm.
+proceed|verb|অগ্রসর হওয়া|Please *proceed* to the next counter. / After the break we will *proceed* with the meeting.
+> Pre = আগে, Pro = সামনে।
+
+prescribe|verb|ব্যবস্থাপত্র দেওয়া, নির্ধারণ করা|Doctors should not *prescribe* antibiotics without need. / The rules *prescribe* how to apply for leave.
+proscribe|verb|নিষিদ্ধ করা|The government decided to *proscribe* the terrorist group. / Many countries *proscribe* the sale of ivory.
+> Pro দেখে ভুলবেন না: proscribe মানে prohibit।
+
+persecute|verb|নির্যাতন করা|The cruel regime continued to *persecute* minorities. / It is wrong to *persecute* people for their religion.
+prosecute|verb|মামলা চালানো|The state will *prosecute* him for theft. / The bank decided to *prosecute* the loan defaulter in court.
+> Prosecute-এ pro, যেমন procedure (আইনি প্রক্রিয়া)।
+
+respectable|adjective|সম্মানিত, ভদ্র|He comes from a *respectable* family. / She earns a *respectable* salary.
+respectful|adjective|শ্রদ্ধাশীল|Be *respectful* to your elders. / The students stood in *respectful* silence before their teacher.
+respective|adjective|নিজ নিজ|After the meeting they returned to their *respective* offices. / The winners went home to their *respective* villages.
+> Respectful = শ্রদ্ধায় full। Respective = যার যার।
+
+sensible|adjective|বিচক্ষণ|It is *sensible* to carry an umbrella in July. / She gave me *sensible* advice about money.
+sensitive|adjective|সংবেদনশীল|His skin is *sensitive* to sunlight. / She is *sensitive* about her weight, so do not joke about it.
+> Sensible = বুদ্ধি আছে। Sensitive = সহজে লাগে।
+
+sympathy|noun|সহানুভূতি|We sent a message of *sympathy* to the widow. / I have little *sympathy* for people who cheat.
+apathy|noun|উদাসীনতা|Voter *apathy* led to a low turnout. / His *apathy* was clear: he did not care who won.
+antipathy|noun|বিদ্বেষ|There is deep *antipathy* between the two enemies. / His *antipathy* to his rival turned into open hatred.
+> path = অনুভূতি। sym = সঙ্গে, a = নেই, anti = বিরুদ্ধে।
+
+veracious|adjective|সত্যবাদী|A *veracious* witness never tells a lie. / The historian gave a *veracious* account, true in every detail.
+voracious|adjective|অতিভোজী, অতৃপ্ত|After fasting, he had a *voracious* appetite. / She is a *voracious* reader who finishes a book a day.
+> Veracious-এর ver = verify (সত্য)। Voracious-এর vor = devour (গিলে খাওয়া)।
+
+wander|verb|ঘুরে বেড়ানো|We like to *wander* through the old streets. / Do not let the child *wander* off alone.
+wonder|verb, noun|অবাক হওয়া, ভাবা|I *wonder* why he did not call. / The Taj Mahal is a *wonder* of the world.
+> Wander = walk (a), wonder = মনে প্রশ্ন (o)।
+
+beside|preposition|পাশে|Come and sit *beside* me. / There is a pond *beside* our house.
+besides|preposition, adverb|এছাড়াও|*Besides* English, she speaks Arabic. / I do not want to go; *besides*, I am tired.
+> Besides-এ বাড়তি s, মানে বাড়তি কিছু।
+
+lie|verb|শোয়া; মিথ্যা বলা (শোয়া অর্থে lie, lay, lain)|I want to *lie* down for an hour. / The books *lie* on the table where I left them.
+lay|verb|রাখা, পাড়া (lay, laid, laid)|Hens *lay* eggs. / Please *lay* the baby on the bed.
+> Lay-এর পরে object লাগে, lie-এর পরে লাগে না।
+
+rise|verb|ওঠা (rise, rose, risen)|Prices *rise* before every festival. / The sun will *rise* at six tomorrow.
+raise|verb|তোলা, বাড়ানো (raise, raised, raised)|Please *raise* your hand if you know the answer. / The bank may *raise* its interest rate.
+arise|verb|উদ্ভূত হওয়া|New problems may *arise* during the work. / Call me if any difficulty should *arise*.
+> Raise-এর পরে object লাগে। Rise নিজে নিজে ওঠে।
+
+quiet|adjective|শান্ত, নীরব|Please keep *quiet* in the library. / They live in a *quiet* village.
+quite|adverb|বেশ, সম্পূর্ণ|The exam was *quite* difficult. / I am not *quite* ready yet.
+quit|verb|ছেড়ে দেওয়া|He wants to *quit* smoking. / She may *quit* her job next month.
+> Quiet-এ শেষে et, শব্দ দুই ভাগে বলুন: কোয়াই-এট।
+
+ensure|verb|নিশ্চিত করা|Please *ensure* that the door is locked. / Regular revision will *ensure* a good result.
+assure|verb|আশ্বস্ত করা (কাউকে)|I *assure* you that your money is safe. / The manager tried to *assure* the worried customers.
+insure|verb|বীমা করা|You should *insure* your car against theft. / They *insure* the factory for ten million taka.
+> Insure = Insurance। Assure-এর পরে মানুষ বসে।
+
+industrial|adjective|শিল্প সংক্রান্ত|Gazipur is an *industrial* area full of factories. / The river is polluted by *industrial* waste.
+industrious|adjective|পরিশ্রমী|The *industrious* student studied ten hours a day. / Ants are *industrious* creatures that never stop working.
+> Industrious মানুষের গুণ, industrial কারখানার।
+
+momentary|adjective|ক্ষণিকের|There was a *momentary* silence, and then everyone clapped. / He had a *momentary* loss of balance but did not fall.
+momentous|adjective|অত্যন্ত গুরুত্বপূর্ণ|Independence was a *momentous* event in our history. / Choosing a career is a *momentous* decision.
+> Momentary = এক moment। Momentous = বড় ঘটনা।
+
+notable|adjective|উল্লেখযোগ্য|She made a *notable* contribution to science. / The town is *notable* for its old mosque and fine food.
+notorious|adjective|কুখ্যাত|The *notorious* robber was finally caught. / He is *notorious* for cheating his customers.
+> Notorious সবসময় খারাপ কারণে পরিচিত।
+
+official|adjective, noun|দাপ্তরিক; কর্মকর্তা|English is an *official* language in many countries. / He made an *official* visit to Japan.
+officious|adjective|অযাচিত হস্তক্ষেপকারী|The *officious* guard kept ordering visitors about for no reason. / Nobody likes an *officious* neighbour who interferes in everything.
+> Officious = অযথা অফিসারি দেখানো।
+
+perspective|noun|দৃষ্টিভঙ্গি|Travel gives you a new *perspective* on life. / Try to see the problem from her *perspective*.
+prospective|adjective|সম্ভাব্য, ভবিষ্যতের|The bank interviewed five *prospective* employees. / The seller showed the flat to *prospective* buyers.
+> Pro = সামনে, অর্থাৎ ভবিষ্যতে হতে পারে।
+
+elude|verb|এড়ানো, ফাঁকি দেওয়া|The thief managed to *elude* the police for a month. / Sleep seemed to *elude* her that night.
+allude|verb|পরোক্ষভাবে উল্লেখ করা|He did not *allude* to the scandal in his speech. / She may *allude* to her difficult childhood, but never directly.
+> Elude = Escape (E)। Allude = ইঙ্গিত, allusion-এর verb।
+
+tortuous|adjective|আঁকাবাঁকা|A *tortuous* road winds up the hill. / The river takes a *tortuous* course through the valley.
+torturous|adjective|যন্ত্রণাদায়ক|The prisoners suffered *torturous* pain. / Waiting three days for news of her son was *torturous* for the mother.
+> Torturous-এর ভেতরে torture আছে।
+
+corps|noun|বাহিনী, দল|He joined the army medical *corps*. / The diplomatic *corps* attended the dinner.
+corpse|noun|মৃতদেহ|The police found a *corpse* in the river. / The *corpse* was sent for a post-mortem.
+> Corpse-এর e মানে end, জীবনের শেষ।
+
+appraise|verb|মূল্য নির্ধারণ করা|An expert came to *appraise* the value of the land. / Managers *appraise* the staff's work every year.
+apprise|verb|অবহিত করা|Please *apprise* me of any new development. / The officer will *apprise* the minister of the situation.
+> Appraise-এ praise আছে, ভালো-মন্দ যাচাই। Apprise-এর পরে of বসে।
+
+climactic|adjective|চূড়ান্ত, চরম মুহূর্তের|The hero dies in the *climactic* scene of the film. / The *climactic* final battle ended the war.
+climatic|adjective|জলবায়ু সংক্রান্ত|Rising temperatures are a sign of *climatic* change. / Tea needs special *climatic* conditions to grow.
+> Climax থেকে climactic, climate থেকে climatic।

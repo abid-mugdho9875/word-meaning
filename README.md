@@ -4,6 +4,7 @@ A vocabulary trainer for bank recruitment exams: 589 words with Bangla meanings,
 
 - `data/*.txt`: the word list, typed from the two scanned PDFs (Units 1 to 20 and Level-02 lessons 1 to 10). The column format is on the first line of `units-01-05.txt`.
 - `build_words.py`: checks the lists, merges repeated words, puts bank-exam words first and writes `docs/words.json`. Run `python3 build_words.py`.
+- `data/blanks.txt`, `data/tricks.txt`, `data/confusing.txt`: fill-in-the-blank questions, Bangla memory tricks, and sets of easily confused words. The same script checks them and writes `docs/confusing.json`.
 - `docs/`: the website, plain HTML with no build step. In the Claude artifact, progress is stored per person and follows the signed-in user between devices. On GitHub Pages, progress is saved in the browser first, and can sync between devices through GitHub (below).
 
 To put it online: Settings, Pages, "Deploy from a branch", choose this branch and the `/docs` folder.

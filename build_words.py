@@ -32,6 +32,39 @@ for w in L:
     if root not in w["eg"].lower(): problems.append(("example lacks word", w["w"], w["eg"]))
     both = {x.lstrip("~").lower() for x in w["syn"]} & {x.lstrip("~").lower() for x in w["ant"]}
     if both: problems.append(("syn=ant", w["w"], both))
+def rows(f):  # the data lines of a file, with their line numbers
+    for n, line in enumerate(open(f"data/{f}.txt", encoding="utf-8"), 1):
+        if line.strip() and line[0] != "#": yield n, line.rstrip("\n").split("|")
+def stem(w): return re.sub(r"(ed|ing|e|y|s)$", "", w.lower())[:max(4, len(w) - 3)]
+for n, p in rows("tricks"):  # memory tricks in Bangla
+    if len(p) != 2 or p[0].lower() not in words: problems.append(("tricks", n, p[0])); continue
+    words[p[0].lower()]["tip"] = p[1]
+for n, p in rows("blanks"):  # fill in the blank: sentence, answer, three wrong options
+    w, wrong = words.get(p[0].lower()), p[1].split(",")
+    if not w or len(p) not in (2, 3) or len(set(wrong)) != 3: problems.append(("blanks", n, p[0])); continue
+    text = p[2] if len(p) == 3 else w["eg"]
+    m = re.search(r"\b" + re.escape(stem(w["w"])) + r"[\w-]*", text, re.I)
+    if not m: problems.append(("blank lacks word", n, p[0])); continue
+    text = text[:m.start()] + "____" + text[m.end():]
+    text = re.sub(r"\b(an?) ____", "a/an ____", text)  # the article must not give the answer away
+    text = re.sub(r"\bAn? ____", "A/an ____", text)
+    w["gap"] = [text, m[0].lower(), *wrong]
+sets, cur = [], None
+for line in open("data/confusing.txt", encoding="utf-8"):  # sets of words that are easily mixed up
+    line = line.strip()
+    if line[:1] == "#": continue
+    if not line: cur = None; continue
+    if cur is None: cur = {"w": [], "tip": ""}; sets.append(cur)
+    if line[0] == ">": cur["tip"] = line[1:].strip(); continue
+    p = line.split("|")
+    texts = p[3].split(" / ") if len(p) == 4 else []
+    if len(texts) != 2 or any(not re.search(r"\*" + p[0] + r"\*", t, re.I) for t in texts): problems.append(("confusing", p[0])); continue
+    cur["w"].append([p[0], p[1], p[2], [re.sub(r"\*.+?\*", "____", re.sub(r"\b([Aa])n? (?=\*)", r"\1/an ", t)) for t in texts]])
+for x in sets:
+    if len(x["w"]) < 2 or not x["tip"]: problems.append(("confusing set", x["w"][:1]))
+with open("docs/confusing.json", "w", encoding="utf-8") as out:
+    out.write("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in sets) + "\n]\n")
+print(len(sets), "confusing sets;", sum("tip" in w for w in L), "tricks;", sum("gap" in w for w in L), "blanks")
 L.sort(key=lambda w: (-min(w["bank"], 1), 0))  # stable: book order inside each group
 with open("docs/words.json", "w", encoding="utf-8") as out:
     out.write("[\n" + ",\n".join(json.dumps(w, ensure_ascii=False, separators=(",", ":")) for w in L) + "\n]\n")

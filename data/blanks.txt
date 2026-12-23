@@ -1,0 +1,312 @@
+# word|three wrong options in the right form|sentence, only when the example in the word list does not decide the answer
+Abhor|admires,imitates,enjoys|A kind person, she abhors any cruelty to animals.
+Abortive|triumphant,fruitful,victorious|The abortive attempt to seize the airport ended in total failure.
+Abate|worsened,erupted,doubled
+Aberrant|exemplary,ordinary,decorous
+Abeyance|motion,progress,operation
+Abscond|cooperated,complied,consulted
+Admonish|congratulated,rewarded,flattered
+Adulterate|purify,refine,preserve
+Aesthetic|medicinal,nutritional,military|The old building has little practical use, but it was saved for its aesthetic value.
+Alacrity|reluctance,hesitation,disgust|She loved parties, so she accepted the invitation with alacrity.
+Ambiguous|precise,palpable,straightforward
+Ambivalent|certain,delighted,resolute|He felt ambivalent about leaving home: half of him wanted to go and half wanted to stay.
+Ameliorate|worsened,endangered,polluted|New drains and clean water greatly ameliorated the poor conditions in the slum.
+Analogous|opposed,superior,harmful
+Appease|provoke,insult,ignore|The manager offered refunds to appease the angry customers.
+Apprise|deprive,accuse,cure
+Arduous|effortless,brief,pleasant|They were exhausted after the arduous climb up the steep cliff.
+Artless|cunning,disingenuous,crafty
+Ascetic|opulent,extravagant,ostentatious
+Astute|careless,credulous,fatuous
+Assiduous|feckless,sporadic,reluctant
+Attenuate|amplify,record,imitate
+Audacious|pusillanimous,wary,lawful
+Austere|ostentatious,cluttered,opulent
+Autonomous|compliant,dependent,temporary|The university is an autonomous institution that makes its own rules.
+Banal|original,brilliant,fascinating
+Belie|revealed,increased,explained|Her calm voice belied the terror she really felt.
+Belittle|laud,support,reward|Do not belittle the efforts of beginners; they need encouragement.
+Bolster|undermined,damaged,concealed
+Castigate|lauded,rewarded,honoured
+Catalyst|impediment,remedy,surrogate
+Clandestine|public,televised,festive
+Coarse|silky,delicate,smooth|The sack was made of coarse cloth that scratched his skin.
+Commensurate|inconsistent,unfamiliar,impatient
+Cynical|credulous,jocund,hopeful|Years of seeing corrupt politicians had made her cynical about their promises.
+Defiant|compliant,apologetic,humble
+Diatribe|eulogy,compliment,elegy
+Dichotomy|harmony,friendship,agreement
+Divulge|dissemble,forget,invent|The reporter went to jail because he refused to divulge the name of his source.
+Disparage|admire,encourage,thank|Do not disparage your rivals by calling them useless; respect them.
+Disparate|homogeneous,analogous,equal
+Dissemble|displayed,announced,shouted|She was furious, but she dissembled her anger with a smile.
+Dire|little,sporadic,comic
+Diverge|coalesce,merge,collide|The two roads run together for a mile and then diverge near the old temple.
+Dormant|active,volatile,restless
+Eclectic|homogeneous,narrow,insipid
+Efficacy|failure,colour,price|Tests proved the efficacy of the new vaccine, so doctors began to use it.
+Emulate|belittle,oppose,forget
+Enhance|limit,impair,erase
+Equanimity|hysteria,fury,panic|She stayed calm and accepted the bad news with equanimity.
+Extravagant|modest,frugal,cheap
+Exacerbate|alleviate,mitigate,obviate
+Feral|tame,compliant,domestic
+Futile|useful,rewarding,prudent|It is futile to argue with him, because he never changes his mind.
+Foment|calming,preventing,studying
+Frugality|extravagance,magnanimity,gambling
+Gratis|expensively,secretly,reluctantly|The tea was served gratis, so nobody had to pay.
+Grandiloquent|plain,terse,humble|His grandiloquent style, full of long and pompous words, hides very simple ideas.
+Harangue|lullaby,eulogy,whisper|The angry coach shouted a long harangue at the losing team.
+Inadvertent|deliberate,planned,intentional
+Indigenous|foreign,immigrant,imported
+Indigent|wealthy,opulent,eminent
+Indolent|vivacious,assiduous,ambitious
+Innocuous|deadly,vicious,poisonous
+Inured|unaccustomed,allergic,averse|After years in the fields, farmers are inured to working in the heat.
+Invective|compliments,greetings,gifts
+Jocund|morose,bitter,taciturn
+Laconic|verbose,garrulous,detailed
+Latent|absent,wasted,false|Good teaching brings out the latent talent that a child has not yet shown.
+Laud|condemned,ignored,mocked|The newspapers lauded the young inventor and called her a genius.
+Lethargic|vivacious,jocund,alert
+Levee|harvest,desert,highway
+Loquacious|taciturn,reticent,shy
+Magnanimity|avarice,cruelty,rancor
+Malleable|brittle,rigid,liquid|Gold is so malleable that it can be hammered into thin sheets.
+Meticulous|careless,messy,incomplete
+Mundane|thrilling,gallant,magical
+Obdurate|malleable,benign,sympathetic
+Obsequious|supercilious,boorish,insulting
+Opaque|transparent,lucid,invisible|The bathroom window is made of opaque glass, so nobody can see in.
+Opulent|shabby,humble,ruined
+Ostentatious|modest,simple,plain|He wore an ostentatious gold watch to show everyone how rich he was.
+Paucity|abundance,plethora,excess|The students struggled because there was a paucity of good books on the topic.
+Perfidious|loyal,faithful,devoted
+Permeable|waterproof,solid,frozen|Sandy soil is permeable, so water passes through it quickly.
+Provoke|feed,comfort,praise
+Pragmatic|imaginary,impossible,romantic
+Precarious|secure,stable,comfortable|The ladder was in a precarious position and could fall at any moment.
+Prodigal|provident,miserly,careful
+Prolific|indolent,obscure,forgotten
+Recalcitrant|compliant,cooperative,decorous
+Reproach|thanked,congratulated,lauded
+Repudiate|celebrated,sanctioned,planned|The party firmly repudiated the violent acts and said it had no part in them.
+Reticent|garrulous,boastful,open|She was reticent about her private life and answered no personal questions.
+Salubrious|polluted,stale,poisonous
+Sanguine|hopeless,morose,doubtful|She is well prepared and sanguine about her chances of success.
+Stagnation|efflorescence,prosperity,expansion
+Tacit|explicit,eloquent,published|Nobody ever said it aloud, but there was a tacit agreement not to mention the war.
+Tirade|lullaby,prayer,eulogy|The angry boss launched into a tirade about lateness.
+Tortuous|straight,level,direct|A tortuous road with fifty bends leads up to the temple.
+Vacillate|chose,bargained,travelled|Unable to decide, she vacillated between the two job offers.
+Venerate|abhor,ridicule,neglect
+Veracious|dishonest,mendacious,unreliable|He is known as a veracious witness who never tells a lie.
+Verbose|laconic,terse,short
+Vituperative|cordial,courteous,jocund
+Volatile|steady,constant,fixed|Share prices are volatile this month, rising and falling every hour.
+Zealot|sceptic,moderate,atheist|The religious zealot was ready to kill for his faith and hated every other belief.
+Coercive|benign,voluntary,cordial
+Eloquent|clumsy,insipid,confused
+Hidebound|progressive,open-minded,adventurous
+Melee|ceremony,referendum,sermon
+Nascent|archaic,mature,declining|The film industry is only two years old, and this nascent business needs support.
+Nebulous|definite,precise,detailed
+Pusillanimous|courageous,fearless,gallant
+Promulgate|broken,stolen,forgotten|The new law was promulgated in March and applies to every citizen.
+Ubiquitous|rare,extinct,scarce|Mobile phones are now ubiquitous; you see them everywhere.
+Abstemious|voracious,gluttonous,hungry
+Alleviate|cause,exacerbate,prolong
+Amalgamate|separated,divided,robbed|The two small banks were amalgamated into one large bank last year.
+Anachronism|improvement,necessity,tradition
+Anarchy|order,equanimity,prosperity
+Anomalous|expected,normal,typical
+Antipathy|affection,friendship,sympathy
+Apathy|zeal,excitement,solidarity
+Approbation|criticism,anger,ridicule|Everyone praised the plan, and it won the approbation of the whole board.
+Abandon|repaired,painted,bought|Water poured in, so the crew jumped into the lifeboats and abandoned the sinking ship.
+Assuage|augment,explain,celebrate|She cried for weeks, and nothing could assuage her grief.
+Baffle|pleased,cured,paid|The strange illness baffled the doctors, who could not find its cause.
+Bombastic|modest,guileless,simple
+Boorish|charming,decorous,refined
+Burgeon|collapsed,dwindled,vanished|Online shopping has burgeoned in recent years, and thousands of new shops have opened.
+Buttress|undermined,hid,contradicted
+Capricious|reliable,steady,predictable
+Caustic|conciliatory,benign,flattering
+Chicanery|probity,fairness,merit|He won the election through chicanery, using fake votes and false promises.
+Coagulate|evaporates,freezes,burns
+Cogent|weak,fatuous,irrelevant|Her cogent reasons convinced even those who had opposed the change.
+Compliant|obdurate,defiant,careless
+Conciliatory|implacable,threatening,mocking|He wanted to end the quarrel, so he spoke in a conciliatory tone.
+Condone|castigate,proscribe,detect|Any student who copies is expelled, because the school does not condone cheating.
+Connoisseur|opponent,stranger,victim
+Contrite|supercilious,careless,delighted
+Convoluted|simple,short,lucid
+Corroborate|refuted,doubted,rejected|Two witnesses corroborated his story, so the police believed him.
+Craven|gallant,noble,generous
+Daunt|inspire,amuse,interest|The task was huge, but she was fearless, and its size did not daunt her.
+Deference|contempt,opposition,anger
+Deride|lauded,approved,financed
+Desiccate|watered,flooded,cooled
+Deterrent|invitation,encouragement,boon
+Diffidence|confidence,courage,pride
+Digression|collusion,agreement,harvest
+Dirge|dance,comedy,jingle
+Discrepancy|similarity,equality,agreement|The two bills show different totals, and nobody can explain the discrepancy.
+Disinterested|partisan,partial,corrupt
+Disperse|invite,gather,entertain|The police used tear gas to disperse the crowd.
+Disseminate|hide,destroy,delay
+Dogged|indolent,half-hearted,feckless
+Dogmatic|open-minded,humble,malleable
+Dupe|warned,forbidden,helped
+Ebullient|morose,sorrowful,bitter
+Eminent|obscure,unqualified,ignorant|The eminent surgeon was famous and respected all over the world.
+Effrontery|modesty,kindness,diffidence|After losing all our money, he had the effrontery to ask for more.
+Elicit|forbade,silenced,repaired
+Enervate|strengthened,refreshed,cheered
+Ephemeral|permanent,eternal,perennial|Fame on social media is often ephemeral and is gone within a week.
+Equivocal|direct,honest,definite|The minister gave an equivocal answer that could mean either yes or no.
+Erudite|ignorant,credulous,illiterate
+Esoteric|simple,mundane,familiar
+Exasperate|pleased,amused,satisfied
+Euphemism|anachronism,question,curse
+Exculpate|condemned,indicted,convicted|New evidence exculpated the prisoner, and he was set free.
+Facilitate|obstruct,obviate,ban
+Fervor|boredom,apathy,sadness
+Flimsy|solid,cogent,honest|Nobody believed the flimsy excuse he gave for being late.
+Flout|obey,respect,write
+Garrulous|taciturn,quiet,shy
+Gregarious|lonely,unfriendly,shy
+Gullible|wary,shrewd,cautious
+Homogeneous|cosmopolitan,mixed,divided|The villagers share one language, faith and custom; it is a homogeneous community.
+Hyperbole|understatement,silence,evidence
+Haphazard|orderly,meticulous,careful|The files were stored in a haphazard way, so nobody could find anything.
+Immutable|changing,ephemeral,malleable|The laws of nature are immutable and stay the same for ever.
+Impair|enhance,restore,sharpen
+Impassive|emotional,ebullient,tearful
+Impede|facilitated,speeded,finished
+Imperturbable|terrified,nervous,hysterical
+Implacable|loving,forgiving,cordial
+Impeccable|faulty,poor,broken|Her English is impeccable; I have never heard her make a mistake.
+Inchoate|complete,finished,perfect
+Incongruous|elegant,suitable,matching|His dirty old sandals looked incongruous with the expensive suit.
+Inconsequential|pivotal,crucial,serious
+Insipid|spicy,pungent,delicious
+Inundate|emptied,decorated,insured
+Indifferent|sympathetic,solicitous,sensitive|He never helped us and seemed quite indifferent to our problems.
+Irascible|benign,imperturbable,friendly
+Itinerary|recipe,salary,referendum
+Jeopardy|safety,comfort,order
+Lassitude|energy,zeal,courage
+Levity|sorrow,silence,respect
+Lucid|convoluted,nebulous,equivocal|The teacher gave such a lucid explanation that everyone understood at once.
+Mendacity|probity,bravery,truthfulness
+Misanthrope|philanthropist,host,entertainer
+Mitigate|exacerbate,augment,cause
+Mollify|exasperated,insulted,ignored
+Morose|jocund,ebullient,proud
+Nefarious|noble,charitable,innocuous
+Neophyte|veteran,luminary,master
+Obviate|creates,increases,explains
+Onerous|easy,light,trifling
+Oscillate|coagulates,rests,remains
+Paragon|critic,neophyte,victim
+Partisan|disinterested,fair,balanced
+Penchant|aversion,fear,hatred|He has a penchant for spicy food and adds extra chilli to everything.
+Penury|luxury,wealth,equanimity|Unable to sell a single painting, the artist died in penury.
+Perennial|rare,recent,sudden|Flooding is a perennial problem here; it happens every single year.
+Perfunctory|meticulous,careful,detailed|The guard gave our bags a perfunctory check that took two seconds.
+Placate|vex,deride,accuse
+Plethora|shortage,lack,paucity|Choosing is hard because there is a plethora of phones in the market.
+Porous|waterproof,frozen,metallic
+Precursor|result,enemy,cure
+Prevaricate|confessing,listening,smiling
+Pristine|adulterated,crowded,filthy|No tourist has ever spoiled the island's pristine beaches.
+Probity|cunning,avarice,cruelty
+Prohibitive|reasonable,low,affordable|Few people can buy land in the city, because the cost is prohibitive.
+Proliferate|vanished,closed,declined|Coffee shops have proliferated across the city; there is now one on every street.
+Propensity|refusal,inability,permission|You cannot trust his stories, because he has a propensity to exaggerate.
+Recluse|luminary,politician,salesman|After his wife's death he became a recluse and met nobody.
+Refute|corroborated,repeated,accepted|She refuted his claim with clear evidence that it was false.
+Rescind|passed,enforced,lauded|After protests, the government rescinded the order, and it no longer applies.
+Satiate|starved,bored,undermined
+Squander|saved,invested,doubled
+Supersede|preceded,repaired,copied|Hardly anyone uses a landline now, because mobile phones have superseded them.
+Supercilious|humble,helpful,respectful
+Tedious|thrilling,enjoyable,exciting
+Tenuous|strong,solid,palpable|The link between the two cases is so tenuous that the judge ignored it.
+Tractable|feral,vicious,obdurate
+Thrive|die,rot,wither|The soil here is rich, so mango trees thrive.
+Viable|futile,impossible,hopeless
+Wary|fond,supercilious,feckless
+Zenith|bottom,end,beginning|The empire reached its zenith in his reign and declined after his death.
+Yield|refuse,object,reply|He was brave and refused to yield to their threats.
+Abstruse|simple,familiar,childish
+Acute|poor,blunt,weak
+Adroit|clumsy,hopeless,feckless
+Adverse|propitious,sunny,favourable
+Archaic|modern,advanced,digital|The factory still uses archaic machines that are a hundred years old.
+Augment|attenuate,waste,hide
+Avarice|magnanimity,kindness,probity
+Aversion|devotion,attraction,addiction|She has an aversion to loud music and leaves the room when it starts.
+Benign|fatal,cancerous,deadly|The family was relieved when the doctor said the tumour was benign.
+Boon|curse,burden,threat|The new road is a boon to the farmers, who can now reach the market easily.
+Credulous|sceptical,wary,shrewd
+Coalesce|split,dissolved,scattered
+Comprehensive|partial,narrow,incomplete|The guide is comprehensive and covers every topic in the syllabus.
+Cajole|forced,forbade,warned|With sweet words and flattery, he cajoled his father into buying a motorbike.
+Cursory|meticulous,verbose,careful
+Debacle|triumph,boon,miracle
+Dispassionate|emotional,partisan,indignant
+Dubious|sure,sanguine,certain|He has cheated me before, so I am dubious about his promise to pay.
+Duplicity|solidarity,sincerity,probity
+Enigma|platitude,certainty,solution|Nobody knows how the thief escaped; it remains an enigma.
+Erroneous|accurate,correct,verified|The report had to be withdrawn because it was based on erroneous figures.
+Explicit|nebulous,unclear,doubtful|He left no room for doubt and gave explicit instructions to lock the door.
+Extant|lost,destroyed,obsolete|The others were burned, and only two copies of the manuscript are extant.
+Extemporaneous|rehearsed,recorded,memorised|He had prepared nothing, so he gave an extemporaneous speech at the wedding.
+Extraneous|essential,relevant,important
+Feeble|strong,healthy,vivacious
+Feign|cured,avoided,feared|He was perfectly well, but he feigned illness to miss school.
+Fortuitous|planned,arranged,scheduled|We had not planned it, but our fortuitous meeting led to a long friendship.
+Glum|delighted,jocund,overjoyed
+Imminent|impossible,unlikely,distant
+Impecunious|wealthy,prosperous,generous
+Impediment|encouragement,advantage,solution
+Imperative|optional,extraneous,forbidden|The exam hall closes at ten sharp, so it is imperative that you arrive on time.
+Imperceptible|palpable,striking,dramatic|The change in colour was so slight that it was almost imperceptible.
+Incendiary|calming,peaceful,conciliatory
+Indefatigable|indolent,lethargic,idle|She was an indefatigable worker who never seemed to need rest.
+Industrious|indolent,idle,feckless
+Inhibit|encouraged,helped,forced
+Inscrutable|palpable,honest,lucid
+Irksome|enjoyable,amusing,relaxing
+Lucrative|unpaid,voluntary,charitable|He left teaching for a more lucrative job that paid three times as much.
+Makeshift|permanent,opulent,concrete
+Munificent|tiny,stingy,meagre
+Notorious|safe,ideal,lauded|The road is notorious for accidents, and drivers fear it.
+Panacea|cause,reason,excuse
+Pivotal|minor,futile,trifling|She played a pivotal role in the talks; without her there would be no agreement.
+Precocious|slow,backward,average
+Prolix|terse,laconic,exciting
+Provident|prodigal,reckless,feckless
+Prudent|fatuous,reckless,prodigal
+Rebut|accepted,corroborated,repeated|The lawyer rebutted each charge with strong evidence.
+Relentless|benign,brief,sporadic|The relentless rain fell for ten days and flooded the streets.
+Resolute|irresolute,ambivalent,doubtful|Nothing could change her mind; she was resolute in her decision to leave.
+Ruthless|benign,gentle,compassionate
+Scanty|heavy,abundant,plentiful
+Sporadic|incessant,relentless,perennial|The shooting was not steady; we heard only sporadic gunfire through the night.
+Spurious|genuine,effective,pure
+Superficial|deep,serious,fatal|The cut did not go deep, and the doctor said the wound was only superficial.
+Taciturn|garrulous,chatty,noisy
+Terse|verbose,detailed,flowery
+Tepid|thunderous,wild,tumultuous|The audience was bored, and the play received only tepid applause.
+Trifling|huge,enormous,vast
+Thrifty|prodigal,extravagant,ostentatious
+Undermine|bolstered,restored,raised
+Vindicate|convicted,punished,castigated|The inquiry vindicated the officer and proved that he had done nothing wrong.
+Vivacious|insipid,morose,lifeless
+Voracious|reluctant,slow,rare|She is a voracious reader who finishes three novels a week.
+Wane|grow,rise,augment|Public interest in the case began to wane, and soon nobody spoke of it.
+Wither|bloomed,flourished,sprouted

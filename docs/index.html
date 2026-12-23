@@ -73,6 +73,16 @@ input[type=search],select{background:var(--paper);border:1.5px solid var(--line)
 .opts button:disabled{opacity:1}
 .form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:14px;align-items:end}label{font-weight:600;font-size:14px;display:grid;gap:4px}
 .next{justify-content:space-between;position:sticky;bottom:84px}
+.gap{display:inline-block;width:4.2em;border-bottom:3px solid var(--rose);margin-inline:3px}
+.answers{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+.answers button{min-height:44px;padding:0;border:0;background:none;display:grid;place-items:center;border-radius:8px}
+.answers .bub{width:36px;height:36px}.answers .here{outline:3px solid var(--pen);outline-offset:2px}
+.answers .flag{border-color:var(--pen);border-style:dashed;color:var(--pen);border-width:3px}.answers .flag.full{color:var(--paper)}
+.scores{width:100%;border-collapse:collapse;font-size:15px}.scores th,.scores td{text-align:left;padding:9px 8px 9px 0;border-top:1.5px solid var(--line)}.scores th{font-size:13px;color:var(--soft);border:0}
+.scores td:first-child{font-variant-numeric:tabular-nums}.score{font:800 clamp(44px,12vw,72px)/1 "Anek Bangla",sans-serif}
+.tip{border:2px dashed var(--rose);border-radius:10px;padding:12px 16px}.tip h3{font-size:15px;color:var(--rose);margin-bottom:4px}
+.pair{display:grid;gap:2px;border-top:1.5px solid var(--line);padding-top:12px}.pair b{font-size:18px}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px}.ways .sheet{display:grid;gap:12px;align-content:start}.ways .row{align-self:end}
 /* list */
 .list{list-style:none;margin:0;padding:0}
 .list>li{border-top:1.5px solid var(--line)}
@@ -159,8 +169,9 @@ const LEARN_DAYS=25,PLAN_DAYS=30,QUIZ_GOAL=20,STEP=[0,1,3,6,10,16];
 const unitName=u=>u[0]=='U'?'Unit '+u.slice(1):'Level 2, lesson '+u.slice(1);
 
 /* ---------- state ---------- */
+let C=[];                     // sets of words that are easily mixed up, from confusing.json
 let W=[],by={};               // words from words.json, in study order (bank-exam words first)
-const S={ready:false,mode:'loading',main:null,w:{},d:{}}; // progress, mirrored from the database
+const S={ready:false,mode:'loading',main:null,w:{},d:{},x:{}}; // progress; x holds mock scores (m-), confusing sets (c-) and own memory tricks (n-), mirrored from the database
 let study=null,quiz=null,shown=60,open='',filt={q:'',unit:'',exam:'',state:''};
 const key=w=>w.w.toLowerCase();
 const rec=k=>{const r=S.w[k];return r&&r.e===(S.main?.epoch||1)?r:null};
@@ -208,6 +219,10 @@ function note(t){
 }
 const saveWord=(k,r)=>{r.e=S.main.epoch;r.t=Date.now();S.w[k]=r;put('words/'+k.replace(/[^a-z0-9]/g,'-'),{...r,k})};
 let party=''; // the day whose check-in screen is waiting to be shown
+/* extras: own tricks (n-) stay when the 30 days start again, the rest belong to one round of the plan */
+const slug=k=>k.toLowerCase().replace(/[^a-z0-9]/g,'-');
+const extra=id=>{const v=S.x[id];return v&&(id[0]==='n'||v.e===(S.main?.epoch||1))?v:null};
+const saveExtra=(id,v)=>{S.x[id]={...v,e:S.main?.epoch||1,t:Date.now()};put('x/'+id,S.x[id])};
 let dayT;function bump(f){
   const t=today(),d={...day(t),e:S.main.epoch};for(const x in f)d[x]+=f[x];
   if(!d.done&&d.q>=QUIZ_GOAL&&!quota().left&&!due().length){d.done=true;party=t}
@@ -224,7 +239,7 @@ function connectLocal(){
     for(let i=0;i<localStorage.length;i++){
       const n=localStorage.key(i);if(!n.startsWith(LS))continue;
       const p=n.slice(LS.length),v=JSON.parse(localStorage.getItem(n));
-      if(p==='main')S.main=v;else if(p.startsWith('words/'))S.w[v.k]=v;else if(p.startsWith('days/'))S.d[p.slice(5)]=v;else if(p==='gh')Object.assign(gh,v);
+      if(p==='main')S.main=v;else if(p.startsWith('words/'))S.w[v.k]=v;else if(p.startsWith('days/'))S.d[p.slice(5)]=v;else if(p.startsWith('x/'))S.x[p.slice(2)]=v;else if(p==='gh')Object.assign(gh,v);
     }
     base={ref:p=>({set:async v=>localStorage.setItem(LS+p,JSON.stringify(v))})};S.mode='local';
   }catch(e){base=null;S.mode='nosave'}
@@ -233,10 +248,13 @@ function connectLocal(){
 /* A copy of all progress, always written the same way, so two copies can be compared as text */
 const DATE=/^\d{4}-\d\d-\d\d$/,num=v=>Number.isFinite(+v)?+v:0;
 const clean=(v,e)=>({e,t:num(v.t),b:Math.max(0,Math.min(5,num(v.b)|0)),m:num(v.m),c:num(v.c),d:v.d,f:v.f,l:DATE.test(v.l)?v.l:v.f,...(DATE.test(v.lf)?{lf:v.lf}:{})});
+const cleanExtra=(id,v,e)=>({e,t:num(v.t),...(id[0]==='n'?{s:String(v.s??'').slice(0,300)}:id[0]==='m'?{n:num(v.n),ok:num(v.ok),no:num(v.no),neg:num(v.neg),sec:num(v.sec),src:String(v.src??'').slice(0,20)}:{ok:num(v.ok),no:num(v.no),c:num(v.c)})});
 function copy(){
   const e=S.main.epoch,x={app:'word-sheet',main:{start:S.main.start,epoch:e},w:{},d:{}};
   for(const k of Object.keys(S.w).sort()){const v=S.w[k];if(v.e===e||v.e===0)x.w[k]=clean(v,v.e)}
   for(const t of Object.keys(S.d).sort()){const v=S.d[t];if(v.e===e)x.d[t]={e,n:num(v.n),r:num(v.r),q:num(v.q),ok:num(v.ok),done:!!v.done}}
+  const ids=Object.keys(S.x).filter(i=>i[0]==='n'||S.x[i].e===e).sort();
+  if(ids.length){x.x={};for(const i of ids)x.x[i]=cleanExtra(i,S.x[i],S.x[i].e)}
   return JSON.stringify(x);
 }
 function exportFile(){
@@ -251,17 +269,26 @@ function merge(x,join){
   merging=true;
   try{
     const from=num(x.main.epoch),mine=S.main?.epoch||0,e=Math.max(from,mine);let n=0;
+    const extras=pick=>{for(const id in x.x||{}){
+      const v=x.x[id],o=S.x[id];if(!/^[mcn]-[a-z0-9-]{1,40}$/.test(id)||!pick(id,v)||!v)continue;
+      const to=id[0]==='n'?num(v.e):Math.max(from,S.main?.epoch||0);
+      if(o&&(id[0]==='n'||o.e===to)&&(o.t||0)>=num(v.t))continue;
+      S.x[id]=cleanExtra(id,v,to);put('x/'+id,S.x[id]);
+    }};
+    extras(id=>id[0]==='n');
     if(from<mine&&!join)return 0;
     if(!mine||from>mine&&!join)S.main={start:x.main.start,epoch:e};
     else{
       if(from>mine){
         for(const k in S.w)if(S.w[k].e===mine){S.w[k].e=e;put('words/'+k.replace(/[^a-z0-9]/g,'-'),{...S.w[k],k})}
+        for(const i in S.x)if(i[0]!=='n'&&S.x[i].e===mine){S.x[i].e=e;put('x/'+i,S.x[i])}
         for(const t in S.d)if(S.d[t].e===mine){S.d[t].e=e;put('days/'+t,S.d[t])}
       }
       const start=x.main.start<S.main.start?x.main.start:S.main.start;
       if(start!==S.main.start||e!==mine)S.main={start,epoch:e};
     }
     put('main',S.main);
+    extras((id,v)=>id[0]!=='n'&&num(v?.e)===from);
     for(const k in x.w||{}){
       const v=x.w[k],o=S.w[k];if(!Object.hasOwn(by,k)||![v?.d,v?.f].every(z=>DATE.test(z)))continue;
       if(v.e!==from&&v.e!==0)continue;
@@ -300,6 +327,9 @@ async function api(path,opt){
     return{status:r.status,j};
   }finally{clearTimeout(t)}
 }
+// base64 of UTF-8, because own memory tricks can be in Bangla
+const to64=t=>{let o='';for(const b of new TextEncoder().encode(t))o+=String.fromCharCode(b);return btoa(o)};
+const from64=t=>new TextDecoder().decode(Uint8Array.from(atob(t.replace(/\s/g,'')),c=>c.charCodeAt(0)));
 async function checkRepo(){
   const{status:c,j}=await api('');
   if(c!==200||!j)throw fail('The key cannot open '+gh.repo+'. Check the repository name, and that you selected it when you made the key.',true);
@@ -312,12 +342,12 @@ async function syncOnce(){
     const{status:c,j}=await api('/contents/progress.json');let theirs='',sha;
     if(c===200){
       sha=j.sha;
-      try{theirs=atob(j.content.replace(/\s/g,''));if(theirs.trim())merge(JSON.parse(theirs),!gh.joined)}
+      try{theirs=from64(j.content);if(theirs.trim())merge(JSON.parse(theirs),!gh.joined)}
       catch(e){throw fail('progress.json in '+gh.repo+' is damaged, so nothing was changed. Rename or delete that file, then sync again.',true)}
     }else if(c!==404)throw fail('GitHub answered with error '+c+'. Your progress is safe on this device.');
     if(!S.main)return;
     const ours=copy();if(ours===theirs.trim()){gh.joined=true;return}
-    const r=await api('/contents/progress.json',{method:'PUT',body:JSON.stringify({message:'Progress '+today()+': '+recs().length+' words started',content:btoa(ours),...(sha?{sha}:{})})});
+    const r=await api('/contents/progress.json',{method:'PUT',body:JSON.stringify({message:'Progress '+today()+': '+recs().length+' words started',content:to64(ours),...(sha?{sha}:{})})});
     if(r.status===200||r.status===201){gh.joined=true;gh.saved=Date.now();return}
     if(r.status===404)throw fail('The key cannot save to '+gh.repo+'. When you make the key, Contents must be set to “Read and write”.',true);
     if(r.status!==409&&r.status!==422)throw fail('GitHub answered with error '+r.status+'. Your progress is safe on this device.');
@@ -378,7 +408,7 @@ async function connect(){
     const listen=(c,into,k)=>root.collection(c).limit(1000).onSnapshot(s=>{
       s.docs.forEach(d=>{const v=d.data(),i=k(d,v);if(!pend.has(c+'/'+d.id)&&!(c==='days'&&dayT&&i===today()))into[i]={...v}});
       if(!s.metadata.fromCache||S.ready)ok(c)},offline);
-    listen('words',S.w,(d,v)=>v.k||d.id);listen('days',S.d,d=>d.id);
+    listen('words',S.w,(d,v)=>v.k||d.id);listen('days',S.d,d=>d.id);listen('x',S.x,d=>d.id);
   }catch(e){offline()}
 }
 
@@ -395,12 +425,20 @@ const sayBtn=w=>`<button data-say="${h(w.w)}" aria-label="Hear ${h(w.w)}">Listen
 /* ---------- word card ---------- */
 const terms=a=>a.map(x=>x[0]==='~'?`<span class="loose">${h(x.slice(1))}</span>`:h(x)).join(', ');
 const isBank=/bank|ব্যাংক|combined so|jrt|\b(bb|sbl|rbl|jbl|abl|pbl|dbbl|dbl|db|pb|ebl|ucb|ucbl|nbl|mbl|mtbl|ibbl|sebl|seb|sbi|bkb|ksb|pkb|nrb|nrbc|ific|ubl|jb|icb|exim|export-import)\b/i;
+let editing=''; // the word whose own memory trick is being written
+function trick(w){
+  const k=key(w),own=extra('n-'+slug(k))?.s||'';
+  if(editing===k)return`<form class="tip stackv" id="tform" data-k="${h(k)}"><label>Your own memory trick for ${h(w.w)}<textarea id="ttext" maxlength="300" lang="bn" style="font:inherit">${h(own)}</textarea></label><div class="row"><button class="go">Save trick</button><button type="button" data-trick="">Cancel</button></div></form>`;
+  if(!w.tip&&!own)return`<div><button class="txt" data-trick="${h(k)}">Write a memory trick</button></div>`;
+  return`<div class="tip"><h3>Memory trick</h3>${w.tip?`<p lang="bn">${h(w.tip)}</p>`:''}${own?`<p><b>Yours:</b> ${h(own)}</p>`:''}<button class="txt" data-trick="${h(k)}">${own?'Change yours':'Add your own'}</button></div>`;
+}
 function body(w){
   const loose=[...w.syn,...w.ant].some(x=>x[0]==='~');
   return`<p class="bn" lang="bn">${h(w.bn)}</p><p>${h(w.en)}</p>
   ${w.syn.length||w.ant.length?`<div class="sa">${w.syn.length?`<div><h3>Synonyms</h3><p>${terms(w.syn)}</p></div>`:''}${w.ant.length?`<div><h3>Antonyms</h3><p>${terms(w.ant)}</p></div>`:''}</div>`:''}
   ${loose?'<p class="soft" style="font-size:14px">Slanted words are in the book but are not close matches, so the quiz skips them.</p>':''}
   <p class="eg">${h(w.eg)}</p>
+  ${trick(w)}
   ${w.ex.length?`<div class="tags">${w.ex.map(x=>`<span class="${isBank.test(x)?'bank':''}">${h(x)}</span>`).join('')}</div>`:''}
   ${w.note?`<p class="note">${h(w.note)}</p>`:''}
   <p class="soft" style="font-size:14px">${h(unitName(w.u)+(w.also?' and '+unitName(w.also):''))}</p>`;
@@ -453,10 +491,13 @@ function graph(){
   for(const w of W){const k=key(w),t=new Set([k,...w.syn.map(bare),...w.ant.map(bare),...w.bn.split(/[,;()=]/).map(x=>x.trim()).filter(Boolean)]);toks[k]=t;for(const x of t)(at[x]??=[]).push(k)}
   near={};for(const k in toks)near[k]=new Set([...toks[k]].flatMap(x=>at[x]));
 }
-function ask(k,types=['bn','rev','syn','ant']){
+const KINDS=['bn','rev','syn','ant','gap'];
+const can1=(w,t)=>t==='syn'?good(w.syn).length:t==='ant'?good(w.ant).length:t==='gap'?w.gap:1;
+function ask(k,types=KINDS){
   if(!toks)graph();
-  const w=by[k],syn=good(w.syn),ant=good(w.ant),can=types.filter(t=>t==='syn'?syn.length:t==='ant'?ant.length:1);
+  const w=by[k],syn=good(w.syn),ant=good(w.ant),can=types.filter(t=>can1(w,t));
   const type=can[Math.random()*can.length|0],ban=new Set(),pick=a=>a[Math.random()*a.length|0];
+  if(type==='gap'){const[s,right,...no]=w.gap,opts=shuffle([right,...no]);return{k,type,s,opts,a:opts.indexOf(right),p:null}}
   for(const n of near[k])for(const x of toks[n])ban.add(x);           // anything related to the word cannot be a wrong option
   const others=shuffle(W).filter(o=>!near[k].has(key(o))).sort((a,b)=>(pos(b)===pos(w))-(pos(a)===pos(w)));
   let right,wrong=[];
@@ -467,6 +508,15 @@ function ask(k,types=['bn','rev','syn','ant']){
   const opts=shuffle([right,...wrong]);
   return{k,type,opts,a:opts.indexOf(right),p:null};
 }
+/* confusing words: the sentence decides which word of the set is right */
+const setId=c=>'c-'+slug(c.w[0][0]),setRec=c=>extra(setId(c));
+const setState=c=>{const r=setRec(c);return!r?'':r.c>=2?'m':r.no&&!r.c?'w':'l'};
+function askSet(c){const w=c.w[Math.random()*c.w.length|0],opts=shuffle(c.w.map(x=>x[0]));return{c:setId(c),type:'conf',s:w[3][Math.random()*w[3].length|0],opts,a:opts.indexOf(w[0]),p:null}}
+const setOf=id=>C.find(c=>setId(c)===id);
+function startSets(n,only){
+  let l=shuffle(C);if(only)l=l.filter(c=>setState(c)==='w');else l.sort((a,b)=>'w lm'.indexOf(setState(a)||' ')-'w lm'.indexOf(setState(b)||' '));
+  if(!l.length)return;quiz={src:'confusing',qs:shuffle(l.slice(0,n)).map(askSet),i:0,over:false};study=null;location.hash='quiz';draw();scrollTo(0,0);
+}
 function pool(src){
   const all=W.map(key),known=all.filter(rec);
   if(src==='today'){const t=today(),a=all.filter(k=>rec(k)?.f===t),b=shuffle(weak().filter(k=>!a.includes(k))),c=shuffle(known.filter(k=>!a.includes(k)&&!b.includes(k)));return[...shuffle(a),...b,...c]}
@@ -474,15 +524,18 @@ function pool(src){
   if(src==='bank')return shuffle(W.filter(w=>w.bank).map(key));if(src==='all')return shuffle(all);
   return shuffle(W.filter(w=>w.u===src||w.also===src).map(key));
 }
-function startQuiz(src,n,mock){
-  let p=pool(src).slice(0,n);if(!p.length)return false;
+function startQuiz(src,n,mock,types=KINDS){ // mock: {sec per question, neg marks off}
+  const some=mock?Math.min(C.length,Math.round(n/10)):0;
+  let p=pool(src).filter(k=>types.some(t=>can1(by[k],t))).slice(0,n-some);if(!p.length)return false;
   if(src==='today'&&p.length<n&&p.length>=4)while(p.length<n)p=[...p,...shuffle(p)].slice(0,n);
-  quiz={src,mock,qs:shuffle(p).map(k=>ask(k)),i:0,end:mock?Date.now()+p.length*30000:0,over:false};study=null;
+  const qs=shuffle([...p.map(k=>ask(k,types)),...shuffle(C).slice(0,some).map(askSet)]);
+  quiz={src,mock:!!mock,qs,i:0,at:Date.now(),neg:mock?.neg||0,end:mock?Date.now()+qs.length*mock.sec*1000:0,over:false};study=null;
   if(location.hash!=='#quiz')location.hash='quiz';draw();scrollTo(0,0);return true;
 }
 function grade(q){
   const k=q.k,t=today(),old=rec(k),ok=q.p===q.a;
   if(q.p===null)return;
+  if(q.type==='conf'){const r=setRec(setOf(q.c))||{ok:0,no:0,c:0};saveExtra(q.c,{ok:r.ok+ok,no:r.no+!ok,c:ok?r.c+1:0});bump({q:1,ok:ok?1:0});return}
   if(ok){if(old)saveWord(k,{...old,c:old.c+1})}
   else saveWord(k,{...(old||{f:t}),b:old?Math.min(old.b,1):0,m:(old?.m||0)+1,c:0,l:t,lf:t,d:old?plus(t,1):t});
   bump({q:1,ok:ok?1:0});
@@ -492,27 +545,46 @@ function answer(i){
   if(quiz.mock){q.p=q.p===i?null:i;draw();return}
   if(q.p!==null)return;q.p=i;grade(q);draw();
 }
-function finish(){if(quiz.over)return;quiz.over=true;if(quiz.mock)quiz.qs.forEach(grade);draw();scrollTo(0,0)}
-const qText=q=>{const w=by[q.k],b=`<b>${h(w.w)}</b>`;return q.type==='bn'?`What does ${b} mean?`:q.type==='rev'?`Which word means <span lang="bn">“${h(w.bn)}”</span>?`:q.type==='syn'?`Which is a synonym of ${b}?`:`Which is an antonym of ${b}?`};
+function finish(){
+  if(quiz.over||quiz.mock&&!S.ready)return;quiz.over=true;
+  if(quiz.mock){quiz.used=Math.round((Math.min(Date.now(),quiz.end)-quiz.at)/1000);quiz.qs.forEach(grade);
+    const ok=quiz.qs.filter(q=>q.p===q.a).length,no=quiz.qs.filter(q=>q.p!==null&&q.p!==q.a).length;
+    if(ok+no)saveExtra('m-'+Date.now(),{n:quiz.qs.length,ok,no,neg:quiz.neg,sec:quiz.used,src:quiz.src})}
+  if(dirty)sync();draw();scrollTo(0,0)}
+const blank=(s,w)=>h(s).replace('____',w?`<b>${h(w)}</b>`:'<span class="gap" role="img" aria-label="blank"></span>');
+const qText=(q,full)=>{if(q.s)return blank(q.s,full?q.opts[q.a]:'');const w=by[q.k],b=`<b>${h(w.w)}</b>`;return q.type==='bn'?`What does ${b} mean?`:q.type==='rev'?`Which word means <span lang="bn">“${h(w.bn)}”</span>?`:q.type==='syn'?`Which is a synonym of ${b}?`:`Which is an antonym of ${b}?`};
+const setBody=c=>`${c.w.map(([w,kind,bn,s])=>`<div class="pair"><div class="row"><b>${h(w)}</b><span class="soft">${h(kind)}</span>${sayBtn({w})}</div><p class="bn" lang="bn" style="font-size:18px">${h(bn)}</p><p>${blank(s[0],w)}</p></div>`).join('')}<div class="tip"><h3>How to tell them apart</h3><p lang="bn">${h(c.tip)}</p></div>`;
+const KIND={bn:'Meanings',rev:'Meanings',syn:'Synonyms',ant:'Antonyms',gap:'Fill in the blank',conf:'Confusing words'};
+const SRC={bank:'Bank past-exam words',known:'Words I have studied',all:'All words'};
 const clock=()=>{const s=Math.max(0,Math.ceil((quiz.end-Date.now())/1000));return(s/60|0)+':'+String(s%60).padStart(2,'0')};
+const mins=s=>s<60?s+' sec':Math.round(s/60)+' min',mark2=x=>String(+x.toFixed(2));
 setInterval(()=>{if(!quiz?.mock||quiz.over)return;if(Date.now()>=quiz.end)finish();else if($('#clock'))$('#clock').textContent=clock()},1000);
 const options=(q,show)=>`<div class="opts">${q.opts.map((o,i)=>{const c=(q.p===i?'pick ':'')+(show?i===q.a?'right':q.p===i?'wrong':'':'');return`<button class="${c}" data-opt="${i}" ${show?'disabled':''} ${q.p===i?'aria-pressed="true"':''}><span class="bub">${'ABCD'[i]}</span><span>${h(o)}</span>${show&&i===q.a?'<em>Correct</em>':show&&q.p===i?'<em>Your answer</em>':''}</button>`}).join('')}</div>`;
 function vQuiz(){
   if(!quiz){
     const src=[['today','Today’s words and weak ones'],['known','All words I have studied'],['weak','My weak words'],['bank','Bank past-exam words'],['all','All '+W.length+' words'],...[...new Set(W.map(w=>w.u))].sort((a,b)=>(a[0]<b[0])-(a[0]>b[0])||a.slice(1)-b.slice(1)).map(u=>[u,unitName(u)])];
-    return`<div class="stackv"><div class="sheet stackv"><h1>Practice quiz</h1><p>Four options each, on meanings, synonyms and antonyms. You see the answer straight away, and words you miss go to your weak list.</p>
-    <div class="form"><label>Words to use<select id="qsrc">${src.map(([v,t])=>`<option value="${v}">${h(t)}</option>`).join('')}</select></label><label>Questions<select id="qn"><option>10</option><option selected>20</option><option>30</option><option>50</option></select></label><button class="go" data-do="quiz-go">Start quiz</button></div></div>
-    <div class="sheet stackv"><h2>Mock test</h2><p>50 questions in 25 minutes. Answers appear only at the end, with a second score that takes off 0.25 for each wrong answer.</p><div class="row"><button class="go" data-do="mock-bank">Bank past-exam words</button><button data-do="mock-known">Words I have studied</button><button data-do="mock-all">All words</button></div></div></div>`}
+    const opt=(id,label,o,v)=>`<label>${label}<select id="${id}">${o.map(([x,t])=>`<option value="${x}" ${x===v?'selected':''}>${h(t)}</option>`).join('')}</select></label>`;
+    const mocks=Object.keys(S.x).filter(i=>i[0]==='m'&&extra(i)).sort((a,b)=>+b.slice(2)-a.slice(2)).map(i=>[+i.slice(2),S.x[i]]),mk=m=>m.ok-m.no*m.neg,best=mocks.length?Math.max(...mocks.map(([,m])=>100*mk(m)/m.n)):0;
+    return`<div class="stackv"><div class="sheet stackv"><h1>Bank mock test</h1><p>Like the real MCQ paper: meanings, synonyms, antonyms, fill in the blanks and confusing words, against the clock. Wrong answers cost marks and blanks cost nothing, so skip what you do not know.</p>
+    <div class="form">${opt('msrc','Words to use',Object.entries(SRC),'bank')}${opt('mn','Questions',[[25,'25'],[50,'50'],[100,'100']],50)}${opt('msec','Time',[[45,'Easy, 45 sec each'],[30,'Normal, 30 sec each'],[20,'Fast, 20 sec each']],30)}${opt('mneg','Wrong answer',[[.25,'0.25 mark off'],[.5,'0.50 mark off'],[0,'No marks off']],.25)}<button class="go" data-do="mock-go">Start mock test</button></div>
+    ${mocks.length?`<h2>Your scores</h2><p class="soft">${mocks.length} test${mocks.length>1?'s':''} taken. Best: ${Math.round(best)}%.</p><table class="scores"><thead><tr><th>Date</th><th>Score</th><th>Right</th><th>Wrong</th><th>Time</th></tr></thead><tbody>${mocks.slice(0,8).map(([t,m])=>`<tr><td>${nice(iso(new Date(t)))}</td><td><b>${mark2(mk(m))}</b> of ${m.n}</td><td>${m.ok}</td><td>${m.no}</td><td>${mins(m.sec)}</td></tr>`).join('')}</tbody></table>`:''}</div>
+    <div class="ways"><div class="sheet"><h2>Confusing words</h2><p>Pairs such as affect and effect. ${C.length?`You know ${C.filter(c=>setState(c)==='m').length} of ${C.length} sets.`:''}</p><div class="row"><button class="go" data-do="sets-go" ${C.length?'':'disabled'}>Start 20 questions</button><button data-do="sets">See all sets</button></div></div>
+    <div class="sheet"><h2>Fill in the blank</h2><p>Choose the word that fits the sentence. Words you have studied come first.</p><div class="row"><button class="go" data-do="gap-go">Start 20 questions</button></div></div></div>
+    <div class="sheet stackv"><h2>Practice quiz</h2><p>You see the answer straight away, and words you miss go to your weak list.</p>
+    <div class="form"><label>Words to use<select id="qsrc">${src.map(([v,t])=>`<option value="${v}">${h(t)}</option>`).join('')}</select></label>${opt('qkind','Question type',[['','Mixed'],['bn,rev','Meanings'],['syn,ant','Synonyms and antonyms'],['gap','Fill in the blank']],'')}<label>Questions<select id="qn"><option>10</option><option selected>20</option><option>30</option><option>50</option></select></label><button class="go" data-do="quiz-go">Start quiz</button></div></div></div>`}
   const n=quiz.qs.length,ok=quiz.qs.filter(q=>q.p===q.a).length,tried=quiz.qs.filter(q=>q.p!==null).length;
   if(quiz.over){
-    const miss=quiz.qs.filter(q=>q.p!==q.a),neg=ok-(tried-ok)*.25;
-    return`<div class="stackv card"><div class="sheet stackv"><h1>${ok} of ${n} correct</h1>${quiz.mock?`<p>With 0.25 off for each wrong answer: <b>${neg}</b>. You left ${n-tried} blank.</p>`:''}<div class="row"><button class="go" data-do="quiz-end">Done</button>${weak().length?'<button data-do="quiz-weak">Quiz my weak words</button>':''}</div></div>
-    ${miss.length?`<div class="sheet stackv"><h2>Look at these again</h2>${miss.map(q=>`<div class="eg"><p>${qText(q)}</p><p>${q.p===null?'Left blank.':'You chose '+h(q.opts[q.p])+'.'} <b>Correct: ${h(q.opts[q.a])}</b></p><p class="soft">${q.type==='rev'?h(by[q.k].en):h(by[q.k].bn)}</p></div>`).join('')}</div>`:''}</div>`}
+    const miss=quiz.qs.filter(q=>q.p!==q.a),wrong=tried-ok,lost=wrong*quiz.neg,kinds=[...new Set(quiz.qs.map(q=>KIND[q.type]))].map(t=>{const l=quiz.qs.filter(q=>KIND[q.type]===t);return[t,l.filter(q=>q.p===q.a).length,l.length]});
+    return`<div class="stackv card"><div class="sheet stackv">${quiz.mock?`<div><p class="soft">Your score</p><h1><span class="score">${mark2(ok-lost)}</span> of ${n}</h1></div><dl class="facts"><div><dt>Right</dt><dd>${ok}</dd></div><div><dt>Wrong</dt><dd>${wrong}</dd></div><div><dt>Left blank</dt><dd>${n-tried}</dd></div></dl><p>${lost?`Wrong answers cost you ${mark2(lost)} mark${lost===1?'':'s'}. `:''}You used ${mins(quiz.used)} of ${mins(Math.round((quiz.end-quiz.at)/1000))}.</p>
+    <table class="scores"><thead><tr><th>Part</th><th>Right</th></tr></thead><tbody>${kinds.map(([t,a,b])=>`<tr><td>${t}</td><td>${a} of ${b}</td></tr>`).join('')}</tbody></table>`:`<h1>${ok} of ${n} correct</h1>`}<div class="row"><button class="go" data-do="quiz-end">Done</button>${quiz.src==='confusing'?C.some(c=>setState(c)==='w')?'<button data-do="sets-weak">Practise the sets I missed</button>':'':weak().length?'<button data-do="quiz-weak">Quiz my weak words</button>':''}</div></div>
+    ${miss.length?`<div class="sheet stackv"><h2>Look at these again</h2>${miss.map(q=>`<div class="eg"><p>${qText(q,true)}</p><p>${q.p===null?'Left blank.':'You chose '+h(q.opts[q.p])+'.'} <b>Correct: ${h(q.opts[q.a])}</b></p><p class="soft" lang="bn">${q.type==='conf'?h(setOf(q.c).tip):q.type==='rev'?h(by[q.k].en):h(by[q.k].bn)}</p></div>`).join('')}</div>`:''}</div>`}
   const q=quiz.qs[quiz.i],show=!quiz.mock&&q.p!==null,last=quiz.i===n-1;
   return`<div class="card stackv"><div class="row"><b>Question ${quiz.i+1} of ${n}</b><span style="flex:1"></span>${quiz.mock?`<b id="clock">${clock()}</b>`:`<span>${ok} correct</span>`}<button class="txt" data-do="${quiz.mock?'finish':'quiz-end'}">${quiz.mock?'Finish test':'Stop'}</button></div>
   <div class="bar"><i style="width:${100*(quiz.i+(show?1:0))/n}%"></i></div>
-  <div class="sheet"><h2 style="line-height:1.3">${qText(q)}</h2>${options(q,show)}
-  ${show?`<div class="stackv" style="margin-top:18px"><div class="row"><b style="font-size:20px">${h(by[q.k].w)}</b>${sayBtn(by[q.k])}</div>${body(by[q.k])}</div>`:''}</div>
+  <div class="sheet">${q.s?'<p class="soft">Choose the word that fits the sentence.</p>':''}<h2 style="line-height:1.35;text-wrap:pretty">${qText(q,show)}</h2>${options(q,show)}
+  ${show?`<div class="stackv" style="margin-top:18px">${q.type==='conf'?setBody(setOf(q.c)):`<div class="row"><b style="font-size:20px">${h(by[q.k].w)}</b>${sayBtn(by[q.k])}</div>${body(by[q.k])}`}</div>`:''}
+  ${quiz.mock?`<div class="row" style="margin-top:14px"><button data-do="flag" aria-pressed="${!!q.flag}">${q.flag?'Marked to check again':'Mark to check again'}</button></div>`:''}</div>
+  ${quiz.mock?`<div class="sheet stackv"><div class="row"><b>Answer sheet: ${tried} of ${n} answered</b><span style="flex:1"></span><button class="txt" data-do="sheet" aria-expanded="${!!quiz.sheet}">${quiz.sheet?'Hide':'Show'}</button></div>${quiz.sheet?`<div class="answers">${quiz.qs.map((x,i)=>`<button data-go="${i}" aria-label="Question ${i+1}${x.p!==null?', answered':''}${x.flag?', marked':''}"><span class="bub ${x.p!==null?'full':''} ${x.flag?'flag':''} ${i===quiz.i?'here':''}">${i+1}</span></button>`).join('')}</div>`:''}</div>`:''}
   <div class="row next">${quiz.mock?`<button data-do="prev" ${quiz.i?'':'disabled'}>Previous</button>`:'<span></span>'}${quiz.mock||show?`<button class="go" data-do="${last?'finish':'next'}">${last?quiz.mock?'Finish test':'See result':quiz.mock&&q.p===null?'Skip':'Next question'}</button>`:''}</div></div>`;
 }
 
@@ -536,16 +608,19 @@ const row=k=>{const w=by[k],o=open===k;return`<li><button data-open="${h(k)}" ar
 function vWeak(){
   const l=weak();
   return`<div class="sheet stackv"><h1>${l.length?l.length+' weak word'+(l.length>1?'s':''):'No weak words yet'}</h1><p>${l.length?'Words you forgot or got wrong, worst first. A word leaves this list after you get it right twice in a row.':'Words you forget in reviews or get wrong in a quiz collect here by themselves.'}</p>${l.length?`<div class="row"><button class="go" data-do="weak">Practise with cards</button><button data-do="quiz-weak">Quiz me on these</button></div><ul class="list" id="wlist">${l.map(row).join('')}</ul>`:''}</div>`}
+function vConfusing(){
+  return`<div class="sheet stackv"><h1>Confusing words</h1><p>${C.length} sets of words that look or sound alike. You know a set after two right answers in a row.</p><div class="row"><button class="go" data-do="sets-go">Start 20 questions</button>${C.some(c=>setState(c)==='w')?'<button data-do="sets-weak">Practise the sets I missed</button>':''}</div>
+  <ul class="list">${C.map(c=>{const id=setId(c),o=open===id;return`<li><button data-set="${id}" aria-expanded="${o}"><span class="dot ${setState(c)}"></span><b>${c.w.map(w=>h(w[0])).join(', ')}</b><span class="m" lang="bn">${c.w.map(w=>h(w[2].split(/[,;]/)[0])).join(', ')}</span></button>${o?`<div class="detail stackv">${setBody(c)}</div>`:''}</li>`}).join('')}</ul></div>`}
 function found(){
   const q=filt.q.trim().toLowerCase();
-  return W.filter(w=>(!filt.unit||w.u===filt.unit||w.also===filt.unit)&&(!filt.exam||(filt.exam==='bank'?w.bank:filt.exam==='bcs'?w.ex.some(x=>/bcs/i.test(x)):filt.exam==='any'?w.ex.length:w.note))&&(!filt.state||(filt.state==='n'?!rec(key(w)):status(key(w))===filt.state))&&
+  return W.filter(w=>(!filt.unit||w.u===filt.unit||w.also===filt.unit)&&(!filt.exam||(filt.exam==='bank'?w.bank:filt.exam==='bcs'?w.ex.some(x=>/bcs/i.test(x)):filt.exam==='any'?w.ex.length:filt.exam==='tip'?w.tip||extra('n-'+slug(key(w)))?.s:w.note))&&(!filt.state||(filt.state==='n'?!rec(key(w)):status(key(w))===filt.state))&&
     (!q||(w.w+' '+w.bn+' '+w.en+' '+w.syn.join(' ')+' '+w.ant.join(' ')+' '+w.ex.join(' ')).toLowerCase().includes(q))).sort((a,b)=>q?b.w.toLowerCase().startsWith(q)-a.w.toLowerCase().startsWith(q):0);
 }
 function words(){const l=found();$('#count').textContent=l.length+' word'+(l.length===1?'':'s');$('#list').innerHTML=l.slice(0,shown).map(w=>row(key(w))).join('');$('#more').hidden=l.length<=shown}
 function vWords(){
   const sel=(id,label,o)=>`<label>${label}<select id="${id}">${o.map(([v,t])=>`<option value="${v}" ${filt[id.slice(1)]===v?'selected':''}>${t}</option>`).join('')}</select></label>`;
   const us=[...new Set(W.map(w=>w.u))].sort((a,b)=>(a[0]<b[0])-(a[0]>b[0])||a.slice(1)-b.slice(1));
-  return`<div class="sheet stackv"><h1>All words</h1><div class="form"><label>Search<input type="search" id="fq" placeholder="Word, meaning or exam" value="${h(filt.q)}"></label>${sel('funit','Unit',[['','All units'],...us.map(u=>[u,unitName(u)])])}${sel('fexam','Exam',[['','Any'],['bank','Bank exams'],['bcs','BCS'],['any','Any past exam'],['note','Has a correction note']])}${sel('fstate','Progress',[['','Any'],['n','Not started'],['l','Learning'],['m','Mastered'],['w','Weak']])}</div><p id="count" class="soft"></p><ul class="list" id="list"></ul><div><button id="more" data-do="more">Show more</button></div></div>`}
+  return`<div class="sheet stackv"><h1>All words</h1><div class="form"><label>Search<input type="search" id="fq" placeholder="Word, meaning or exam" value="${h(filt.q)}"></label>${sel('funit','Unit',[['','All units'],...us.map(u=>[u,unitName(u)])])}${sel('fexam','Exam',[['','Any'],['bank','Bank exams'],['bcs','BCS'],['any','Any past exam'],['tip','Has a memory trick'],['note','Has a correction note']])}${sel('fstate','Progress',[['','Any'],['n','Not started'],['l','Learning'],['m','Mastered'],['w','Weak']])}</div><p id="count" class="soft"></p><ul class="list" id="list"></ul><div><button id="more" data-do="more">Show more</button></div></div>`}
 const mark=t=>{const d=day(t);return d.done?'full':active(t)?'some':''};
 let picked='';
 function dayNote(t){
@@ -602,27 +677,32 @@ function vCheckin(){
 }
 
 /* ---------- drawing and events ---------- */
-const tab=()=>['today','quiz','weak','words','progress'].includes(location.hash.slice(1))?location.hash.slice(1):'today';
+const tab=()=>['today','quiz','weak','words','progress','confusing'].includes(location.hash.slice(1))?location.hash.slice(1):'today';
 function draw(){
-  const t=tab();document.querySelectorAll('#nav a').forEach(a=>a.hash==='#'+t&&!study?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  view.innerHTML=study?vStudy():{today:party&&party===today()?vCheckin:vToday,quiz:vQuiz,weak:vWeak,words:vWords,progress:vProgress}[t]();
-  if(!study&&t==='words')words();
+  const t=tab();document.querySelectorAll('#nav a').forEach(a=>a.hash==='#'+(t==='confusing'?'quiz':t)&&!study?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  view.innerHTML=study?vStudy():{today:party&&party===today()?vCheckin:vToday,quiz:vQuiz,weak:vWeak,words:vWords,progress:vProgress,confusing:vConfusing}[t]();
+  try{quiz?.mock&&!quiz.over?sessionStorage.setItem(LS+'mock',JSON.stringify(quiz)):sessionStorage.removeItem(LS+'mock')}catch(e){}
+  if(!study&&t==='words')words();if(editing&&!$('#tform'))editing='';
 }
 function refresh(){ // new data arrived: redraw, but never under a card, a question or a field being typed in
   if(!W.length||study||tab()==='quiz'||tab()==='today'&&party===today())return;
   if($('#ghkey')?.value||$('#ptext')?.value||$('#ghform')?.contains(document.activeElement))return;
-  if($('#reset')?.dataset.ask)return;
+  if($('#reset')?.dataset.ask||editing)return;
   if(tab()==='words'&&$('#list'))words();else{const o=$('#github details')?.open;draw();if(o&&$('#github details'))$('#github details').open=true}
 }
+const redraw=()=>{const y=scrollY;draw();scrollTo(0,y)};
 const need=()=>{if(!S.main){location.hash='today';return false}return true};
 const act={
   start(){if(!S.ready)return;S.main={start:today(),epoch:(S.main?.epoch||0)+1};put('main',S.main);draw()},
   new(){startStudy('new')},due(){startStudy('due')},weak(){startStudy('weak')},flip(){study.back=true;draw();},undo,
   end(){study=null;if(dirty)sync();if(location.hash==='#today'||!location.hash)draw();else location.hash='today'},
   'quiz-today'(){if(need())startQuiz('today',QUIZ_GOAL)},'quiz-weak'(){if(need())startQuiz('weak',20)},
-  'quiz-go'(){if(need()&&!startQuiz($('#qsrc').value,+$('#qn').value))note('There are no words in that group yet. Study some first, or choose another group.')},
-  'mock-bank'(){if(need())startQuiz('bank',50,true)},'mock-all'(){if(need())startQuiz('all',50,true)},
-  'mock-known'(){if(need()&&!startQuiz('known',50,true))note('You have not studied any words yet.')},
+  'quiz-go'(){if(need()&&!startQuiz($('#qsrc').value,+$('#qn').value,null,$('#qkind').value?$('#qkind').value.split(','):KINDS))note('There are no words in that group yet. Study some first, or choose another group.')},
+  'mock-go'(){if(need()&&!startQuiz($('#msrc').value,+$('#mn').value,{sec:+$('#msec').value,neg:+$('#mneg').value}))note('You have not studied any words yet.')},
+  'mock-all'(){if(need())startQuiz('all',50,{sec:30,neg:.25})},
+  'gap-go'(){if(!need())return;const g=pool('known').filter(k=>by[k].gap).length;startQuiz(g>=10?'known':'bank',20,null,['gap'])},
+  sets(){location.hash='confusing'},'sets-go'(){if(need())startSets(20)},'sets-weak'(){if(need())startSets(20,true)},
+  flag(){const q=quiz.qs[quiz.i];q.flag=!q.flag;draw()},sheet(){quiz.sheet=!quiz.sheet;draw()},
   'quiz-end'(){quiz=null;if(dirty)sync();if(tab()==='today')draw();else location.hash='today'},
   next(){quiz.i++;draw();scrollTo(0,0)},prev(){quiz.i--;draw()},finish,
   more(){shown+=60;words()},
@@ -638,6 +718,10 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const d=b.dataset;
   if(d.say){say(d.say);return}
   if(!$('#msg').textContent.startsWith('Not saved'))note();
+  if(b.form&&b.type==='submit')return; // forms are handled on submit
+  if('trick'in d){editing=d.trick;redraw();if(editing)$('#ttext').focus();return}
+  if(d.go){quiz.i=+d.go;draw();scrollTo(0,0);return}
+  if(d.set){open=open===d.set?'':d.set;redraw();$(`[data-set="${d.set}"]`).focus({preventScroll:true});return}
   if(d.do)act[d.do]();else if(d.rate)rate(+d.rate);else if(d.opt)answer(+d.opt);
   else if(d.day){picked=d.day;const y=scrollY,c=b.closest('.cal')?'.cal':'.bars';draw();scrollTo(0,y);$(c+` [data-day="${picked}"]`).focus({preventScroll:true})}
   else if(d.open){open=open===d.open?'':d.open;const l=b.closest('ul');l.innerHTML=[...l.querySelectorAll('[data-open]')].map(x=>row(x.dataset.open)).join('');l.querySelector(`[data-open="${d.open}"]`).focus({preventScroll:true})}
@@ -647,26 +731,29 @@ document.addEventListener('input',e=>{const i=e.target.id;if(/^f(q|unit|exam|sta
 document.addEventListener('keydown',e=>{
   if(e.target.matches('input,select,textarea')||e.ctrlKey||e.metaKey||e.altKey)return;
   if(study&&study.q.length){if(!study.back&&e.key===' '&&!e.target.closest('button')){e.preventDefault();act.flip()}else if(study.back&&'123'.includes(e.key)){rate(e.key-1)}}
-  else if(quiz&&!quiz.over&&tab()==='quiz'&&/^[a-d1-4]$/i.test(e.key)){const i='abcd1234'.indexOf(e.key.toLowerCase())%4;if(quiz.mock||quiz.qs[quiz.i].p===null)answer(i)}
+  else if(quiz&&!quiz.over&&tab()==='quiz'&&/^[a-d1-4]$/i.test(e.key)){const i='abcd1234'.indexOf(e.key.toLowerCase())%4;if(i<quiz.qs[quiz.i].opts.length&&(quiz.mock||quiz.qs[quiz.i].p===null))answer(i)}
 });
-addEventListener('hashchange',()=>{study=null;if(tab()!=='quiz'&&quiz?.over)quiz=null;draw();scrollTo(0,0)});
+addEventListener('hashchange',()=>{study=null;editing='';if(tab()!=='quiz'&&quiz?.over)quiz=null;draw();scrollTo(0,0)});
 document.querySelector('#nav').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&study&&a.hash===(location.hash||'#today')){study=null;draw()}});
 addEventListener('claude:export',e=>{if($('#list'))e.detail.setRows('#list',found().map(w=>({Word:w.w,Bangla:w.bn,English:w.en,Synonyms:w.syn.map(bare).join(', '),Antonyms:w.ant.map(bare).join(', '),Example:w.eg,Exams:w.ex.join('; '),Unit:unitName(w.u),Progress:{'':'Not started',l:'Learning',m:'Mastered',w:'Weak'}[status(key(w))]})))});
 document.addEventListener('change',async e=>{
   if(e.target.id!=='pfile'||!e.target.files[0])return;
   bringIn(await e.target.files[0].text());
 });
-document.addEventListener('submit',e=>{if(e.target.id==='ghform'){e.preventDefault();ghConnect()}});
+document.addEventListener('submit',e=>{if(e.target.id==='ghform'){e.preventDefault();ghConnect()}
+  if(e.target.id==='tform'){e.preventDefault();const k=e.target.dataset.k,s=$('#ttext').value.trim(),id='n-'+slug(k);if(s||S.x[id])saveExtra(id,{s});editing='';redraw()}});
 let last=today();setInterval(()=>{if(today()!==last){last=today();refresh()}},30000);
 
 async function boot(kept){
   try{W=await(await fetch('words.json')).json()}catch(e){view.innerHTML='<div class="sheet"><h1>The words did not load</h1><p>Check your internet connection, then open the page again.</p></div>';return}
   W.forEach(w=>by[key(w)]=w);
+  try{C=await(await fetch('confusing.json')).json()}catch(e){}
+  try{const m=JSON.parse(sessionStorage.getItem(LS+'mock'));if(m&&!kept?.quiz&&Date.now()<m.end+36e5&&(C.length||!m.qs.some(q=>q.c)))quiz=m}catch(e){}
   window.claude?.hot?.snapshot?.(()=>({study,quiz,filt}));
   if(kept?.quiz)quiz=kept.quiz;if(kept?.filt)filt=kept.filt;
-  draw();await connect();
+  draw();await connect();if(quiz?.mock&&!quiz.over&&tab()!=='quiz')note('Your mock test is still running. Open Quiz to go on.');
 }
-window.wordSheet={gh,sync,copy,merge,ask,graph,S,get W(){return W},quota,due,weak,day,status,longest}; // for tests
+window.wordSheet={get quiz(){return quiz},get C(){return C},gh,sync,copy,merge,ask,graph,S,get W(){return W},quota,due,weak,day,status,longest}; // for tests
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
 }
 </script>
