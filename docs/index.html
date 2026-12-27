@@ -46,6 +46,9 @@ input[type=search],select{background:var(--paper);border:1.5px solid var(--line)
 .days .some{background:linear-gradient(0deg,color-mix(in srgb,var(--lead) 45%,transparent) 50%,transparent 50%)}
 .days .now{outline:3px solid var(--pen);outline-offset:3px}
 .days .mock{border-style:dashed}
+.days button.bub{position:relative;min-height:0;padding:0;background-color:var(--paper)}.days button.bub:hover{background-color:var(--bg)}
+.days button.bub::after{content:"+";position:absolute;top:-5px;right:-5px;width:22px;height:22px;border-radius:50%;background:var(--pen);color:var(--onpen);display:grid;place-items:center;font-size:17px;line-height:1}
+.catch{margin-top:20px;display:grid;gap:10px;justify-items:start}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0}
 .facts dt{font-size:14px;color:var(--soft)}.facts dd{margin:0;font:700 30px/1.1 "Anek Bangla",sans-serif}
 /* card */
@@ -188,6 +191,17 @@ function quota(){ // spreads whatever is left over the learning days left, so a 
   const goal=Math.ceil(left/days),done=recs().filter(([,r])=>r.f===t).length;
   return{goal,done:Math.min(done,goal),left:Math.max(0,goal-done)};
 }
+/* missed days: a word learned late gets the missed date as its first day (f), so that day fills up,
+   today's share gets smaller, and the streak and the daily work stay as they really were */
+const SHARE=()=>Math.ceil(W.length/LEARN_DAYS);
+const learntOn=t=>recs().filter(([,r])=>r.f===t).length;
+const owed=t=>{ // new words still to learn for a past day that was missed or left unfinished
+  if(!S.main||t<S.main.start||t>=today()||gap(S.main.start,t)>=LEARN_DAYS||day(t).done)return 0;
+  return Math.max(0,Math.min(SHARE()-learntOn(t),W.length-recs().length));
+};
+const caughtUp=t=>S.main&&t>=S.main.start&&t<today()&&!day(t).done&&day(t).n<SHARE()&&learntOn(t)>=SHARE();
+const missed=()=>S.main?Array.from({length:LEARN_DAYS},(_,i)=>plus(S.main.start,i)).filter(owed):[];
+const dayNo=t=>gap(S.main.start,t)+1;
 const fresh=n=>W.map(key).filter(k=>!rec(k)).slice(0,n);
 function streak(){let n=0,t=today();const on=x=>{const d=day(x);return d.n+d.r+d.q>0};if(!on(t))t=plus(t,-1);while(on(t)){n++;t=plus(t,-1)}return n}
 
@@ -445,15 +459,15 @@ function body(w){
 }
 
 /* ---------- flashcards ---------- */
-function startStudy(kind){
-  const list=kind==='new'?fresh(quota().left||10):kind==='weak'?weak():due();
+function startStudy(kind,date){ // date: the missed day that kind 'late' makes up for
+  const list=kind==='late'?fresh(owed(date)):kind==='new'?fresh(quota().left||10):kind==='weak'?weak():due();
   if(!list.length)return;
-  study={kind,q:list,total:list.length,done:0,back:false,undo:null};quiz=null;draw();scrollTo(0,0);
+  study={kind,date,q:list,total:list.length,done:0,back:false,undo:null};quiz=null;draw();scrollTo(0,0);
 }
 function rate(g){ // 0 forgot, 1 hard, 2 easy
-  const k=study.q.shift(),t=today(),old=rec(k),r=old?{...old}:{b:0,f:t,m:0,c:0,l:''},d0={...day()};
+  const k=study.q.shift(),t=today(),old=rec(k),r=old?{...old}:{b:0,f:study.date||t,m:0,c:0,l:''},d0={...day()};
   const sameDay=r.l===t,lapsed=r.lf===t;
-  if(g===0){r.b=0;r.m+=old||study.kind!=='new'?1:0;r.c=0;r.lf=t;r.d=t}
+  if(g===0){r.b=0;r.m+=old||study.kind!=='new'&&study.kind!=='late'?1:0;r.c=0;r.lf=t;r.d=t}
   else{
     if(g===2){r.b=!old?2:lapsed?1:sameDay?Math.max(1,r.b):Math.min(5,r.b+1);if(!sameDay||!old)r.c++}
     else r.b=Math.max(1,old&&!lapsed?Math.min(r.b,2):1);
@@ -472,7 +486,8 @@ function undo(){
   S.d[today()]={...u.d0,e:S.main.epoch};flushDay();draw();
 }
 function vStudy(){
-  const s=study,name={new:'New words',due:'Reviews',weak:'Weak words'}[s.kind];
+  const s=study,name={new:'New words',due:'Reviews',weak:'Weak words',late:s.date&&'Day '+dayNo(s.date)}[s.kind];
+  if(!s.q.length&&s.kind==='late'){const nx=missed()[0];return`<div class="sheet card stackv"><h1>${name} is caught up</h1><p>You learned ${s.total} word${s.total>1?'s':''} for ${nice(s.date,{weekday:'long',day:'numeric',month:'long'})}. ${nx?'Next is day '+dayNo(nx)+', with '+owed(nx)+' words.':'You have no missed days left.'}</p><div class="row"><button class="go" data-do="quiz-late">Quiz me on ${s.total>1?'these words':'this word'}</button>${nx?`<button data-late="${nx}">Learn day ${dayNo(nx)}</button>`:''}${s.undo?'<button data-do="undo">Undo last answer</button>':''}<button data-do="end">Back to today</button></div></div>`}
   if(!s.q.length)return`<div class="sheet card stackv"><h1>${name} done</h1><p>You went through ${s.total} word${s.total>1?'s':''}. ${s.kind==='new'?'Take the quiz now, while they are fresh.':'The ones you found hard will come back sooner.'}</p><div class="row"><button class="go" data-do="${s.kind==='new'?'quiz-today':'end'}">${s.kind==='new'?'Take today’s quiz':'Back to today'}</button>${s.undo?'<button data-do="undo">Undo last answer</button>':''}${s.kind==='new'?'<button data-do="end">Back to today</button>':''}</div></div>`;
   const w=by[s.q[0]],nw=!rec(s.q[0]),L=nw?['Didn’t know','Not sure','Knew it']:['Forgot','Hard','Easy'];
   return`<div class="card stackv"><div class="row"><b>${name}: ${s.done} of ${s.total}</b><span style="flex:1"></span>${s.undo?'<button class="txt" data-do="undo">Undo</button>':''}<button class="txt" data-do="end">Stop here</button></div>
@@ -520,6 +535,7 @@ function startSets(n,only){
 function pool(src){
   const all=W.map(key),known=all.filter(rec);
   if(src==='today'){const t=today(),a=all.filter(k=>rec(k)?.f===t),b=shuffle(weak().filter(k=>!a.includes(k))),c=shuffle(known.filter(k=>!a.includes(k)&&!b.includes(k)));return[...shuffle(a),...b,...c]}
+  if(src.startsWith('day:'))return shuffle(all.filter(k=>rec(k)?.f===src.slice(4)));
   if(src==='known')return shuffle(known);if(src==='weak')return shuffle(weak());
   if(src==='bank')return shuffle(W.filter(w=>w.bank).map(key));if(src==='all')return shuffle(all);
   return shuffle(W.filter(w=>w.u===src||w.also===src).map(key));
@@ -600,10 +616,18 @@ function vToday(){
   const all=steps.every(s=>s[0]),nextI=steps.findIndex(s=>!s[0]&&s[4]);
   return`<div class="stackv"><div class="sheet today"><div><h1>${p>PLAN_DAYS?'Plan finished':'Day '+p}</h1><p class="soft">${all?'Everything is done for today. Come back tomorrow.':p>PLAN_DAYS?'Keep your reviews going until the exam.':p>LEARN_DAYS?'Final days: fix weak words and take mock tests.':'Do these three in order.'}</p>${d.done?`<p style="margin-top:12px"><button data-do="checkin">See today’s check-in</button></p>`:''}
   <ul class="steps">${steps.map((s,i)=>`<li><span class="bub ${s[0]?'full':''}">${i+1}</span><span><b>${s[1]}</b><br><span class="soft">${s[2]}</span></span>${s[4]?`<button class="${i===nextI?'go':''}" data-do="${s[3]}">${s[4]}</button>`:''}</li>`).join('')}</ul></div>
-  <div class="grid"><h2>${p>PLAN_DAYS?'Your 30 days':PLAN_DAYS-p===0?'Last day':PLAN_DAYS-p+' days left'}</h2>${bubbles()}</div></div>
+  <div class="grid"><h2>${p>PLAN_DAYS?'Your 30 days':PLAN_DAYS-p===0?'Last day':PLAN_DAYS-p+' days left'}</h2>${bubbles()}${catchUp()}</div></div>
   <div class="sheet"><dl class="facts"><div><dt>Days in a row</dt><dd>${streak()}</dd></div><div><dt>Words started</dt><dd>${learnt}</dd></div><div><dt>Weak words</dt><dd>${wk.length}</dd></div></dl></div></div>`;
 }
-function bubbles(){const p=planDay();return`<div class="days">${Array.from({length:PLAN_DAYS},(_,i)=>{const d=S.main?day(plus(S.main.start,i)):{},some=d.n+d.r+d.q>0,n=i+1;return`<span class="bub ${d.done?'full':some?'some':''} ${n===p?'now':''} ${n>LEARN_DAYS?'mock':''}" title="Day ${n}${d.done?': done':some?': partly done':''}">${n}</span>`}).join('')}</div>`}
+function bubbles(){const p=planDay();return`<div class="days">${Array.from({length:PLAN_DAYS},(_,i)=>{
+  const t=S.main&&plus(S.main.start,i),n=i+1,m=t?mark(t):'',left=t?owed(t):0,cls=`bub ${m} ${n===p?'now':''} ${n>LEARN_DAYS?'mock':''}`;
+  if(left)return`<button class="${cls}" data-late="${t}" title="Day ${n}: ${left} words to catch up" aria-label="Day ${n}, ${m?'partly done':'missed'}. Learn its ${left} words">${n}</button>`;
+  return`<span class="${cls}" title="Day ${n}${t&&caughtUp(t)?': caught up later':m==='full'?': done':m?': partly done':''}">${n}</span>`}).join('')}</div>`}
+function catchUp(){
+  const l=missed();if(!l.length)return'';
+  const n=Math.min(l.reduce((a,t)=>a+owed(t),0),W.length-recs().length),ds=l.map(dayNo),names=ds.length>1?'days '+(ds.length>6?ds.slice(0,5).join(', ')+' and '+(ds.length-5)+' more':ds.slice(0,-1).join(', ')+' and '+ds.at(-1)):'day '+ds[0];
+  return`<div class="catch"><p><b>Catch up on ${names}</b><br><span class="soft">${n} word${n===1?'':'s'} to learn. Tap a day with a plus to learn it now.${planDay()<PLAN_DAYS?' Words you leave are spread over the days ahead.':''}</span></p><button data-late="${l[0]}">Learn day ${ds[0]}</button></div>`;
+}
 const row=k=>{const w=by[k],o=open===k;return`<li><button data-open="${h(k)}" aria-expanded="${o}"><span class="dot ${status(k)}"></span><b>${h(w.w)}</b><span class="m" lang="bn">${h(w.bn)}</span></button>${o?`<div class="detail stackv"><div>${sayBtn(w)}</div>${body(w)}</div>`:''}</li>`};
 function vWeak(){
   const l=weak();
@@ -621,19 +645,20 @@ function vWords(){
   const sel=(id,label,o)=>`<label>${label}<select id="${id}">${o.map(([v,t])=>`<option value="${v}" ${filt[id.slice(1)]===v?'selected':''}>${t}</option>`).join('')}</select></label>`;
   const us=[...new Set(W.map(w=>w.u))].sort((a,b)=>(a[0]<b[0])-(a[0]>b[0])||a.slice(1)-b.slice(1));
   return`<div class="sheet stackv"><h1>All words</h1><div class="form"><label>Search<input type="search" id="fq" placeholder="Word, meaning or exam" value="${h(filt.q)}"></label>${sel('funit','Unit',[['','All units'],...us.map(u=>[u,unitName(u)])])}${sel('fexam','Exam',[['','Any'],['bank','Bank exams'],['bcs','BCS'],['any','Any past exam'],['tip','Has a memory trick'],['note','Has a correction note']])}${sel('fstate','Progress',[['','Any'],['n','Not started'],['l','Learning'],['m','Mastered'],['w','Weak']])}</div><p id="count" class="soft"></p><ul class="list" id="list"></ul><div><button id="more" data-do="more">Show more</button></div></div>`}
-const mark=t=>{const d=day(t);return d.done?'full':active(t)?'some':''};
+const mark=t=>{const d=day(t);return d.done||caughtUp(t)?'full':active(t)||t<today()&&learntOn(t)?'some':''};
 let picked='';
 function dayNote(t){
   const d=day(t),n=gap(S.main.start,t)+1,some=(v,a,b=a+'s')=>v+' '+(v===1?a:b);
   const what=[d.n&&some(d.n,'new word'),d.r&&some(d.r,'review'),d.q&&some(d.q,'quiz question')+' ('+d.ok+' right)'].filter(Boolean).join(', ')+(active(t)?'.':'');
-  return`<b>${nice(t,{weekday:'long',day:'numeric',month:'long'})}, day ${n}</b><br>${what||(t>today()?n>LEARN_DAYS?'Planned for weak words and mock tests.':'Still to come.':t===today()?'Nothing yet today.':'No study on this day.')}${what?d.done?' Checked in.':t===today()?' Finish all three parts to check in.':' Partly done.':''}`;
+  const left=owed(t),made=caughtUp(t);
+  return`<b>${nice(t,{weekday:'long',day:'numeric',month:'long'})}, day ${n}</b><br>${what||(t>today()?n>LEARN_DAYS?'Planned for weak words and mock tests.':'Still to come.':t===today()?'Nothing yet today.':'No study on this day.')}${what?d.done?' Checked in.':t===today()?' Finish all three parts to check in.':made?'':' Partly done.':''}${made?' You caught up on its words later.':left?` ${left} word${left===1?'':'s'} left to learn.<br><button style="margin-top:10px" data-late="${t}">Learn day ${n}</button>`:''}`;
 }
 function calendar(){
   const s=S.main.start,t=today(),end=plus(s,PLAN_DAYS-1),names=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],pad=parse(s).getDay();
   let o=names.map(x=>`<b>${x}</b>`).join('')+'<i></i>'.repeat(pad);
   for(let x=s;x<=end;x=plus(x,1)){
-    const n=gap(s,x)+1,m=mark(x),link=m&&x!==s&&parse(x).getDay()&&active(plus(x,-1));
-    o+=`<button data-day="${x}" class="${link?'link':''}" aria-pressed="${picked===x}" aria-label="${nice(x)}, day ${n}${m==='full'?', checked in':m?', partly done':x<t?', missed':''}"><span class="bub ${m||(x<t?'miss':'')} ${x===t?'now':''} ${n>LEARN_DAYS&&!m?'mock':''}">${parse(x).getDate()}</span></button>`;
+    const n=gap(s,x)+1,m=mark(x),link=active(x)&&x!==s&&parse(x).getDay()&&active(plus(x,-1));
+    o+=`<button data-day="${x}" class="${link?'link':''}" aria-pressed="${picked===x}" aria-label="${nice(x)}, day ${n}${caughtUp(x)?', caught up later':m==='full'?', checked in':m?', partly done':x<t?', missed':''}"><span class="bub ${m||(x<t?'miss':'')} ${x===t?'now':''} ${n>LEARN_DAYS&&!m?'mock':''}">${parse(x).getDate()}</span></button>`;
   }
   return`<div class="cal">${o}</div>`;
 }
@@ -659,7 +684,7 @@ function vProgress(){
   <p>${!S.main?'Start day 1 on the Today page, and this page fills up as you study.':n>=total?'You have started every word. Now turn the weak ones into mastered ones.':(when?`You learn about ${Math.round(pace)} new words a day. At this speed you finish on ${nice(when)}. `:'')+`${g-n} more word${g-n===1?'':'s'} to your ${g}-word stamp.`}</p></div></div></div>
   ${local&&!(gh.token&&gh.state!=='bad')?save:''}
   ${S.main?`<div class="sheet stackv"><dl class="facts four"><div><dt>Days in a row</dt><dd>${streak()}</dd></div><div><dt>Longest run</dt><dd>${longest()}</dd></div><div><dt>Days left</dt><dd>${Math.max(0,PLAN_DAYS-p)}</dd></div><div><dt>Quiz answers right</dt><dd>${q?Math.round(100*ok/q)+'%':'None yet'}</dd></div></dl></div>
-  <div class="sheet two"><div class="stackv"><h2>Check-ins</h2>${calendar()}<p class="soft">Full means you finished the day, half means part of it.</p></div><div><h2 style="margin-bottom:8px">Daily work</h2>${bars()}<p class="daynote" aria-live="polite">${dayNote(picked)}</p></div></div>
+  <div class="sheet two"><div class="stackv"><h2>Check-ins</h2>${calendar()}<p class="soft">Full means you finished the day or caught up later, half means part of it.</p></div><div><h2 style="margin-bottom:8px">Daily work</h2>${bars()}<p class="daynote" aria-live="polite">${dayNote(picked)}</p></div></div>
   <div class="sheet stackv"><h2>Stamps</h2>${stamps()}</div>`:''}
   <div class="sheet stackv"><h2>Units</h2><p class="soft">Solid is mastered, half tone is started. Choose a unit to see its words.</p><div class="units">${us.map(u=>{const l=W.filter(w=>w.u===u).map(w=>status(key(w))),f=x=>100*l.filter(x).length/l.length,wk=l.filter(x=>x==='w').length;return`<button data-unit="${u}"><span class="fill" style="--m:${f(x=>x==='m')}%;--s:${f(x=>x)}%"><i>${u.slice(1)}</i></span><b>${u[0]==='U'?'Unit':'Lesson'} ${u.slice(1)}</b><span>${l.filter(x=>x).length} of ${l.length}</span>${wk?`<em>${wk} weak</em>`:''}</button>`}).join('')}</div></div>
   ${local&&!(gh.token&&gh.state!=='bad')?'':save}
@@ -697,6 +722,7 @@ const act={
   new(){startStudy('new')},due(){startStudy('due')},weak(){startStudy('weak')},flip(){study.back=true;draw();},undo,
   end(){study=null;if(dirty)sync();if(location.hash==='#today'||!location.hash)draw();else location.hash='today'},
   'quiz-today'(){if(need())startQuiz('today',QUIZ_GOAL)},'quiz-weak'(){if(need())startQuiz('weak',20)},
+  'quiz-late'(){if(need())startQuiz('day:'+study.date,QUIZ_GOAL)},
   'quiz-go'(){if(need()&&!startQuiz($('#qsrc').value,+$('#qn').value,null,$('#qkind').value?$('#qkind').value.split(','):KINDS))note('There are no words in that group yet. Study some first, or choose another group.')},
   'mock-go'(){if(need()&&!startQuiz($('#msrc').value,+$('#mn').value,{sec:+$('#msec').value,neg:+$('#mneg').value}))note('You have not studied any words yet.')},
   'mock-all'(){if(need())startQuiz('all',50,{sec:30,neg:.25})},
@@ -723,6 +749,7 @@ document.addEventListener('click',e=>{
   if(d.go){quiz.i=+d.go;draw();scrollTo(0,0);return}
   if(d.set){open=open===d.set?'':d.set;redraw();$(`[data-set="${d.set}"]`).focus({preventScroll:true});return}
   if(d.do)act[d.do]();else if(d.rate)rate(+d.rate);else if(d.opt)answer(+d.opt);
+  else if(d.late)startStudy('late',d.late);
   else if(d.day){picked=d.day;const y=scrollY,c=b.closest('.cal')?'.cal':'.bars';draw();scrollTo(0,y);$(c+` [data-day="${picked}"]`).focus({preventScroll:true})}
   else if(d.open){open=open===d.open?'':d.open;const l=b.closest('ul');l.innerHTML=[...l.querySelectorAll('[data-open]')].map(x=>row(x.dataset.open)).join('');l.querySelector(`[data-open="${d.open}"]`).focus({preventScroll:true})}
   else if(d.unit){filt={q:'',unit:d.unit,exam:'',state:''};shown=60;location.hash='words'}
@@ -753,7 +780,7 @@ async function boot(kept){
   if(kept?.quiz)quiz=kept.quiz;if(kept?.filt)filt=kept.filt;
   draw();await connect();if(quiz?.mock&&!quiz.over&&tab()!=='quiz')note('Your mock test is still running. Open Quiz to go on.');
 }
-window.wordSheet={get quiz(){return quiz},get C(){return C},gh,sync,copy,merge,ask,graph,S,get W(){return W},quota,due,weak,day,status,longest}; // for tests
+window.wordSheet={get quiz(){return quiz},get C(){return C},gh,sync,copy,merge,ask,graph,S,get W(){return W},quota,due,weak,day,status,longest,owed,missed,caughtUp}; // for tests
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
 }
 </script>
