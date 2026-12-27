@@ -9,6 +9,10 @@ A vocabulary trainer for bank recruitment exams: 589 words with Bangla meanings,
 
 To put it online: Settings, Pages, "Deploy from a branch", choose this branch and the `/docs` folder.
 
+## Missed days
+
+A past learning day that was missed or left unfinished shows a plus on the Today page. Tapping it teaches that day's share of new words (24) and fills the day in. Words learned this way keep the missed date as their first day (`f`), so they do not count towards today's new words. The "days in a row" count is not repaired.
+
 ## Saving progress in GitHub
 
 The Progress page can keep `progress.json` in a private repository of your own, so every device shares the same progress.
