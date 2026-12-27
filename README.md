@@ -13,6 +13,10 @@ To put it online: Settings, Pages, "Deploy from a branch", choose this branch an
 
 A past learning day that was missed or left unfinished shows a plus on the Today page. Tapping it teaches that day's share of new words (24) and fills the day in. Words learned this way keep the missed date as their first day (`f`), so they do not count towards today's new words. The "days in a row" count is not repaired.
 
+## Learning a day again
+
+Tap a filled day on the Today page, press "Choose a day" there, or use the button under the calendar on the Progress page. The `#again` page lists the words whose first day (`f`) is that date, and offers the same cards and a quiz on them. Each card answer counts as a review today and moves the word's next review; the first day never changes.
+
 ## Saving progress in GitHub
 
 The Progress page can keep `progress.json` in a private repository of your own, so every device shares the same progress.
