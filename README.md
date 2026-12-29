@@ -11,7 +11,7 @@ To put it online: Settings, Pages, "Deploy from a branch", choose this branch an
 
 ## Missed days
 
-A past learning day that was missed or left unfinished shows a plus on the Today page. Tapping it teaches that day's share of new words (24) and fills the day in. Words learned this way keep the missed date as their first day (`f`), so they do not count towards today's new words. The "days in a row" count is not repaired.
+A past learning day that was missed or left unfinished shows a plus on the Today page. Tapping it teaches that day's share of new words (24, or fewer if you were ahead) and fills the day in. A past day is full once all its own words are learned, even if its quiz was skipped or the day was also used to catch up on other days. Words learned this way keep the missed date as their first day (`f`), so they do not count towards today's new words. The "days in a row" count is not repaired.
 
 ## Learning a day again
 
