@@ -197,11 +197,13 @@ function quota(){ // spreads whatever is left over the learning days left, so a 
    today's share gets smaller, and the streak and the daily work stay as they really were */
 const SHARE=()=>Math.ceil(W.length/LEARN_DAYS);
 const learntOn=t=>recs().filter(([,r])=>r.f===t).length;
+const share=t=>Math.min(SHARE(),Math.ceil((W.length-recs().filter(([,r])=>r.f<t).length)/Math.max(1,LEARN_DAYS-gap(S.main.start,t)))); // a past day's own goal: smaller when extra words were learned before it
 const owed=t=>{ // new words still to learn for a past day that was missed or left unfinished
   if(!S.main||t<S.main.start||t>=today()||gap(S.main.start,t)>=LEARN_DAYS||day(t).done)return 0;
-  return Math.max(0,Math.min(SHARE()-learntOn(t),W.length-recs().length));
+  return Math.max(0,Math.min(share(t)-learntOn(t),W.length-recs().length));
 };
-const caughtUp=t=>S.main&&t>=S.main.start&&t<today()&&!day(t).done&&day(t).n<SHARE()&&learntOn(t)>=SHARE();
+// a past day whose own words are all learned, on the day or later. Only first days (f) count here: day(t).n also counts words learned that day for other days
+const caughtUp=t=>S.main&&t>=S.main.start&&t<today()&&gap(S.main.start,t)<LEARN_DAYS&&!day(t).done&&learntOn(t)>0&&learntOn(t)>=share(t);
 const missed=()=>S.main?Array.from({length:LEARN_DAYS},(_,i)=>plus(S.main.start,i)).filter(owed):[];
 const dayNo=t=>gap(S.main.start,t)+1;
 /* learning a day again: its words are the ones whose first day (f) is that date, and every answer counts as a review */
@@ -629,8 +631,8 @@ function vToday(){
 function bubbles(){const p=planDay();return`<div class="days">${Array.from({length:PLAN_DAYS},(_,i)=>{
   const t=S.main&&plus(S.main.start,i),n=i+1,m=t?mark(t):'',left=t?owed(t):0,cls=`bub ${m} ${n===p?'now':''} ${n>LEARN_DAYS?'mock':''}`;
   if(left)return`<button class="${cls}" data-late="${t}" title="Day ${n}: ${left} words to catch up" aria-label="Day ${n}, ${m?'partly done':'missed'}. Learn its ${left} words">${n}</button>`;
-  if(t&&learntOn(t))return`<button class="${cls}" data-again="${t}" title="Day ${n}: learn again" aria-label="Day ${n}${caughtUp(t)?', caught up later':m==='full'?', done':', partly done'}. Learn its words again">${n}</button>`;
-  return`<span class="${cls}" title="Day ${n}${t&&caughtUp(t)?': caught up later':m==='full'?': done':m?': partly done':''}">${n}</span>`}).join('')}</div>`}
+  if(t&&learntOn(t))return`<button class="${cls}" data-again="${t}" title="Day ${n}: learn again" aria-label="Day ${n}${caughtUp(t)?', all words learned':m==='full'?', done':', partly done'}. Learn its words again">${n}</button>`;
+  return`<span class="${cls}" title="Day ${n}${t&&caughtUp(t)?': all words learned':m==='full'?': done':m?': partly done':''}">${n}</span>`}).join('')}</div>`}
 function catchUp(){
   const l=missed();if(!l.length)return'';
   const n=Math.min(l.reduce((a,t)=>a+owed(t),0),W.length-recs().length),ds=l.map(dayNo),names=ds.length>1?'days '+(ds.length>6?ds.slice(0,5).join(', ')+' and '+(ds.length-5)+' more':ds.slice(0,-1).join(', ')+' and '+ds.at(-1)):'day '+ds[0];
@@ -671,14 +673,14 @@ function dayNote(t){
   const d=day(t),n=gap(S.main.start,t)+1,some=(v,a,b=a+'s')=>v+' '+(v===1?a:b);
   const what=[d.n&&some(d.n,'new word'),d.r&&some(d.r,'review'),d.q&&some(d.q,'quiz question')+' ('+d.ok+' right)'].filter(Boolean).join(', ')+(active(t)?'.':'');
   const left=owed(t),made=caughtUp(t);
-  return`<b>${nice(t,{weekday:'long',day:'numeric',month:'long'})}, day ${n}</b><br>${what||(t>today()?n>LEARN_DAYS?'Planned for weak words and mock tests.':'Still to come.':t===today()?'Nothing yet today.':'No study on this day.')}${what?d.done?' Checked in.':t===today()?' Finish all three parts to check in.':made?'':' Partly done.':''}${made?' You caught up on its words later.':left?` ${left} word${left===1?'':'s'} left to learn.<br><button style="margin-top:10px" data-late="${t}">Learn day ${n}</button>`:''}${learntOn(t)?`<br><button style="margin-top:10px" data-again="${t}">Learn its ${learntOn(t)===1?'word':learntOn(t)+' words'} again</button>`:''}`;
+  return`<b>${nice(t,{weekday:'long',day:'numeric',month:'long'})}, day ${n}</b><br>${what||(t>today()?n>LEARN_DAYS?'Planned for weak words and mock tests.':'Still to come.':t===today()?'Nothing yet today.':'No study on this day.')}${what?d.done?' Checked in.':t===today()?' Finish all three parts to check in.':made?'':' Partly done.':''}${made?' You learned all its words.':left?` ${left} word${left===1?'':'s'} left to learn.<br><button style="margin-top:10px" data-late="${t}">Learn day ${n}</button>`:''}${learntOn(t)?`<br><button style="margin-top:10px" data-again="${t}">Learn its ${learntOn(t)===1?'word':learntOn(t)+' words'} again</button>`:''}`;
 }
 function calendar(){
   const s=S.main.start,t=today(),end=plus(s,PLAN_DAYS-1),names=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],pad=parse(s).getDay();
   let o=names.map(x=>`<b>${x}</b>`).join('')+'<i></i>'.repeat(pad);
   for(let x=s;x<=end;x=plus(x,1)){
     const n=gap(s,x)+1,m=mark(x),link=active(x)&&x!==s&&parse(x).getDay()&&active(plus(x,-1));
-    o+=`<button data-day="${x}" class="${link?'link':''}" aria-pressed="${picked===x}" aria-label="${nice(x)}, day ${n}${caughtUp(x)?', caught up later':m==='full'?', checked in':m?', partly done':x<t?', missed':''}"><span class="bub ${m||(x<t?'miss':'')} ${x===t?'now':''} ${n>LEARN_DAYS&&!m?'mock':''}">${parse(x).getDate()}</span></button>`;
+    o+=`<button data-day="${x}" class="${link?'link':''}" aria-pressed="${picked===x}" aria-label="${nice(x)}, day ${n}${caughtUp(x)?', all words learned':m==='full'?', checked in':m?', partly done':x<t?', missed':''}"><span class="bub ${m||(x<t?'miss':'')} ${x===t?'now':''} ${n>LEARN_DAYS&&!m?'mock':''}">${parse(x).getDate()}</span></button>`;
   }
   return`<div class="cal">${o}</div>`;
 }
@@ -704,7 +706,7 @@ function vProgress(){
   <p>${!S.main?'Start day 1 on the Today page, and this page fills up as you study.':n>=total?'You have started every word. Now turn the weak ones into mastered ones.':(when?`You learn about ${Math.round(pace)} new words a day. At this speed you finish on ${nice(when)}. `:'')+`${g-n} more word${g-n===1?'':'s'} to your ${g}-word stamp.`}</p></div></div></div>
   ${local&&!(gh.token&&gh.state!=='bad')?save:''}
   ${S.main?`<div class="sheet stackv"><dl class="facts four"><div><dt>Days in a row</dt><dd>${streak()}</dd></div><div><dt>Longest run</dt><dd>${longest()}</dd></div><div><dt>Days left</dt><dd>${Math.max(0,PLAN_DAYS-p)}</dd></div><div><dt>Quiz answers right</dt><dd>${q?Math.round(100*ok/q)+'%':'None yet'}</dd></div></dl></div>
-  <div class="sheet two"><div class="stackv"><h2>Check-ins</h2>${calendar()}<p class="soft">Full means you finished the day or caught up later, half means part of it.</p></div><div><h2 style="margin-bottom:8px">Daily work</h2>${bars()}<p class="daynote" aria-live="polite">${dayNote(picked)}</p></div></div>
+  <div class="sheet two"><div class="stackv"><h2>Check-ins</h2>${calendar()}<p class="soft">Full means you finished the day or learned all its words, half means part of it.</p></div><div><h2 style="margin-bottom:8px">Daily work</h2>${bars()}<p class="daynote" aria-live="polite">${dayNote(picked)}</p></div></div>
   <div class="sheet stackv"><h2>Stamps</h2>${stamps()}</div>`:''}
   <div class="sheet stackv"><h2>Units</h2><p class="soft">Solid is mastered, half tone is started. Choose a unit to see its words.</p><div class="units">${us.map(u=>{const l=W.filter(w=>w.u===u).map(w=>status(key(w))),f=x=>100*l.filter(x).length/l.length,wk=l.filter(x=>x==='w').length;return`<button data-unit="${u}"><span class="fill" style="--m:${f(x=>x==='m')}%;--s:${f(x=>x)}%"><i>${u.slice(1)}</i></span><b>${u[0]==='U'?'Unit':'Lesson'} ${u.slice(1)}</b><span>${l.filter(x=>x).length} of ${l.length}</span>${wk?`<em>${wk} weak</em>`:''}</button>`}).join('')}</div></div>
   ${local&&!(gh.token&&gh.state!=='bad')?'':save}
