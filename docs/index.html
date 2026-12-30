@@ -470,7 +470,7 @@ function body(w){
 function startStudy(kind,date){ // date: the missed day that kind 'late' makes up for, or the day that kind 'again' repeats
   const list=kind==='again'?wordsOf(date):kind==='late'?fresh(owed(date)):kind==='new'?fresh(quota().left||10):kind==='weak'?weak():due();
   if(!list.length)return;
-  study={kind,date,q:list,total:list.length,done:0,back:false,undo:null};quiz=null;draw();scrollTo(0,0);
+  study={kind,date,q:list,total:list.length,done:0,seen:new Set(),miss:{},back:false,undo:null};quiz=null;draw();scrollTo(0,0);
 }
 function rate(g){ // 0 forgot, 1 hard, 2 easy
   const k=study.q.shift(),t=today(),old=rec(k),r=old?{...old}:{b:0,f:study.date||t,m:0,c:0,l:''},d0={...day()};
@@ -481,13 +481,15 @@ function rate(g){ // 0 forgot, 1 hard, 2 easy
     else r.b=Math.max(1,old&&!lapsed?Math.min(r.b,2):1);
     r.d=plus(t,STEP[r.b]);
   }
-  r.l=t;study.undo={k,old,d0,again:g===0};
-  if(g===0)study.q.splice(Math.min(5,study.q.length),0,k);else study.done++;
+  r.l=t;study.undo={k,old,d0,again:g===0,first:!study.seen.has(k)};study.seen.add(k);
+  // a forgotten word comes back after five cards; forgotten again, it waits until the end, so the same few words cannot hold up the rest
+  if(g===0){const n=study.miss[k]=(study.miss[k]||0)+1;study.q.splice(n>1?study.q.length:Math.min(5,study.q.length),0,k)}else study.done++;
   study.back=false;saveWord(k,r);bump(old?{r:1}:{n:1});draw();
 }
 function undo(){
   const u=study.undo;if(!u)return;
-  if(u.again)study.q.splice(study.q.indexOf(u.k),1);else study.done--;
+  if(u.again){study.q.splice(study.q.indexOf(u.k),1);study.miss[u.k]--}else study.done--;
+  if(u.first)study.seen.delete(u.k);
   study.q.unshift(u.k);study.back=true;study.undo=null;
   // an un-rated new word goes back to "not started": epoch 0 never matches the plan
   if(u.old)saveWord(u.k,{...u.old});else{const r={...S.w[u.k],e:0,t:Date.now()};S.w[u.k]=r;put('words/'+u.k.replace(/[^a-z0-9]/g,'-'),{...r,k:u.k})}
@@ -498,9 +500,9 @@ function vStudy(){
   if(!s.q.length&&s.kind==='late'){const nx=missed()[0];return`<div class="sheet card stackv"><h1>${name} is caught up</h1><p>You learned ${s.total} word${s.total>1?'s':''} for ${nice(s.date,{weekday:'long',day:'numeric',month:'long'})}. ${nx?'Next is day '+dayNo(nx)+', with '+owed(nx)+' words.':'You have no missed days left.'}</p><div class="row"><button class="go" data-do="quiz-late">Quiz me on ${s.total>1?'these words':'this word'}</button>${nx?`<button data-late="${nx}">Learn day ${dayNo(nx)}</button>`:''}${s.undo?'<button data-do="undo">Undo last answer</button>':''}<button data-do="end">Back to today</button></div></div>`}
   if(!s.q.length&&s.kind==='again')return`<div class="sheet card stackv"><h1>Day ${dayNo(s.date)} learned again</h1><p>You went through ${s.total===1?'its word':'all '+s.total+' words'} from ${nice(s.date,{weekday:'long',day:'numeric',month:'long'})}. The ones you found hard will come back sooner in your reviews.</p><div class="row"><button class="go" data-do="quiz-day">Quiz me on ${s.total>1?'these words':'this word'}</button>${s.undo?'<button data-do="undo">Undo last answer</button>':''}<button data-do="end">Back to day ${dayNo(s.date)}</button></div></div>`;
   if(!s.q.length)return`<div class="sheet card stackv"><h1>${name} done</h1><p>You went through ${s.total} word${s.total>1?'s':''}. ${s.kind==='new'?'Take the quiz now, while they are fresh.':'The ones you found hard will come back sooner.'}</p><div class="row"><button class="go" data-do="${s.kind==='new'?'quiz-today':'end'}">${s.kind==='new'?'Take today’s quiz':'Back to today'}</button>${s.undo?'<button data-do="undo">Undo last answer</button>':''}${s.kind==='new'?'<button data-do="end">Back to today</button>':''}</div></div>`;
-  const w=by[s.q[0]],nw=!rec(s.q[0]),L=nw?['Didn’t know','Not sure','Knew it']:['Forgot','Hard','Easy'];
-  return`<div class="card stackv"><div class="row"><b>${name}: ${s.done} of ${s.total}</b><span style="flex:1"></span>${s.undo?'<button class="txt" data-do="undo">Undo</button>':''}<button class="txt" data-do="end">Stop here</button></div>
-  <div class="bar"><i style="width:${100*s.done/s.total}%"></i></div>
+  const w=by[s.q[0]],nw=!rec(s.q[0]),rep=s.seen.size-s.done,L=nw?['Didn’t know','Not sure','Knew it']:['Forgot','Hard','Easy'];
+  return`<div class="card stackv"><div class="row"><b>${name}: ${s.seen.size} of ${s.total}${rep?` <span class="soft" style="font-weight:400">(${rep} to repeat)</span>`:''}</b><span style="flex:1"></span>${s.undo?'<button class="txt" data-do="undo">Undo</button>':''}<button class="txt" data-do="end">Stop here</button></div>
+  <div class="bar"><i style="width:${100*s.seen.size/s.total}%"></i></div>
   <div class="sheet ${s.back?'stackv':'front'}">
   ${s.back?`<div class="head"><span class="big">${h(w.w)}</span>${sayBtn(w)}</div>${body(w)}`:`<span class="big" style="font-size:clamp(38px,10vw,68px);font-weight:800;overflow-wrap:anywhere">${h(w.w)}</span>${sayBtn(w)}<p class="soft">Say the meaning to yourself first, then check.</p><button class="go" data-do="flip">Show meaning</button>`}</div>
   ${s.back?`<div class="rate"><button data-rate="0">${L[0]}<small>again soon</small></button><button data-rate="1">${L[1]}<small>tomorrow or so</small></button><button data-rate="2">${L[2]}<small>in a few days</small></button></div>`:''}</div>`;
